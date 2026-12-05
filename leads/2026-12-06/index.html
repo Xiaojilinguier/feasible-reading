@@ -1,0 +1,624 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>待核实研究稿 · Feasible</title><style>
+:root{--paper:#f7f6f2;--ink:#24372f;--muted:#6c756e;--line:#dedfd6;--green:#315c43;--tint:#edf1e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #7d9c7b;outline-offset:4px}
+.wrap{width:min(1020px,calc(100% - 64px));margin:auto}.top{height:90px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}.brand{font-size:21px;font-weight:650;letter-spacing:1px;display:flex;align-items:center;gap:10px}.mark{width:30px;height:30px;color:var(--green)}nav{display:flex;align-items:center;gap:32px;font-size:14px}nav a{color:var(--muted);position:relative}nav a.active{color:var(--ink);font-weight:650}nav a.active:after{content:'';position:absolute;bottom:-12px;left:0;right:0;height:2px;background:var(--green)}
+.hero{padding:54px 0 40px;display:flex;justify-content:space-between;align-items:center;gap:24px}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--green);margin:0 0 12px}.hero h1{font-family:'Songti SC','Noto Serif CJK SC',serif;font-size:38px;line-height:1.4;font-weight:650;letter-spacing:1px;margin:0 0 12px}.hero p{color:var(--muted);margin:0;font-size:14px}.datebox{border-left:1px solid var(--line);padding-left:30px;min-width:140px;text-align:center;color:var(--muted);font-size:12px}.datebox b{display:block;font:45px/1.35 Georgia,serif;color:var(--ink)}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:14px 0 18px}.section-head h2{font-size:18px;font-weight:600;margin:0}.section-head span{font-size:12px;color:var(--muted)}.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{background:#fffefa;border:1px solid var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column;position:relative}.card.lead{grid-column:1/-1;background:var(--tint);border-color:#d5dfce;padding:32px}.kicker{font-size:12px;color:var(--muted);display:flex;gap:12px;align-items:center;flex-wrap:wrap}.kind{font-weight:600;color:var(--green)}.card h3{font-family:'Songti SC','Noto Serif CJK SC',serif;font-size:23px;line-height:1.5;margin:14px 0 12px;font-weight:650}.card.lead h3{font-size:29px;max-width:850px}.card p{margin:0 0 22px;line-height:1.9;font-size:15px;color:#405044}.card .bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:13px}.read{color:var(--green);font-weight:600}.read:hover{text-decoration:underline}.save{border:0;background:transparent;padding:3px 0;color:var(--muted);font-size:12px}.save.on{color:var(--green)}.save:hover{color:var(--green)}.save-form{margin:0}
+.business-cards>.card:last-child:nth-child(2){grid-column:1/-1}
+.cognition{margin-top:52px}.news-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}.news-grid>.news:last-child:nth-child(odd){grid-column:1/-1}.news{padding:22px 0;border-top:1px solid var(--line)}.news h3{font-size:18px;line-height:1.65;margin:9px 0;font-weight:600}.news p{color:#536057;font-size:14px;line-height:1.9;margin:0 0 10px}.news .bottom{display:flex;justify-content:space-between;align-items:center;font-size:12px}.notice,.empty{border:1px solid var(--line);border-radius:10px;padding:26px;color:var(--muted);font-size:14px;background:#fffefa}.notice{margin-bottom:25px;background:#f0eee5;padding:12px 18px}.empty strong{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}.more{border-top:1px solid var(--line);padding-top:18px;margin-top:40px;font-size:13px;color:var(--muted)}.archive{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:14px}.archive a:hover{color:var(--green);text-decoration:underline}footer{padding:32px 0;margin-top:50px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:20px}footer a:hover{text-decoration:underline}
+.article{max-width:760px;margin:40px auto}.back{font-size:13px;color:var(--muted)}.article h1{font-family:'Songti SC','Noto Serif CJK SC',serif;font-size:34px;line-height:1.5;margin:18px 0}.article .intro{font-size:18px;line-height:1.95;padding-bottom:26px;border-bottom:1px solid var(--line);color:#495a4e}.article section{margin-top:30px}.article h2{font-size:16px;color:var(--green);margin-bottom:8px}.article section p{margin:0;white-space:pre-line}.article .limitation{border-left:3px solid #a6b49c;padding:14px 20px;background:var(--tint)}.ref{color:var(--green);font-size:12px;vertical-align:super;margin:0 2px;text-decoration:underline}.sourcebox{padding-top:22px;margin-top:35px;border-top:1px solid var(--line);font-size:14px}.source{padding:18px 0;border-bottom:1px solid var(--line);scroll-margin-top:24px}.source a{color:var(--green);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}.source p{margin:8px 0}.small{font-size:12px;color:var(--muted)}details summary{cursor:pointer;color:var(--muted);font-size:13px}blockquote{margin:12px 0;background:#edeee8;padding:14px 18px;color:#536057;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}.article-actions{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);margin-top:32px;padding-top:18px}.article-actions .save{font-size:14px;border:1px solid var(--line);padding:5px 18px;border-radius:6px;background:#fffefa}.admin-links{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.admin-links a{border:1px solid var(--line);padding:18px;border-radius:8px;background:#fffefa}.admin-links small{display:block;color:var(--muted)}
+@media(max-width:650px){.wrap{width:calc(100% - 36px)}.top{height:76px}.brand{font-size:18px;gap:6px}.mark{width:24px}nav{gap:18px;font-size:13px}.hero{padding:35px 0 26px;gap:12px}.hero h1{font-size:28px}.hero p{font-size:13px}.datebox{min-width:83px;padding-left:12px}.datebox b{font-size:32px}.cards,.news-grid{grid-template-columns:1fr}.card,.card.lead{padding:22px}.card h3,.card.lead h3{font-size:23px}.card p{font-size:15px}.section-head{margin-top:18px}.cognition{margin-top:35px}.article{margin-top:26px}.article h1{font-size:27px}.article .intro{font-size:17px}.admin-links{grid-template-columns:1fr 1fr}footer{margin-top:36px}.eyebrow{letter-spacing:1px}}
+
+.news.research-lead{grid-column:1/-1;background:var(--tint);padding:26px;border-radius:10px;margin-bottom:18px;border-top:0}.news.research-lead h3{font-size:25px}.fact-table{overflow-x:auto;margin:20px 0}.fact-table table{border-collapse:collapse;width:100%;font-size:13px}.fact-table th,.fact-table td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line);min-width:100px}.news.research-lead .small{max-width:850px}
+.plan{display:grid;gap:9px;margin:0 0 20px;font-size:14px;line-height:1.75}.plan div{display:grid;grid-template-columns:64px 1fr;gap:9px}.plan b{font-weight:500;color:var(--muted)}.readiness{display:inline-block;background:#e5ecdf;color:var(--green);padding:2px 9px;border-radius:4px;font-size:12px}.feedback{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}.feedback summary{font-size:12px}.reader-form{display:grid;gap:10px;margin:16px 0}.reader-form label{display:grid;gap:5px;font-size:13px;color:var(--muted)}.reader-form input:not([type=checkbox]),.reader-form select,.reader-form textarea{width:100%;padding:10px;border:1px solid var(--line);background:#fffefa;border-radius:6px;font-size:14px;line-height:1.7;font-family:inherit;color:var(--ink)}.reader-form textarea{min-height:78px;font-family:inherit}.reader-form button{justify-self:start;border:1px solid var(--line);border-radius:6px;background:var(--green);color:white;padding:7px 18px;font-size:13px}.reader-form .check{display:flex;align-items:center;gap:8px}.profile-list{padding-left:22px;font-size:15px}.profile-list li{margin:8px 0}.feedback-state{color:var(--green);font-size:12px;margin-top:10px}.profile-note{margin:20px 0;padding:16px 20px;border-left:3px solid #a6b49c;background:var(--tint);font-size:14px}.profile-actions{display:flex;gap:12px;align-items:center}.profile-actions button{font-size:12px;border:1px solid var(--line);padding:3px 12px;background:transparent;border-radius:5px;color:var(--muted)}
+
+.lead-hero{padding:42px 0 18px}.lead-hero h1{font-family:'Songti SC','Noto Serif CJK SC',serif;font-size:34px;line-height:1.45;margin:10px 0 12px}.lead-warning{display:inline-block;background:#f3e6d6;color:#7a4b1e;border:1px solid #dfc7a8;border-radius:999px;padding:4px 13px;font-size:13px;font-weight:650;letter-spacing:.4px}.lead-date{display:flex;align-items:end;gap:10px;margin:18px 0}.lead-date label{display:grid;gap:5px;font-size:12px;color:var(--muted)}.lead-date input{padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:#fffefa;font:inherit}.lead-date button{border:1px solid var(--green);border-radius:6px;background:var(--green);color:#fff;padding:8px 18px;font-size:13px}.lead-list{display:grid;gap:24px;margin:22px 0 40px}.lead-card{background:#fffefa;border:1px solid var(--line);border-left:5px solid #b98a54;border-radius:12px;padding:28px}.lead-card h2{font-family:'Songti SC','Noto Serif CJK SC',serif;font-size:25px;line-height:1.5;margin:12px 0}.lead-card h3{font-size:14px;color:var(--green);margin:24px 0 10px;letter-spacing:.4px}.lead-card p{font-size:14px;line-height:1.85;color:#405044}.lead-card blockquote{margin:8px 0;background:#f2f1e9;padding:12px 16px;border-left:3px solid #c9b79e;font-size:14px}.lead-evidence{padding-left:22px}.lead-evidence li{margin:10px 0}.lead-evidence li:target{background:#f6efe2;outline:2px solid #b98a54;outline-offset:6px}.lead-dims table{border-collapse:collapse;width:100%;font-size:13px}.lead-dims th,.lead-dims td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}.lead-dims th{width:74px;color:var(--muted);font-weight:500}.status-pass{color:#2f6b45;font-weight:650}.status-unknown{color:#8a5a26;font-weight:650}.status-fail{color:#9a3737;font-weight:650}.lead-actions{padding-left:22px}.lead-actions li{margin:12px 0}.lead-actions p{margin:5px 0}
+
+@font-face{font-family:Inter;src:url('/feasible-reading/assets/inter.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+.commercial-detail{overflow-wrap:anywhere}
+.commercial-body,.commercial-index{background:#fff;border:1px solid var(--line)}
+.commercial-layout{display:grid;align-items:start}
+.commercial-body{grid-row:1;min-width:0}
+.commercial-index{grid-row:1;position:sticky}
+.commercial-index summary,.commercial-audit summary,.commercial-lead-audit summary{cursor:pointer}
+.commercial-body>section{margin:0;border-bottom:1px solid var(--line)}
+.commercial-body h2,.commercial-body h3{font-family:inherit;margin:0 0 10px;color:var(--ink)}
+.commercial-body h3{font-size:16px}
+.commercial-body p{white-space:pre-line}
+.commercial-body ol,.commercial-body ul{padding-left:1.4em}
+.commercial-money,.commercial-rivals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.commercial-rivals{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+.commercial-money div,.commercial-rivals article{border:1px solid var(--line);min-width:0;margin:0}
+.commercial-money strong{display:block;font-variant-numeric:tabular-nums}
+.commercial-steps dl{margin:4px 0;display:grid;grid-template-columns:auto 1fr;gap:2px 12px}
+.commercial-steps dd{margin:0}.commercial-steps dt{color:var(--muted)}
+.commercial-detail .ref,.commercial-body .source a,.commercial-rivals a{text-decoration:underline}
+.commercial-detail :focus-visible,.commercial-card :focus-visible,.lead-list :focus-visible{
+  outline:2px solid #245ac2;outline-offset:4px
+}
+.commercial-detail .save,.commercial-card .save,.commercial-detail .back,.commercial-card .read{
+  display:inline-block;padding:6px 15px;border:1px solid #cfcfcf;border-radius:999px;background:#fff;color:#171717
+}
+.commercial-card .read,.commercial-detail .save.on{background:#fff;color:#2456b3;border-color:#dce4f3}
+.commercial-detail .back:hover,.commercial-detail .save:hover,.commercial-card .save:hover{border-color:#98a6bf}
+.commercial-card h3,.lead-list .lead-card h2{font-family:inherit;color:var(--ink)}
+
+body:has(.edition-hero,.commercial-detail,.lead-hero) {
+  --paper:#f5f6f8;--ink:#17191f;--muted:#5c6472;--line:#e1e4ea;--green:#2456b3;--tint:#edf2fb;
+  font-family:Inter,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;
+}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .wrap{width:min(1224px,calc(100% - 72px))}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top{height:77px;border-bottom-color:var(--line)}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top .brand{font-size:20px;letter-spacing:.06em}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav{gap:6px}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a{border-radius:999px;padding:7px 15px}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a:hover{background:#eaedf2;color:var(--ink)}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{background:#eaedf2;color:var(--ink)}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active:after{display:none}
+.edition-hero,.commercial-hero,.lead-hero {
+  color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:24px;
+  padding:clamp(27px,5vw,62px);
+}
+.edition-hero{
+  display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:23px;margin:30px 0 18px;
+  padding-block:clamp(37px,6vw,76px);
+}
+.edition-hero .reader-actions{justify-content:center}
+.edition-hero h1,.commercial-hero h1,.lead-hero h1{
+  font-family:inherit;font-size:clamp(32px,5.3vw,66px);line-height:1.13;letter-spacing:-.033em;
+  margin:12px 0 17px;font-weight:720;color:var(--ink);max-width:16em;text-wrap:balance;
+}
+.edition-hero p,.commercial-hero p,.lead-hero p{color:var(--muted);max-width:38em}
+.edition-hero h1,.edition-hero p{margin-inline:auto}
+.edition-hero .eyebrow,.commercial-hero .small{color:var(--muted);letter-spacing:.04em;font-weight:620}
+.edition-hero .datebox{
+  display:flex;align-items:baseline;justify-content:center;gap:7px;
+  min-width:0;padding:0;border:0;color:var(--muted);font-variant-numeric:tabular-nums;
+}
+.edition-hero .datebox b{font:650 15px/1.25 Inter,system-ui,sans-serif;color:var(--ink)}
+.reader-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.reader-actions a{
+  display:inline-flex;align-items:center;min-height:44px;padding:7px 18px;border-radius:999px;
+  border:1px solid #dce4f3;background:#fff;color:#2456b3;font-weight:620;font-size:14px;
+  transition:background-color .18s,border-color .18s;
+}
+.reader-actions a:hover{background:#eff4fd;border-color:#d0ddef}
+.reader-actions a:focus-visible,.commercial-hero .reader-actions a:focus-visible{outline-color:#245ac2}
+.reader-actions a.reader-primary{background:#245ac2;border-color:#245ac2;color:#fff}
+.reader-actions a.reader-primary:hover{background:#1c4ba5;border-color:#1c4ba5}
+.commercial-detail,.commercial-card,.lead-list{--ink:#17191f;--muted:#5c6472;--line:#e1e4ea;--green:#2456b3;--tint:#edf2fb}
+.commercial-detail{margin:25px 0 70px}
+.commercial-detail .back{padding:5px 12px;background:#fff;border-color:var(--line);color:var(--muted)}
+.commercial-hero{margin:16px 0 22px}
+.commercial-hero > p:first-child{display:inline-flex;background:#f1f3f6;border-radius:999px;padding:3px 12px}
+.commercial-hero h1{max-width:16em;font-size:clamp(30px,4.7vw,58px);margin-top:13px}
+.commercial-hero p:not(.small){max-width:40em;font-size:clamp(15px,1.5vw,18px)}
+.commercial-glance{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));background:#fff;
+  border:1px solid var(--line);border-radius:17px;overflow:hidden;margin-bottom:30px;
+}
+.commercial-glance div{padding:14px 22px;min-width:0}
+.commercial-glance div+div{border-left:1px solid var(--line)}
+.commercial-glance dt{color:var(--muted);font-size:12px;font-weight:650;letter-spacing:.04em}
+.commercial-glance dd{margin:2px 0 0;font-size:15px;font-weight:625;line-height:1.6}
+.commercial-layout{grid-template-columns:minmax(178px,215px) minmax(0,1fr);gap:28px}
+.commercial-index{grid-column:1;padding:16px;border-radius:17px;top:20px}
+.commercial-index summary{padding:5px 8px;margin:0 0 4px}
+.commercial-index ul{list-style:none;margin:3px 0 0;padding:0}
+.commercial-index a{display:block;border-radius:8px;color:var(--muted);padding:5px 9px;font-size:14px;line-height:1.55}
+.commercial-index a:hover,.commercial-index a:focus-visible,.commercial-index a[aria-current=location]{
+  background:var(--tint);color:var(--green);
+}
+.commercial-index a[aria-current=location]{font-weight:680}
+.commercial-body{grid-column:2;padding:0 clamp(22px,4.2vw,62px);border-radius:22px}
+.commercial-body>section{padding:34px 0;scroll-margin-top:18px}
+.commercial-body>section:last-of-type{border-bottom:0}
+.commercial-body h2{font-size:clamp(23px,2.8vw,30px);line-height:1.25;letter-spacing:-.02em;margin-bottom:20px}
+.commercial-body h3{margin-top:16px}
+.commercial-body p{color:#414755;line-height:1.9;margin:8px 0 12px}
+.commercial-body p b,.commercial-steps li>b{color:var(--ink)}
+.commercial-money,.commercial-rivals{gap:12px;margin:10px 0 18px}
+.commercial-money div,.commercial-rivals article{border-radius:14px;background:#f8f9fb;padding:15px}
+.commercial-money .base{background:var(--tint);border-color:#d7e2f8}
+.commercial-money .base strong{color:var(--green)}
+.commercial-money strong{font-size:clamp(20px,2vw,28px);letter-spacing:-.045em;overflow-wrap:anywhere}
+.commercial-body .commercial-steps{padding-left:1.7em}
+.commercial-steps>li{margin:14px 0;border:1px solid var(--line);border-radius:13px;background:#f8f9fb;padding:12px 15px}
+.commercial-steps>li::marker{color:var(--muted);font-weight:730}
+.commercial-steps dl{margin-top:7px}
+.commercial-sources .source{
+  margin:12px 0;padding:15px 17px;border:1px solid var(--line);border-radius:12px;background:#fafbfc;scroll-margin-top:20px;
+}
+.commercial-sources .source:target{border-color:#809fd8;box-shadow:0 0 0 3px #e6eefc}
+.commercial-sources .source>a{color:var(--green);font-weight:680;text-decoration-thickness:1px;text-underline-offset:3px}
+.commercial-sources blockquote,.lead-list .lead-card blockquote{
+  background:#f0f2f6;border-left:2px solid #ccd5e5;color:#414755;padding:11px 14px;margin:8px 0 12px;border-radius:0 8px 8px 0
+}
+.commercial-audit,.commercial-lead-audit{
+  background:#f8f9fb;border:1px solid var(--line);border-radius:12px;padding:10px 15px;margin-top:15px;
+}
+.commercial-audit summary,.commercial-lead-audit summary{color:var(--ink);font-weight:660;min-height:30px}
+.commercial-detail .article-actions{margin:12px 0 22px}
+.section-head:has(+.business-cards){margin-top:32px}
+.section-head:has(+.business-cards) h2{font-size:25px;letter-spacing:-.02em;color:var(--ink)}
+.edition-hero ~ .business-cards:has(>.commercial-card){
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;
+}
+.edition-hero ~ .business-cards:has(>.commercial-card)>.card{grid-column:auto}
+.commercial-card,.lead-list .lead-card{
+  border:1px solid var(--line);border-radius:20px;background:#fff;overflow-wrap:anywhere;
+}
+.commercial-card .kicker{color:var(--muted);font-weight:670}
+.commercial-card h3{line-height:1.35;letter-spacing:-.018em}
+.commercial-card .read:hover{background:#eff4fd;border-color:#d0ddef}
+.commercial-card .commercial-card-profit{font-weight:670;color:var(--ink)}
+.lead-hero{margin:30px 0 24px}
+.lead-hero h1{font-size:clamp(35px,5.1vw,58px)}
+.lead-hero p{font-size:16px}
+.lead-hero .lead-warning{background:#f8f4ec;color:#725220;border-color:#e9dfce;font-size:13px}
+.lead-hero .lead-date{margin:16px 0 0}
+.lead-hero .lead-date label,.lead-hero .lead-date summary{color:var(--muted)}
+.lead-hero .lead-date button{background:#245ac2;border-color:#245ac2;border-radius:999px;color:#fff;font-weight:680}
+.lead-hero .lead-date input{color:var(--ink);background:#fff;border-color:var(--line)}
+.lead-list{gap:18px}
+.lead-list .lead-card{padding:clamp(17px,4vw,30px);border-left:1px solid var(--line)}
+.lead-list .lead-card h2{font-size:clamp(22px,3.2vw,30px);line-height:1.33;letter-spacing:-.018em}
+.lead-list .lead-card p{font-size:15px;color:#414755}
+.lead-list .lead-card .lead-warning{margin:0;color:#734417;background:#fcf2e2;border-color:#efdfc5;font-size:12px}
+.lead-list .lead-dims{overflow-x:auto}
+.lead-list .lead-dims table{min-width:410px}
+@media(max-width:760px){
+  body:has(.edition-hero,.commercial-detail,.lead-hero) .wrap{width:calc(100% - 30px)}
+  .edition-hero,.commercial-hero,.lead-hero{border-radius:20px}
+  .edition-hero h1,.commercial-hero h1,.commercial-hero p:not(.small){max-width:100%}
+  .edition-hero{gap:18px}
+  .commercial-glance{grid-template-columns:1fr;margin-bottom:17px}
+  .commercial-glance div{padding:11px 16px}
+  .commercial-glance div+div{border-left:0;border-top:1px solid var(--line)}
+  .commercial-layout{display:flex;flex-direction:column;gap:12px}
+  .commercial-layout>*{width:100%}
+  .commercial-index{position:static;order:-1;padding:10px 13px}
+  .commercial-body{border-radius:17px}
+  .commercial-body>section{padding:26px 0}
+  .commercial-money,.commercial-rivals{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  body:has(.edition-hero,.commercial-detail,.lead-hero) .wrap{width:calc(100% - 24px)}
+  body:has(.edition-hero,.commercial-detail,.lead-hero) .top{height:auto;min-height:70px;padding:8px 0;flex-wrap:wrap}
+  body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav{gap:0;flex-wrap:wrap}
+  body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a{padding:4px 8px;font-size:12px}
+  .edition-hero,.lead-hero{margin-top:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reader-actions a{transition:none}}
+
+@font-face{font-family:InterBrand;src:url('/feasible-reading/assets/inter.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --paper:#f5f6fa;--ink:#18223a;--muted:#526078;--line:#dfe5f1;--soft:#edf1fb;--green:#344fb0;--tint:#eaf0ff;
+  --radius:18px;--radius-sm:12px;--shadow:0 1px 2px rgba(24,34,58,.04),0 12px 30px rgba(42,60,111,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 InterBrand,Inter,-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #0a0a0b;outline-offset:3px;border-radius:8px}
+.wrap{width:min(1160px,calc(100% - 64px));margin:0 auto}
+.top{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:17px;font-weight:650;letter-spacing:-.02em;display:flex;align-items:center;gap:9px}
+.mark{width:22px;height:22px;color:#0a0a0b}
+nav{display:flex;align-items:center;gap:4px;font-size:14px;font-weight:520}
+nav a{color:var(--muted);padding:7px 13px;border-radius:999px;transition:background .16s,color .16s}
+nav a:hover{background:var(--soft);color:var(--ink)}
+nav a.active{background:var(--soft);color:var(--ink);font-weight:620}
+nav a.active:after{display:none}
+.hero{padding:76px 0 46px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;border:0}
+.eyebrow{font-family:'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',-apple-system,sans-serif;font-size:12px;letter-spacing:.14em;color:var(--muted);margin:0 0 6px;font-weight:600}
+.hero h1{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:clamp(38px,6vw,72px);line-height:1.04;letter-spacing:-.045em;font-weight:700;margin:0;max-width:16em;text-wrap:balance;color:var(--ink)}
+.hero p{color:var(--muted);font-size:17px;margin:0;max-width:38em}
+.datebox{border:0;padding:0;min-width:0;display:flex;align-items:baseline;gap:8px;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.datebox b{font:600 15px/1.3 InterBrand,Inter,sans-serif;color:var(--ink)}
+.section-head{margin:34px 0 16px;display:flex;align-items:baseline;justify-content:space-between}
+.section-head h2{font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:650;margin:0;color:var(--muted)}
+.section-head span{font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column;position:relative;transition:border-color .18s,box-shadow .18s,transform .18s}
+.card:hover{border-color:#d9d9de;box-shadow:var(--shadow);transform:translateY(-2px)}
+.card.lead{grid-column:1/-1;background:var(--soft);border-color:transparent;padding:34px}
+.kicker{font-size:12px;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-weight:520}
+.kind{font-weight:650;color:var(--ink);letter-spacing:.02em}
+.card h3{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:22px;line-height:1.32;letter-spacing:-.025em;margin:14px 0 12px;font-weight:650}
+.card.lead h3{font-size:clamp(26px,3.2vw,36px);letter-spacing:-.035em;max-width:18em}
+.card p{margin:0 0 20px;line-height:1.75;font-size:15px;color:#52525b}
+.card .bottom{border-top:1px solid var(--line);padding-top:16px;margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:13px}
+.read{display:inline-flex;align-items:center;gap:6px;background:#0a0a0b;color:#fff;border-radius:999px;padding:8px 16px;font-weight:600;font-size:13px;transition:opacity .16s;text-decoration:none}
+.read:hover{opacity:.85;text-decoration:none}
+.save{border:1px solid var(--line);background:#fff;color:var(--muted);padding:7px 14px;border-radius:999px;font-size:12px}
+.save:hover{color:var(--ink);border-color:#d4d4d8}
+.save.on{background:var(--soft);color:var(--ink)}
+.news-grid{grid-template-columns:1fr 1fr;gap:0 40px}
+.news{border-top:1px solid var(--line);padding:24px 0}
+.news h3{font-size:19px;line-height:1.4;letter-spacing:-.02em;font-weight:620;margin:8px 0}
+.news p{color:#52525b;font-size:14px;line-height:1.75}
+.notice,.empty{border:1px solid var(--line);border-radius:var(--radius);padding:26px;color:var(--muted);background:#fff}
+.notice{background:var(--soft);border-color:transparent;padding:12px 18px;font-size:13px}
+.empty strong{display:block;color:var(--ink);font-size:17px;margin-bottom:6px;letter-spacing:-.02em}
+.more{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-size:13px;color:var(--muted)}
+.archive{display:flex;gap:8px 18px;flex-wrap:wrap;margin-top:14px}
+.archive a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:28px 0 40px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:20px}
+footer a:hover{color:var(--ink);text-decoration:underline}
+.article{max-width:760px;margin:44px auto 20px}
+.back{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12px;color:var(--muted);background:#fff}
+.back:hover{color:var(--ink);border-color:#d4d4d8}
+.article h1{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:clamp(30px,4.4vw,46px);line-height:1.16;letter-spacing:-.04em;font-weight:700;margin:22px 0 18px}
+.article .intro{font-size:19px;line-height:1.7;color:#52525b;padding-bottom:26px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+.article section{margin-top:34px}
+.article h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:650}
+.article section p{color:#3f3f46;line-height:1.85;margin:0}
+.article .limitation{border:0;border-left:2px solid #0a0a0b;background:var(--soft);border-radius:0 12px 12px 0;padding:16px 20px}
+.ref{color:var(--ink);font-size:11px;vertical-align:super;text-decoration:underline;text-underline-offset:2px}
+.sourcebox{border-top:1px solid var(--line);margin-top:48px;padding-top:24px;font-size:14px}
+.sourcebox h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.source{border-bottom:1px solid var(--line);padding:18px 0;scroll-margin-top:24px}
+.source a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.source p{margin:8px 0;color:#52525b}
+.small{font-size:12px;color:var(--muted)}
+details summary{cursor:pointer;color:var(--muted);font-size:13px}
+details summary:hover{color:var(--ink)}
+blockquote{margin:12px 0;background:var(--soft);border:0;border-radius:12px;padding:14px 18px;color:#52525b;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.article-actions{border-top:1px solid var(--line);margin-top:38px;padding-top:18px}
+.article-actions .save{font-size:13px;padding:8px 16px}
+.plan{display:grid;gap:8px;margin:0 0 18px;font-size:14px;line-height:1.7}
+.plan div{display:grid;grid-template-columns:82px 1fr;gap:10px}
+.plan b{font-weight:560;color:var(--muted)}
+.readiness{display:inline-flex;background:var(--soft);color:var(--ink);padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;margin-bottom:14px}
+.reader-form input:not([type=checkbox]),.reader-form select,.reader-form textarea{border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px 12px;font:inherit;font-size:14px;color:var(--ink);width:100%}
+.reader-form button{border:0;border-radius:999px;background:#0a0a0b;color:#fff;padding:9px 18px;font-size:13px;font-weight:600}
+.profile-note{border:0;border-left:2px solid #0a0a0b;background:var(--soft);border-radius:0 12px 12px 0;padding:16px 20px}
+.lead-hero{padding:56px 0 8px;text-align:left}
+.lead-hero h1{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:clamp(30px,4.4vw,44px);line-height:1.18;letter-spacing:-.04em;margin:10px 0 12px;font-weight:700}
+.lead-warning{display:inline-flex;background:#fff3e6;color:#8a4b12;border:1px solid #f2d4b3;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:620}
+.lead-hero .lead-date{margin-top:18px}
+.lead-hero .lead-date input{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:#fff;font:inherit;font-size:13px;color:var(--ink)}
+.lead-hero .lead-date button{background:#0a0a0b;border:1px solid #0a0a0b;border-radius:999px;color:#fff;padding:9px 18px;font-size:13px;font-weight:600}
+.lead-hero .lead-date button:hover{opacity:.86}
+.lead-list{gap:16px}
+.lead-card{border:1px solid var(--line);border-left:0;border-radius:var(--radius);background:#fff;padding:30px;transition:border-color .18s,box-shadow .18s}
+.lead-card:hover{border-color:#d9d9de;box-shadow:var(--shadow)}
+.lead-card h2{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:26px;line-height:1.25;letter-spacing:-.03em;font-weight:680;margin:12px 0}
+.lead-card h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:650;margin:26px 0 10px}
+.lead-card p{color:#52525b;font-size:14px;line-height:1.78}
+.lead-card blockquote{background:var(--soft);border:0;border-radius:12px;padding:12px 16px;font-size:13px}
+.lead-dims table{font-size:13px;border-collapse:collapse;width:100%}
+.lead-dims th,.lead-dims td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+.lead-dims th{color:var(--muted);font-weight:500;width:80px}
+.status-pass{color:#0a0a0b;font-weight:650}.status-unknown{color:#8a4b12;font-weight:650}.status-fail{color:#9a3737;font-weight:650}
+.lead-actions li{margin:12px 0}
+.admin-links a{border:1px solid var(--line);border-radius:14px;background:#fff}
+body:has(.edition-hero,.commercial-detail,.lead-hero) {
+  --paper:#f5f6fa;--ink:#18223a;--muted:#526078;--line:#dfe5f1;--soft:#edf1fb;--green:#344fb0;--tint:#eaf0ff;
+  background:var(--paper);font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;
+}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .wrap{width:min(1160px,calc(100% - 64px))}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top{height:67px;border-bottom-color:var(--line)}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top .brand{font-size:17px;letter-spacing:-.02em}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav{gap:4px}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a{border-radius:999px;padding:7px 13px}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{background:var(--tint);color:var(--green)}
+.top .mark{color:var(--green)}
+.edition-hero,.commercial-hero,.lead-hero{border:1px solid var(--line);border-radius:26px}
+.edition-hero{
+  background:linear-gradient(118deg,#e2ebff 2%,#eef0ff 60%,#e7def6 100%);border-color:#dce3f7;
+  display:grid;justify-items:center;gap:24px;margin:24px 0 14px;padding:clamp(34px,5vw,64px) 24px;
+}
+.edition-hero h1,.commercial-hero h1,.lead-hero h1{
+  font-size:clamp(36px,5.9vw,68px);line-height:1.12;letter-spacing:-.045em;font-weight:710;
+  max-width:16em;margin:0;text-wrap:balance;
+}
+.edition-hero p,.commercial-hero p,.lead-hero p{color:var(--muted);max-width:43em;margin:0}
+.edition-hero .eyebrow{color:#425aa5;letter-spacing:.12em;font-weight:700;font-size:12px;margin:0 auto 11px}
+.edition-hero h1{margin:0 auto 14px}
+.edition-hero .datebox{
+  display:flex;gap:8px;border:0;padding:0;color:var(--muted);justify-content:center;line-height:1.35
+}
+.edition-hero .datebox b{font:650 15px/1.3 InterBrand,Inter,sans-serif;color:var(--ink)}
+.reader-actions a{border-color:#cfd9f0;background:#f9faff;color:var(--green);font-weight:650}
+.reader-actions a:hover{background:#fff;border-color:#aebce5}
+.reader-actions a.reader-primary,.commercial-card .read,.commercial-detail .save.on{
+  background:var(--green);border-color:var(--green);color:#fff
+}
+.reader-actions a.reader-primary:hover,.commercial-card .read:hover{background:#29429d;border-color:#29429d;color:#fff}
+.section-head:has(+.business-cards){margin-top:34px}
+.news .kind{color:#28684f}
+.commercial-card{background:linear-gradient(#f3f6ff,#fff 65%)}
+.commercial-card[data-category=market_shift]{background:linear-gradient(#eff7f4,#fff 65%)}
+.commercial-card[data-category=unmet_need]{background:linear-gradient(#f6f1fd,#fff 65%)}
+.commercial-card .kicker{color:#344fb0;font-size:12px;letter-spacing:.055em}
+.commercial-card[data-category=market_shift] .kicker{color:#356459}
+.commercial-card[data-category=unmet_need] .kicker{color:#674895}
+.commercial-card h3 a:hover{color:var(--green)}
+.commercial-detail,.commercial-card,.lead-list{--ink:#18223a;--muted:#526078;--line:#dfe5f1;--green:#344fb0;--tint:#edf1ff}
+.commercial-detail{margin:20px 0 58px}
+.commercial-hero{
+  background:linear-gradient(115deg,#edf3ff,#f4f2ff);
+  padding:clamp(23px,4.3vw,48px);margin:12px 0 20px;
+}
+.commercial-hero > p:first-child{
+  background:#e0e8fc;color:#344982;border-radius:999px;padding:4px 11px;font-size:12px;letter-spacing:.035em
+}
+.commercial-hero h1{font-size:clamp(29px,4.4vw,52px);margin:12px 0 13px}
+.commercial-layout{grid-template-columns:minmax(176px,210px) minmax(0,1fr);gap:18px}
+.commercial-index,.lead-index{
+  display:block;border:1px solid var(--line);border-radius:16px;background:#fff;padding:10px
+}
+.commercial-index ul,.lead-index ul{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.commercial-index a,.lead-index a{
+  display:block;border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.4;color:var(--ink)
+}
+.commercial-index a:hover,.commercial-index a[aria-current=location],.lead-index a:hover{
+  background:var(--tint);color:var(--green)
+}
+.commercial-index a[href="#commercial-evidence"],.lead-index a[href$="-evidence"]{color:var(--green);font-weight:680}
+.commercial-body{border:1px solid var(--line);border-radius:20px;padding:0 clamp(22px,4vw,52px);background:#fff}
+.commercial-body h2{font-size:clamp(24px,2.6vw,32px);letter-spacing:-.03em;font-weight:690}
+.commercial-body p{color:#3a4660;line-height:1.85}
+.commercial-money div,.commercial-rivals article{background:var(--soft);border-radius:14px}
+.commercial-money .base{background:#e5eeff;color:#243b85;border-color:#d4dffc}
+.commercial-glance{margin:23px 0 0;border-color:var(--line);border-radius:15px;background:#f5f7fd}
+.commercial-glance div{padding:12px 15px}
+.commercial-glance dt{color:var(--muted);font-size:12px;letter-spacing:.04em}
+.commercial-glance dd{font-weight:600;font-size:14px}
+.commercial-detail .ref,.commercial-body .source a,.lead-evidence a,.lead-chapter .ref{color:var(--green)}
+.lead-hero{background:#f9f0e7;border-color:#eddfcf;text-align:left;padding:24px 30px;margin:22px 0 14px}
+.lead-hero h1{font-size:clamp(32px,4.5vw,50px);margin:7px 0 9px}
+.lead-hero .lead-date button{background:#795121;border-color:#795121}
+.lead-hero .lead-warning,.lead-list .lead-card .lead-warning{background:#fff8ee;color:#795121;border-color:#edddc7}
+.lead-list .lead-card{padding:clamp(18px,4vw,38px);box-shadow:0 5px 24px rgba(36,49,80,.035)}
+.lead-card h2{margin-bottom:16px}
+.lead-index{background:#f5f7fd}
+.lead-index ul{grid-template-columns:repeat(6,minmax(0,1fr))}
+.lead-chapter{padding:20px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+.lead-chapter:last-child{padding-bottom:0;border:0}
+.lead-card .lead-chapter h3{
+  margin:0 0 9px;color:var(--ink);font-size:clamp(19px,2.6vw,24px);line-height:1.35;letter-spacing:-.018em
+}
+.lead-chapter p{margin:5px 0 0}
+.lead-chapter h4{margin:18px 0 8px;font-size:14px}
+.lead-evidence{display:grid;gap:8px;margin:12px 0;padding-left:24px}
+.lead-evidence a{text-decoration:underline;text-underline-offset:3px}
+.lead-evidence li:target{background:var(--tint);outline-color:#829be0}
+.commercial-audit,.commercial-lead-audit{background:#f5f7fd}
+.commercial-detail :focus-visible,.commercial-card :focus-visible,.lead-list :focus-visible{outline-color:#344fb0}
+.lead-market-evidence{overflow-x:auto}
+@media(max-width:820px){
+  .commercial-index ul,.lead-index ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 6px}
+}
+@media(max-width:480px){
+  .edition-hero,.commercial-hero,.lead-hero{border-radius:20px}
+  .edition-hero{gap:19px;padding:30px 16px}
+  .commercial-hero{padding:19px 17px}
+  .lead-hero{padding:17px 18px}
+  .commercial-index ul,.lead-index ul{grid-template-columns:minmax(0,1fr) minmax(0,1.65fr)}
+  .commercial-index a,.lead-index a{padding:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .card,.read,.save,.lead-card,nav a{transition:none}
+  .card:hover{transform:none}
+}
+@media(max-width:820px){
+  .wrap,body:has(.edition-hero,.commercial-detail,.lead-hero) .wrap{width:calc(100% - 32px)}
+  .top,body:has(.edition-hero,.commercial-detail,.lead-hero) .top{height:62px;gap:10px}
+  .brand,body:has(.edition-hero,.commercial-detail,.lead-hero) .top .brand{font-size:15px;white-space:nowrap;flex-shrink:0;gap:6px}
+  .mark{width:19px;height:19px}
+  nav,body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav{overflow-x:auto;flex-wrap:nowrap;gap:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav::-webkit-scrollbar{display:none}
+  nav a,body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a{padding:6px 9px;font-size:12px;white-space:nowrap}
+  .hero{padding:48px 0 30px}.hero h1{font-size:clamp(34px,9vw,52px)}
+  .cards,.news-grid{grid-template-columns:1fr}
+  .card,.card.lead,.lead-card{padding:22px}
+  .card.lead h3{font-size:26px}
+  .article h1{font-size:30px}.article .intro{font-size:17px}
+  .commercial-layout{display:flex;flex-direction:column;gap:12px}.commercial-layout>*{width:100%}
+  .commercial-index{position:static}.commercial-body{padding:0 20px}
+  .commercial-money{grid-template-columns:1fr}
+  .plan div{grid-template-columns:72px 1fr}
+  footer{margin-top:44px;flex-direction:column;gap:6px}
+}
+
+.archive-hero{padding:52px 0 28px;border-bottom:1px solid var(--line)}
+.archive-hero .eyebrow{margin-bottom:10px}
+.archive-hero h1{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:clamp(34px,5vw,52px);line-height:1.14;letter-spacing:-.04em;font-weight:700;margin:0 0 12px}
+.archive-hero p{max-width:640px;margin:0;color:var(--muted);font-size:14px;line-height:1.9}
+.archive-picker{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:24px 0 30px}
+.archive-picker label{display:grid;gap:6px;font-size:12px;color:var(--muted)}
+.archive-picker input{padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit;color:var(--ink)}
+.archive-picker button{border:1px solid var(--green);border-radius:999px;background:var(--green);color:#fff;padding:9px 18px;font-size:13px;font-weight:600}
+.archive-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 50px}
+.archive-day{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:5px}
+.archive-day b{font:600 17px/1.3 InterBrand,Inter,sans-serif;letter-spacing:-.01em}
+.archive-day span{font-size:12px;color:var(--muted)}
+.archive-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px;font-size:12px;font-weight:600}
+.archive-links a{color:var(--green)}
+.archive-links a:hover{text-decoration:underline}
+@media(max-width:650px){.archive-list{grid-template-columns:1fr}.archive-picker{align-items:stretch}.archive-picker label{flex:1 1 180px}}
+
+/* Opportunity research uses the same reading surface and type scale as lead cards. */
+.opportunity-article{max-width:820px;margin:28px auto 64px;padding:clamp(20px,4vw,40px);
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+  font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;color:var(--ink)}
+.opportunity-article h1{font-size:clamp(28px,4.2vw,42px);line-height:1.22;letter-spacing:-.035em;
+  font-weight:700;margin:18px 0 14px}
+.opportunity-article .intro{font-size:16px;line-height:1.8;color:var(--muted);
+  padding-bottom:22px;border-bottom-color:var(--line)}
+.opportunity-article section{margin-top:30px}
+.opportunity-article h2{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;
+  font-size:24px;line-height:1.35;letter-spacing:-.02em;text-transform:none;
+  color:var(--ink);font-weight:650;margin-bottom:12px}
+.opportunity-article section p{font-size:15px;line-height:1.78;color:#52525b}
+.opportunity-article .limitation{border:0;border-left:2px solid var(--green);background:var(--soft);
+  border-radius:0 12px 12px 0;padding:16px 20px}
+.opportunity-article blockquote{background:var(--soft);border:0;border-radius:12px;padding:12px 16px;font-size:13px}
+.opportunity-article .source a{color:var(--green);font-weight:620}
+.opportunity-article .small{color:var(--muted)}
+@media(max-width:650px){.opportunity-article{padding:20px 18px;border-radius:16px;margin-top:18px}
+  .opportunity-article h1{font-size:28px}.opportunity-article .intro{font-size:15px}}
+/* Modern executive badges, Profit Card, Action Timeline, Kill-Switch & /radar Dashboard */
+.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
+.pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
+.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
+.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
+.pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
+.pill-score{background:#18223a;color:#fff}
+.pill-profit{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pill-impact{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
+.score-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 24px;padding:14px 16px;background:#f8fafc;border:1px solid var(--line);border-radius:14px}
+.score-cell{text-align:center;font-size:12px;color:var(--muted)}.score-cell b{display:block;font-size:16px;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.score-cell.s2 b{color:#166534}.score-cell.s1 b{color:#92400e}.score-cell.s0 b{color:#991b1b}
+.profit-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border:1px solid #d7e2f8;border-radius:16px;padding:20px 22px;margin:12px 0 18px;box-shadow:0 4px 14px rgba(24,34,58,.04)}
+.pc-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pc-title{font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.pc-cell{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pc-cell.primary{border-color:#344fb0;background:#f0f4ff}
+.pc-cell span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.pc-cell strong{font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-cell.primary strong{color:#233b94}
+.pc-meta{font-size:13px;color:#334155;line-height:1.7;margin:6px 0}
+.pc-meta b{color:var(--ink)}
+.pc-inputs{width:100%;border-collapse:collapse;font-size:12px;margin:10px 0}
+.pc-inputs th,.pc-inputs td{text-align:left;padding:6px 8px;border-bottom:1px solid #e6ecf7}
+.pc-inputs th{color:var(--muted);font-weight:600}
+.pc-assumptions{margin:10px 0 0;padding-left:18px;font-size:12px;color:#475569}
+.pc-assumptions li{margin:4px 0}
+.step-timeline{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+.step-item{display:grid;grid-template-columns:34px 1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.step-num{width:30px;height:30px;border-radius:999px;background:#344fb0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0}
+.step-out{margin-top:8px;padding:8px 12px;background:#f4f7fb;border-radius:8px;font-size:13px;color:#334155}
+.kill-box{margin-top:16px;background:#fff5f5;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:0 12px 12px 0;padding:14px 18px;font-size:14px;color:#7f1d1d}
+.kill-box strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:#991b1b}
+.radar-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 24px}
+.kpi-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.kpi-box span{display:block;font-size:12px;color:var(--muted)}.kpi-box b{display:block;font-size:28px;color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
+.radar-filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:18px 0 24px;display:grid;gap:12px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter-label{font-size:12px;color:var(--muted);font-weight:600;margin-right:4px}
+.filter-chip{border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:550;transition:all .15s}
+.filter-chip:hover{border-color:#94a3b8;color:var(--ink)}
+.filter-chip.active{background:#344fb0;color:#fff;border-color:#344fb0}
+.radar-search{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;width:min(340px,100%);outline:none}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.radar-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .16s,transform .16s}
+.radar-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.radar-card h3{font-size:17px;line-height:1.45;margin:0;font-weight:650}.radar-card h3 a:hover{color:var(--green)}
+.radar-card .excerpt{font-size:13px;color:#475569;line-height:1.7;margin:0}
+.radar-card .next{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;font-size:12px;color:#344fb0}
+.lb-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:20px 0 28px;overflow-x:auto}
+.lb-table{width:100%;border-collapse:collapse;font-size:13px}
+.lb-table th,.lb-table td{text-align:left;padding:10px 10px;border-bottom:1px solid #eef2f7;vertical-align:middle}
+.lb-table th{color:var(--muted);font-weight:600;font-size:12px}
+.radar-card{cursor:pointer}
+.radar-card .why{font-size:12px;color:#1e40af;background:#eff6ff;padding:8px 11px;border-radius:10px;line-height:1.55;margin:0}
+.radar-card .card-foot{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
+.sig-open-btn{border:0;background:#eef2ff;color:#344fb0;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.sig-open-btn:hover{background:#344fb0;color:#fff}
+.sig-modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.52);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+.sig-modal-bg.open{display:flex}
+.sig-modal{background:#fff;border-radius:20px;width:min(680px,100%);max-height:86vh;overflow-y:auto;padding:28px 30px;box-shadow:0 24px 60px rgba(15,23,42,.24);position:relative}
+.sig-close{position:absolute;top:18px;right:20px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;width:32px;height:32px;font-size:18px;line-height:1}
+.sig-close:hover{color:var(--ink);background:#e2e8f0}
+.sig-modal h2{font-size:21px;line-height:1.4;margin:10px 0 12px;padding-right:36px;color:var(--ink)}
+.sig-box{background:#f8faff;border:1px solid #dbe5fb;border-radius:14px;padding:15px 18px;margin:14px 0;font-size:14px;line-height:1.8;color:#1e293b}
+.sig-box b{display:block;font-size:12px;color:#344fb0;margin-bottom:5px;letter-spacing:.04em}
+.sig-orig{background:#f8fafc;border-left:3px solid #cbd5e1;border-radius:0 10px 10px 0;padding:12px 14px;font-size:12px;color:#475569;margin:14px 0;line-height:1.65;word-break:break-word}
+.sig-modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.sig-ext-btn{display:inline-flex;align-items:center;gap:6px;background:#18223a;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
+.sig-ext-btn:hover{opacity:.88}
+/* Weekly Top 10 Picks + Daily Date Switcher + Trend Map */
+.weekly-list{display:grid;gap:16px;margin:18px 0 42px}
+.pick-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;align-items:start;transition:box-shadow .16s,transform .16s}
+.pick-card:hover{box-shadow:0 12px 32px rgba(24,34,58,.08);transform:translateY(-2px)}
+.pick-card.top-3{border-color:#c7d5f7;background:linear-gradient(120deg,#f8faff 0%,#fff 52%)}
+.rank-badge{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font:800 18px/1 InterBrand,Inter,sans-serif;background:#eef2f7;color:#475569;flex-shrink:0}
+.rank-badge.rank-1{background:linear-gradient(135deg,#f59e0b,#d97706);color:#fff;box-shadow:0 6px 16px rgba(217,119,6,.28)}
+.rank-badge.rank-2{background:linear-gradient(135deg,#3b82f6,#344fb0);color:#fff;box-shadow:0 6px 16px rgba(52,79,176,.24)}
+.rank-badge.rank-3{background:linear-gradient(135deg,#10b981,#047857);color:#fff;box-shadow:0 6px 16px rgba(4,120,87,.22)}
+.pick-body{min-width:0;display:grid;gap:10px}
+.pick-body h3{margin:0;font-size:21px;line-height:1.38;letter-spacing:-.02em;font-weight:700;color:var(--ink)}
+.pick-body h3 a:hover{color:var(--green)}
+.pick-summary{margin:0;font-size:14px;line-height:1.75;color:#475569}
+.pick-metrics{display:flex;flex-wrap:wrap;gap:12px 20px;background:#f5f7fc;border:1px solid #e3e9f6;border-radius:12px;padding:10px 14px;font-size:13px;color:#334155}
+.pick-metrics div{display:flex;align-items:baseline;gap:6px}
+.pick-metrics span{font-size:12px;color:var(--muted)}
+.pick-metrics b{color:var(--ink);font-weight:700}
+.pick-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:6px}
+.pill-top10{background:#fef3c7;color:#92400e;border:1px solid #fcd34d;font-weight:700}
+.pill-cat{background:#f1f5f9;color:#334155}
+.pill-fallback{background:#f3e8ff;color:#6b21a8}
+.day-switcher{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:16px 0 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.day-pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.day-pill{border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600;transition:all .15s}
+.day-pill:hover{border-color:#94a3b8;color:var(--ink)}
+.day-pill.active{background:var(--green);color:#fff;border-color:var(--green)}
+.day-jump{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.day-jump input{padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit;color:var(--ink)}
+.day-jump button{border:1px solid var(--green);background:#fff;color:var(--green);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.day-jump button:hover{background:var(--green);color:#fff}
+.trend-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0 28px}
+.trend-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:9px;cursor:pointer;transition:box-shadow .16s,transform .16s,border-color .16s}
+.trend-card:hover{box-shadow:0 10px 28px rgba(24,34,58,.08);transform:translateY(-2px);border-color:#b8c7ed}
+.trend-card h4{margin:0;font-size:15px;line-height:1.48;color:var(--ink);font-weight:680}
+.trend-desc{margin:0;font-size:13px;line-height:1.62;color:#475569;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.trend-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--muted)}
+.trend-foot{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center;font-size:12px}
+.trend-samples{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.trend-samples a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 13px;background:#f8fafc;border:1px solid var(--line);border-radius:10px;font-size:13px;color:var(--green);font-weight:550;word-break:break-all}
+.trend-samples a:hover{background:#eef2ff;border-color:#b8c7ed}
+/* Executive At-a-Glance + Scannable Structured Commercial Article */
+.exec-glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 20px}
+.exec-box{background:#f7f9ff;border:1px solid #dce5fa;border-radius:14px;padding:14px 16px}
+.exec-box span{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;color:#344fb0;margin-bottom:6px}
+.exec-box p{margin:0;font-size:13px;line-height:1.65;color:#1e293b}
+.chapter-pills{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0 16px;margin:0 0 8px;border-bottom:1px solid var(--line)}
+.chapter-pills a{font-size:12px;font-weight:600;color:var(--muted);background:#f4f6fb;border:1px solid var(--line);border-radius:999px;padding:5px 13px;transition:all .15s}
+.chapter-pills a:hover{background:var(--tint);color:var(--green);border-color:#b8c7ed}
+.opportunity-article .intro{background:#f5f8ff;border-left:3px solid #344fb0;border-bottom:0;border-radius:0 12px 12px 0;padding:15px 18px;font-size:15px;line-height:1.78;color:#1e293b}
+.opportunity-article section{margin-top:28px;padding-top:24px;border-top:1px solid #eef2f7}
+.opportunity-article section:first-of-type{border-top:0;padding-top:4px}
+.opportunity-article section p{font-size:15px;line-height:1.82;color:#334155;margin:0 0 12px}
+.struct-subhead{font-size:15px;font-weight:700;color:#18223a;margin:16px 0 8px;padding-left:10px;border-left:3px solid #344fb0}
+.struct-list{list-style:none;padding:0;margin:10px 0 14px;display:grid;gap:10px}
+.struct-list li{position:relative;padding:11px 14px 11px 28px;background:#fafbfe;border:1px solid #e6ecf7;border-radius:12px;font-size:14.5px;line-height:1.78;color:#334155}
+.struct-list li:before{content:'';position:absolute;left:13px;top:20px;width:6px;height:6px;border-radius:999px;background:#344fb0}
+.struct-list li b.pt-key{color:#1e3a8a;font-weight:700}
+.kill-list{margin:8px 0 0;padding-left:20px;display:grid;gap:7px}
+.kill-list li{font-size:13.5px;line-height:1.7;color:#7f1d1d}
+.radar-card.is-extra{display:none}
+.radar-more-wrap{text-align:center;margin:8px 0 36px}
+.radar-more-btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:10px 22px;font-size:13px;font-weight:600}
+.radar-more-btn:hover{border-color:var(--green);color:var(--green)}
+.nav-badge{display:inline-block;margin-left:4px;padding:1px 6px;border-radius:999px;background:#eef2ff;color:var(--green);font-size:11px;font-weight:700}
+.nav-badge.excl{background:#fef2f2;color:#b91c1c}
+.pick-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.exclude-btn{border:1px solid #f1d4d4;background:#fffafa;color:#9a3737;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:600;transition:all .15s}
+.exclude-btn:hover{background:#dc2626;border-color:#dc2626;color:#fff}
+.restore-btn{border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;border-radius:999px;padding:6px 14px;font-size:12px;font-weight:650;transition:all .15s}
+.restore-btn:hover{background:#2563eb;border-color:#2563eb;color:#fff}
+.pick-card.is-backup{display:none}
+.confirm-modal{background:#fff;border-radius:20px;width:min(460px,100%);padding:26px 28px;box-shadow:0 24px 60px rgba(15,23,42,.26);position:relative}
+.confirm-modal h3{margin:8px 0 10px;font-size:19px;line-height:1.4;color:var(--ink)}
+.confirm-target{background:#fff7f7;border:1px solid #fecaca;border-radius:12px;padding:11px 14px;font-size:14px;font-weight:650;color:#7f1d1d;margin:10px 0 12px;line-height:1.5}
+.confirm-note{margin:0 0 18px;font-size:13px;line-height:1.7;color:var(--muted)}
+.confirm-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.btn-cancel{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 18px;font-size:13px;font-weight:600}
+.btn-cancel:hover{background:#f8fafc}
+.btn-danger{border:1px solid #dc2626;background:#dc2626;color:#fff;border-radius:999px;padding:8px 18px;font-size:13px;font-weight:650}
+.btn-danger:hover{background:#b91c1c;border-color:#b91c1c}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
+</style></head><body><div class="wrap">
+<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/" class="">本周精选</a><a href="/feasible-reading/daily/" class="">每日日报</a><a href="/feasible-reading/radar/" class="">趋势与高潜池</a><a href="/feasible-reading/saved/" class="" data-nav-saved="1">收藏</a><a href="/feasible-reading/excluded/" class="" data-nav-excluded="1">已排除</a></nav></header>
+<main><section class="lead-hero"><p class="lead-warning" role="note">非商业推荐 · 证据未闭环</p><h1>待核实研究稿</h1><p>看原文能支持什么判断，以及接下来要验证什么。</p><details class="more lead-date"><summary>按研究日查看</summary><div class="archive"><a href="/feasible-reading/leads/2026-12-06/" aria-current=page>2026-12-06</a><a href="/feasible-reading/leads/2026-12-04/">2026-12-04</a><a href="/feasible-reading/leads/2026-12-03/">2026-12-03</a><a href="/feasible-reading/leads/2026-12-02/">2026-12-02</a><a href="/feasible-reading/leads/2026-12-01/">2026-12-01</a><a href="/feasible-reading/leads/2026-11-30/">2026-11-30</a><a href="/feasible-reading/leads/2026-11-29/">2026-11-29</a><a href="/feasible-reading/leads/2026-11-28/">2026-11-28</a><a href="/feasible-reading/leads/2026-11-25/">2026-11-25</a><a href="/feasible-reading/leads/2026-11-24/">2026-11-24</a><a href="/feasible-reading/leads/2026-11-23/">2026-11-23</a><a href="/feasible-reading/leads/2026-11-22/">2026-11-22</a><a href="/feasible-reading/leads/2026-11-21/">2026-11-21</a><a href="/feasible-reading/leads/2026-11-20/">2026-11-20</a><a href="/feasible-reading/leads/2026-11-19/">2026-11-19</a></div></details></section><section aria-label="本轮研究进度"><h2>本轮研究进度</h2><p class="small">证据候选 · 未轮到 12 · 查过、证据不足 21 · 已推翻 4 · 达到研究稿门槛 13</p></section><p class="small">研究日 2026-12-06 · 共 5 张</p><div class="lead-list"><article class="lead-card" id="lead-20261206-5cec277217"><header><p class="lead-warning">非商业推荐 · 证据未闭环</p><h2>待核实候选：餐厅经营者因POS客服体验放弃Toast转向Square，复杂菜单修饰项操作仍受阻</h2></header><nav class="lead-index" aria-label="待核实研究稿目录：待核实候选：餐厅经营者因POS客服体验放弃Toast转向Square，复杂菜单修饰项操作仍受阻"><ul><li><a href="#lead-20261206-5cec277217-background">背景</a></li><li><a href="#lead-20261206-5cec277217-offer">内容</a></li><li><a href="#lead-20261206-5cec277217-economics">利润</a></li><li><a href="#lead-20261206-5cec277217-fit">团队适配与外部竞争</a></li><li><a href="#lead-20261206-5cec277217-execution">执行</a></li><li><a href="#lead-20261206-5cec277217-evidence">来源与证据</a></li></ul></nav><p class="small">研究状态 · 达到研究稿门槛</p><section class="lead-chapter" id="lead-20261206-5cec277217-background"><h3>背景</h3><p><b>待核实研究稿类型</b>　尚未解决的痛点</p><p><b>当前状态</b>　未达到商业稿资格，保留为待核实研究稿（19/100，资格线 60）</p><p><b>写稿</b>　已派发，尚未进入本期精选。</p><p><b>谁遇到问题</b>　餐厅经营者</p><p><b>要解决的任务</b>　在POS系统上完成多修饰项复杂点单，并在遇到问题时获得客服支持</p><p><b>其他待对照的做法</b>　Square for Restaurants（Plus $49/月、Premium $149/月，已支持3层嵌套与单修饰项多选及工作日/24/7客服）、Toast POS、Clover（已上线COLO多修饰项）、Aloha POS、Orders.co</p></section><section class="lead-chapter" id="lead-20261206-5cec277217-offer"><h3>内容</h3><p><b>拟服务对象</b>　餐厅经营者</p><p><b>拟交付物（试做假设）</b>　若同口径比较两家POS在多修饰项点单上的操作步骤数或出错率，以及客服首次响应与解决时长，可验证“客服体验驱动更换”是否普遍；当前仅为单个经营者叙述，无付款或销量数据</p><p><b>一次交付怎么做（假设）</b></p><ol><li>用一份客户授权的样本还原现有做法，确认「在POS系统上完成多修饰项复杂点单，并在遇到问题时获得客服支持」的验收口径。</li><li>按这个口径试交付「若同口径比较两家POS在多修饰项点单上的操作步骤数或出错率，以及客服首次响应与解决时长，可验证“客服体验驱动更换”是否普遍；当前仅为单个经营者叙述，无付款或销量数据」，请实际使用者对照旧流程验收。</li></ol></section><section class="lead-chapter" id="lead-20261206-5cec277217-economics"><h3>利润</h3><p><b>月利润</b>　数据不足，无法给出可靠金额。</p><p><b>怎么算</b>　月付费客户数 ×（每位客户每月实收 − 每位客户的获客、交付和支持成本）− 月固定支出。若单客贡献为正，盈亏平衡客户数等于月固定支出除以单客贡献，向上取整。</p><p><b>还缺的数据</b>　同一买家的订单或实付凭证、同一市场、币种和收费周期的报价、月付费客户数、交付上限和月固定支出</p><p><b>利润能否持续</b>　要确认客户继续付费的原因、续费数量，以及重复交付和售后占用的时间。</p></section><section class="lead-chapter" id="lead-20261206-5cec277217-fit"><h3>团队适配与外部竞争</h3><p><b>团队画像已参与评估</b>　初步可用于试做的能力类型为技术交付能力、数据处理与工具能力。具体负责人、投入和交付案例仍需确认。</p><p><b>我们可以怎么试（假设）</b>　若同口径比较两家POS在多修饰项点单上的操作步骤数或出错率，以及客服首次响应与解决时长，可验证“客服体验驱动更换”是否普遍；当前仅为单个经营者叙述，无付款或销量数据</p><p><b>竞争对照</b>　目前缺能对应同一客户任务的具名竞品原文。</p><p><b>竞品利润</b>　当前材料缺对应产品或业务分部的利润披露。</p></section><section class="lead-chapter" id="lead-20261206-5cec277217-execution"><h3>执行</h3><ol class="lead-actions"><li><p><b>研究负责人先确认任务</b>　补齐具名替代的同任务和同条件结果。 产出一份客户、当前做法和验收标准的记录。</p></li><li><p><b>交付负责人做一次小试</b>　 只用一个经授权的样本，交付若同口径比较两家POS在多修饰项点单上的操作步骤数或出错率，以及客服首次响应与解决时长，可验证“客服体验驱动更换”是否普遍；当前仅为单个经营者叙述，无付款或销量数据。记录工时、错误和客户反馈。</p></li><li><p><b>经营负责人决定是否继续</b>　只在验收达标且有付款意愿、单客成本可解释时继续。 现有主流POS及外卖同步官方功能已解决同条件多修饰项点单，且无买家愿为外部替代工具付费的实证（当前已触发停止）</p></li></ol></section><section class="lead-chapter" id="lead-20261206-5cec277217-evidence"><h3>来源与证据</h3><p class="small"><a href="https://www.linkedin.com/posts/tawni-barbanente-ms-ba0b86117_customerexperience-customerretention-businessoperations-activity-7516588766917136384-BJGC" target="_blank" rel="noopener noreferrer">查看信号原文</a> · 事件日期：2026-10-15 · 日期依据：页面原始发布日期 · 研究日：2026-12-06</p><ol class="lead-evidence"><li id="lead-20261206-5cec277217-src-1"><a href="https://www.linkedin.com/posts/tawni-barbanente-ms-ba0b86117_customerexperience-customerretention-businessoperations-activity-7516588766917136384-BJGC" target="_blank" rel="noopener noreferrer">Sometimes the best product isn&#x27;t the one that wins your business. | Tawni Barbanente, MS</a><blockquote>I chose Square. Not because it was necessarily the better product, but because it was the better overall experience.</blockquote><p class="small">公开资料 · 2026-10-15</p></li><li id="lead-20261206-5cec277217-src-4"><a href="https://vocus.cc/article/6a0083d7fd89780001622651" target="_blank" rel="noopener noreferrer">我幫上櫃公司 91APP-iCHEF 免費 debug，全台店家客單價被薛｜萬合天宜4Force觀點</a><blockquote>我花了一個下午自己 reproduce： - 進 Uber Eats 後台手動開啟複數選取 → 前台正常 - 在 iCHEF 後台執行同步（publish）→ Uber Eats 被強制覆蓋回單選</blockquote><p class="small">公开资料 · 2026-05-10</p></li><li id="lead-20261206-5cec277217-src-5"><a href="https://support.toasttab.com/article/Duplicate-Modifiers-in-Online-Ordering" target="_blank" rel="noopener noreferrer">Set Up and Use Multiple Modifier Selection</a><blockquote>No, if a modifier has nested selections, selecting same/multiple of the top-level modofier is not supported.</blockquote><p class="small">一手成交或买方单据</p></li><li id="lead-20261206-5cec277217-src-6"><a href="https://community.squareup.com/t5/Feature-Requests/Nested-Modifiers/idi-p/789299" target="_blank" rel="noopener noreferrer">Nested Modifiers - The Square Community</a><blockquote>One of the biggest drawbacks to Square for Restaurant’s menu feature is the inability to nest products beyond Item &gt; Modifier.</blockquote><p class="small">社区帖或论坛评论 · 2025-04-09</p></li><li id="lead-20261206-5cec277217-src-9"><a href="https://squareup.com/help/us/en/article/5119-create-and-manage-item-modifiers" target="_blank" rel="noopener noreferrer">Create and edit modifiers | Square Support Center - United States</a><blockquote>If your menu requires multi-level modifier customization (for example, choosing a crust type, then choosing a stuffing for that crust), you can nest modifier sets inside other modifier sets. - Maximum nesting depth: 3 levels</blockquote><p class="small">供应商自述</p></li><li id="lead-20261206-5cec277217-src-10"><a href="https://clover.uservoice.com/forums/963884-restaurant/suggestions/49669586-allow-multiple-modifier-selection-on-colo" target="_blank" rel="noopener noreferrer">Allow multiple modifier selection on COLO – Clover UserVoice</a><blockquote>Multiple Modifiers was released in October and enabled by default for all products supporting the use case. Please check your Online Store sites to configure this.</blockquote><p class="small">社区帖或论坛评论</p></li><li id="lead-20261206-5cec277217-src-2"><a href="https://www.linkedin.com/posts/tawni-barbanente-ms-ba0b86117_customerexperience-customerretention-businessoperations-activity-7516588766917136384-BJGC" target="_blank" rel="noopener noreferrer">Sometimes the best product isn&#x27;t the one that wins your business. | Tawni Barbanente, MS</a><blockquote>Square: The back-end is incredibly user-friendly, making it easy to manage the business. However, when it comes to menu items with multiple modifiers and more complex ordering needs, it can be a bit challenging.</blockquote><p class="small">一手成交或买方单据 · 2026-10-15</p></li><li id="lead-20261206-5cec277217-src-3"><a href="https://www.linkedin.com/posts/tawni-barbanente-ms-ba0b86117_customerexperience-customerretention-businessoperations-activity-7516588766917136384-BJGC" target="_blank" rel="noopener noreferrer">Sometimes the best product isn&#x27;t the one that wins your business. | Tawni Barbanente, MS</a><blockquote>Unfortunately, my experiences with Toast&#x27;s customer service were consistently frustrating, while Square&#x27;s support was significantly better. So when it came time to decide which platform to move forward with, I chose Square.</blockquote><p class="small">公开资料 · 2026-10-15</p></li><li id="lead-20261206-5cec277217-src-7"><a href="https://vocus.cc/article/6a0083d7fd89780001622651" target="_blank" rel="noopener noreferrer">我幫上櫃公司 91APP-iCHEF 免費 debug，全台店家客單價被薛｜萬合天宜4Force觀點</a><blockquote>我們是火鍋外送品牌，使用 iCHEF POS 串接 Uber Eats 與 foodpanda。火鍋的核心加購邏輯是：客人可以重複點同一種肉片，例如豬肉片×2、牛肉片×1。這在餐飲業叫做 Quantity in Modifiers，不是什麼新功能。 現況： - foodpanda：正常 - Uber Eats：同一品項只能選一份（單選方塊）</blockquote><p class="small">公开资料 · 2026-05-10</p></li></ol><p class="small">本候选补证查询 · 有返回 7。有返回还需核对原文能否支持各项判断。</p><details class="commercial-lead-audit"><summary>证据核对记录</summary><details class="commercial-audit"><summary>验证待办</summary><p class="small">只生成待办，不搜索、不外联。缺少所需证据时，该项仍待核实。</p><ol class="lead-actions"><li><b>缺口：优势</b> · 目标角色：资产权利方与作出续约或换供决定的买家<p>要查：合同或条款中的归属、留存与复用约定，买方续约或换供理由</p><p>问题：新进入者能合法留存和复用什么？买家的续约或换供记录是否显示这项资产有价值？</p><p class="small">可判定为通过：权利约定允许留存与复用，且买方记录显示它影响定价或留存</p><p class="small">可判定为否定：合同禁止留存或复用所声称的资产，或同条件买家记录显示该资产未形成所声称的优势</p></li><li><b>缺口：经济性</b> · 目标角色：披露实际收入与履约成本的经营方<p>要查：实收或结算记录、成交单据和同一交付范围内的成本明细</p><p>问题：每个收费单位实际收到多少？扣掉获客、交付与售后的成本后还能留下多少？</p><p class="small">可判定为通过：能够用同口径的实收与主要成本核算单位利润，且结果可留存利润</p><p class="small">可判定为否定：同口径的实收和成本显示该收费单位无法留存利润</p></li><li><b>缺口：需求</b> · 目标角色：待核实的客户角色：实际使用者、采购方与付款方<p>要查：买方发出的采购、验收或续约记录，以及主动披露的使用和付款记录</p><p>问题：谁在执行这项任务、谁实际付款、是否复购？记录能确认到哪一步？</p><p class="small">可判定为通过：同一客户任务有买方一手使用或验收记录；付费和复购分别有对应记录</p><p class="small">可判定为否定：买方原始记录确认所声称的采购、使用或续约并未发生，或实际对应另一项任务</p></li></ol></details><p class="small">证据类型：公开资料、一手成交或买方单据、社区帖或论坛评论、供应商自述</p><h4>原文定位</h4><ol class="lead-evidence"><li><a href="#lead-20261206-5cec277217-src-1">回到原文摘录</a><p class="small">字符区间 1162–1278 · 正文 sha256 <code>3a32e5f63c7c456b9e3668e7473f67bf3464171992266f8bcc7688a41dec15dc</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-5cec277217-src-4">回到原文摘录</a><p class="small">字符区间 443–541 · 正文 sha256 <code>7a2091ff52ecd21305c3c9e255c41f5683eff7922a597fefd489fd87d653da8d</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-5cec277217-src-5">回到原文摘录</a><p class="small">字符区间 2097–2205 · 正文 sha256 <code>3ee80ff9f213cf9073a32e6c5533c2c546de7281c69469f56ee388f8bd92816f</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-5cec277217-src-6">回到原文摘录</a><p class="small">字符区间 424–550 · 正文 sha256 <code>e562e887a83cfc61ac29784a849bb35ac273d073ec620dad127dbca1fbfad67d</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-5cec277217-src-9">回到原文摘录</a><p class="small">字符区间 6841–7065 · 正文 sha256 <code>02509602cac5fd94a49e8f940c9310848c447d5576e0e7064dffd497f9ea0260</code> · 信号观察原文（Square）</p></li><li><a href="#lead-20261206-5cec277217-src-10">回到原文摘录</a><p class="small">字符区间 755–918 · 正文 sha256 <code>0735c9178aa91f810899e538912c619aa81be9b67a840624e776709c94f71e92</code> · 信号观察原文（AdminAnonymous (Admin, Clover)）</p></li><li><a href="#lead-20261206-5cec277217-src-2">回到原文摘录</a><p class="small">字符区间 505–716 · 正文 sha256 <code>3a32e5f63c7c456b9e3668e7473f67bf3464171992266f8bcc7688a41dec15dc</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-5cec277217-src-3">回到原文摘录</a><p class="small">字符区间 954–1177 · 正文 sha256 <code>3a32e5f63c7c456b9e3668e7473f67bf3464171992266f8bcc7688a41dec15dc</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-5cec277217-src-7">回到原文摘录</a><p class="small">字符区间 271–442 · 正文 sha256 <code>7a2091ff52ecd21305c3c9e255c41f5683eff7922a597fefd489fd87d653da8d</code> · 筛选与补证原文</p></li></ol><h4>四维状态</h4><div class="lead-dims" role="region" aria-label="四维状态表" tabindex="0"><table><thead><tr><th>维度</th><th>状态</th><th>依据 / 缺口</th></tr></thead><tbody><tr><th>需求</th><td class="status-unknown">未确认</td><td>未完成四维核验；补齐具名替代的同任务和同条件结果。</td></tr><tr><th>进入</th><td class="status-unknown">未确认</td><td>未完成四维核验；补齐具名替代的同任务和同条件结果。</td></tr><tr><th>优势</th><td class="status-unknown">未确认</td><td>未完成四维核验；补齐具名替代的同任务和同条件结果。</td></tr><tr><th>经济性</th><td class="status-unknown">未确认</td><td>未完成四维核验；补齐具名替代的同任务和同条件结果。</td></tr></tbody></table></div><h4>三类发现</h4><p><b>真实且尚未解决的需求</b> · 待核实线索 · 缺口或替代核查待补</p><h4>研究评分</h4><p>总分 19/100</p><ul><li>竞争与切入 15</li><li>需求强度 35</li><li>我们为什么能进入 10</li><li>我们可执行性 15</li><li>利润空间 15</li><li>付费意愿 20</li></ul></details></section></article><article class="lead-card" id="lead-20261206-cd3d88de8e"><header><p class="lead-warning">非商业推荐 · 证据未闭环</p><h2>待核实候选：应用更新清空新订单自定义数据，商户被迫取消订单</h2></header><nav class="lead-index" aria-label="待核实研究稿目录：待核实候选：应用更新清空新订单自定义数据，商户被迫取消订单"><ul><li><a href="#lead-20261206-cd3d88de8e-background">背景</a></li><li><a href="#lead-20261206-cd3d88de8e-offer">内容</a></li><li><a href="#lead-20261206-cd3d88de8e-economics">利润</a></li><li><a href="#lead-20261206-cd3d88de8e-fit">团队适配与外部竞争</a></li><li><a href="#lead-20261206-cd3d88de8e-execution">执行</a></li><li><a href="#lead-20261206-cd3d88de8e-evidence">来源与证据</a></li></ul></nav><p class="small">研究状态 · 达到研究稿门槛</p><section class="lead-chapter" id="lead-20261206-cd3d88de8e-background"><h3>背景</h3><p><b>待核实研究稿类型</b>　尚未解决的痛点</p><p><b>当前状态</b>　未达到商业稿资格，保留为待核实研究稿（20/100，资格线 60）</p><p><b>写稿</b>　已派发，尚未进入本期精选。</p><p><b>谁遇到问题</b>　使用Globo Product Options的商户（如美国Hopicustom） <a class="ref" href="#lead-20261206-cd3d88de8e-src-12">[1]</a></p><p><b>要解决的任务</b>　在订单上保留客户提交的商品选项自定义数据并履约 <a class="ref" href="#lead-20261206-cd3d88de8e-src-12">[1]</a></p><p><b>其他待对照的做法</b>　Globo Product Options 官方订单留存与主题嵌入、Podifai（webhook 订单归档与 Flow 路由）、Cloudlift Live Product Options（订单选项归档、data-live-cart-add 与 Copy to cart）、Infinite Options、HulkApps Product Options</p></section><section class="lead-chapter" id="lead-20261206-cd3d88de8e-offer"><h3>内容</h3><p><b>拟服务对象</b>　使用Globo Product Options的商户（如美国Hopicustom）</p><p><b>拟交付物（试做假设）</b>　若自定义选项数据在订单创建后被应用更新覆盖，商户需人工核对并取消/重建订单；可查证该商户是否改用其他选项应用或改为线下记录，以及订单取消量是否随之变化</p><p><b>一次交付怎么做（假设）</b></p><ol><li>用一份客户授权的样本还原现有做法，确认「在订单上保留客户提交的商品选项自定义数据并履约」的验收口径。</li><li>按这个口径试交付「若自定义选项数据在订单创建后被应用更新覆盖，商户需人工核对并取消/重建订单；可查证该商户是否改用其他选项应用或改为线下记录，以及订单取消量是否随之变化」，请实际使用者对照旧流程验收。</li></ol></section><section class="lead-chapter" id="lead-20261206-cd3d88de8e-economics"><h3>利润</h3><p><b>月利润</b>　数据不足，无法给出可靠金额。</p><p><b>怎么算</b>　月付费客户数 ×（每位客户每月实收 − 每位客户的获客、交付和支持成本）− 月固定支出。若单客贡献为正，盈亏平衡客户数等于月固定支出除以单客贡献，向上取整。</p><p><b>还缺的数据</b>　同一市场、币种和收费周期的报价、月付费客户数、交付上限和月固定支出</p><p><b>利润能否持续</b>　要确认客户继续付费的原因、续费数量，以及重复交付和售后占用的时间。</p></section><section class="lead-chapter" id="lead-20261206-cd3d88de8e-fit"><h3>团队适配与外部竞争</h3><p><b>团队画像已参与评估</b>　初步可用于试做的能力类型为技术交付能力、数据处理与工具能力。具体负责人、投入和交付案例仍需确认。</p><p><b>我们可以怎么试（假设）</b>　若自定义选项数据在订单创建后被应用更新覆盖，商户需人工核对并取消/重建订单；可查证该商户是否改用其他选项应用或改为线下记录，以及订单取消量是否随之变化</p><p><b>竞争对照</b>　目前缺能对应同一客户任务的具名竞品原文。</p><p><b>竞品利润</b>　当前材料缺对应产品或业务分部的利润披露。</p></section><section class="lead-chapter" id="lead-20261206-cd3d88de8e-execution"><h3>执行</h3><ol class="lead-actions"><li><p><b>研究负责人先确认任务</b>　原文标明属于其他市场的证据不能计入当前候选。 产出一份客户、当前做法和验收标准的记录。</p></li><li><p><b>交付负责人做一次小试</b>　 只用一个经授权的样本，交付若自定义选项数据在订单创建后被应用更新覆盖，商户需人工核对并取消/重建订单；可查证该商户是否改用其他选项应用或改为线下记录，以及订单取消量是否随之变化。记录工时、错误和客户反馈。</p></li><li><p><b>经营负责人决定是否继续</b>　只在验收达标且有付款意愿、单客成本可解释时继续。 已确认同条件下存在成熟可用替代且无技术差异，当前即可停止立项研究</p></li></ol></section><section class="lead-chapter" id="lead-20261206-cd3d88de8e-evidence"><h3>来源与证据</h3><p class="small"><a href="https://appnavigator.io/app/easify-product-options/reviews?rating=3" target="_blank" rel="noopener noreferrer">查看信号原文</a> · 事件日期：未知 · 日期依据：未知 · 研究日：2026-12-06</p><ol class="lead-evidence"><li id="lead-20261206-cd3d88de8e-src-12"><a href="https://appnavigator.io/app/easify-product-options/reviews?rating=3" target="_blank" rel="noopener noreferrer">Easify Custom … | AppNavigator</a><blockquote>App sometimes just doesn&#x27;t work/show up for customers meaning i get sales with no variants chosen. Some of our variants have an upcharge, so I then have to cancel the order &amp; have customers re-order which costs time, money, &amp; confusion.</blockquote><p class="small">一手成交或买方单据</p></li><li id="lead-20261206-cd3d88de8e-src-1"><a href="https://apps.shopify.com/product-options-pro/reviews?ratings%5B%5D=1&amp;sort_by=newest" target="_blank" rel="noopener noreferrer">Shopify应用低评分评论样本：product-options-pro</a><blockquote>[评论ID 2169664] April 19, 2026 App updates are constantly wiping out custom data on my new orders, forcing me to cancel them. I am very disappointed that no effective solution has been offered to resolve this problem yet Hopicustom United States Over 1 year using the app</blockquote><p class="small">社区帖或论坛评论</p></li><li id="lead-20261206-cd3d88de8e-src-3"><a href="https://community.shopify.com/t/why-cant-i-see-customer-selections-in-infinite-options-by-shoppad/135458/1" target="_blank" rel="noopener noreferrer">Why can&#x27;t I see customer selections in Infinite Options by ShopPad?</a><blockquote>When receiving their order, I can see that the customer purchased the product “6BOX” but I cannot see the six brownie selections. This does not happen with all orders - Only some, but I am still constantly finding my self having to personally reach out to customers and ask them to tell me the selection they have chosen as it is missing.</blockquote><p class="small">社区帖或论坛评论</p></li><li id="lead-20261206-cd3d88de8e-src-4"><a href="https://community.shopify.com/t/variants-product-options-arent-showing-in-orders-sometime-it-shows-and-sometime-it-doesnt/99366/1" target="_blank" rel="noopener noreferrer">Variants &amp; Product Options aren&#x27;t showing in orders. Sometime it shows and sometime it doesn&#x27;t</a><blockquote>I’m using an app G:Variants &amp; Product Options In order get more info on my order, it was working pretty well but since 2 days Sometime it shows and sometime i doesn’t. All the field are required &amp; customer is saying they are selecting each section without any error. But as you can see in pictures attached. These just 2 are example. Many order have same issue.</blockquote><p class="small">社区帖或论坛评论 · 2022-02-14</p></li><li id="lead-20261206-cd3d88de8e-src-6"><a href="https://community.shopify.com/t/variants-product-options-arent-showing-in-orders-sometime-it-shows-and-sometime-it-doesnt/99366" target="_blank" rel="noopener noreferrer">Variants &amp; Product Options aren&#x27;t showing in orders. Sometime it shows and sometime it doesn&#x27;t</a><blockquote>I’m using an app G:Variants &amp; Product Options In order get more info on my order, it was working pretty well but since 2 days Sometime it shows and sometime i doesn’t. All the field are required &amp; customer is saying they are selecting each section without any error. But as you can see in pictures attached. These just 2 are example. Many order have same issue.</blockquote><p class="small">社区帖或论坛评论 · 2022-02-14</p></li><li id="lead-20261206-cd3d88de8e-src-7"><a href="https://apps.shopify.com/reviews/1918699" target="_blank" rel="noopener noreferrer">Reviews: Globo Product Options, Variant - Product personalizer, custom product option w/ variant options | Shopify App Store</a><blockquote>The app often stops working without any changes on our side, things randomly reset, and orders are incorrectly flagged as if engraving was added when it wasn’t. Unfortunately, support just blames the setup instead of helping to fix the actual problems.</blockquote><p class="small">一手成交或买方单据</p></li><li id="lead-20261206-cd3d88de8e-src-2"><a href="https://apps.shopify.com/product-options-pro/reviews?ratings%5B%5D=1&amp;sort_by=newest" target="_blank" rel="noopener noreferrer">Shopify应用低评分评论样本：product-options-pro</a><blockquote>Had the app for years at the highest level with no problems, then randomly stopped working on some products, conditional formatting completely wrong. Spoke to the chat, advised they had fixed, used once then broke again.</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-cd3d88de8e-src-5"><a href="https://apps.shopify.com/product-options-pro/reviews?ratings%5B%5D=1&amp;sort_by=newest" target="_blank" rel="noopener noreferrer">Shopify应用低评分评论样本：product-options-pro</a><blockquote>App updates are constantly wiping out custom data on my new orders, forcing me to cancel them. I am very disappointed that no effective solution has been offered to resolve this problem yet Hopicustom United States Over 1 year using the app [评论ID 2161705] April 14, 2026</blockquote><p class="small">社区帖或论坛评论</p></li><li id="lead-20261206-cd3d88de8e-src-8"><a href="https://apps.shopify.com/product-options-pro/reviews?ratings%5B%5D=1&amp;sort_by=newest" target="_blank" rel="noopener noreferrer">Shopify应用低评分评论样本：product-options-pro</a><blockquote>To have an eCommerce site down for over 24 hours is unacceptable</blockquote><p class="small">公开资料</p></li></ol><p class="small">本候选补证查询 · 有返回 5。有返回还需核对原文能否支持各项判断。</p><details class="commercial-lead-audit"><summary>证据核对记录</summary><details class="commercial-audit"><summary>验证待办</summary><p class="small">只生成待办，不搜索、不外联。缺少所需证据时，该项仍待核实。</p><ol class="lead-actions"><li><b>缺口：优势</b> · 目标角色：资产权利方与作出续约或换供决定的买家<p>要查：合同或条款中的归属、留存与复用约定，买方续约或换供理由</p><p>问题：新进入者能合法留存和复用什么？买家的续约或换供记录是否显示这项资产有价值？</p><p class="small">可判定为通过：权利约定允许留存与复用，且买方记录显示它影响定价或留存</p><p class="small">可判定为否定：合同禁止留存或复用所声称的资产，或同条件买家记录显示该资产未形成所声称的优势</p></li><li><b>缺口：经济性</b> · 目标角色：披露实际收入与履约成本的经营方<p>要查：实收或结算记录、成交单据和同一交付范围内的成本明细</p><p>问题：每个收费单位实际收到多少？扣掉获客、交付与售后的成本后还能留下多少？</p><p class="small">可判定为通过：能够用同口径的实收与主要成本核算单位利润，且结果可留存利润</p><p class="small">可判定为否定：同口径的实收和成本显示该收费单位无法留存利润</p></li><li><b>缺口：需求</b> · 目标角色：待核实的客户角色：实际使用者、采购方与付款方<p>要查：买方发出的采购、验收或续约记录，以及主动披露的使用和付款记录</p><p>问题：谁在执行这项任务、谁实际付款、是否复购？记录能确认到哪一步？</p><p class="small">可判定为通过：同一客户任务有买方一手使用或验收记录；付费和复购分别有对应记录</p><p class="small">可判定为否定：买方原始记录确认所声称的采购、使用或续约并未发生，或实际对应另一项任务</p></li></ol></details><p class="small">证据类型：一手成交或买方单据、社区帖或论坛评论、公开资料</p><h4>原文定位</h4><ol class="lead-evidence"><li><a href="#lead-20261206-cd3d88de8e-src-12">回到原文摘录</a><p class="small">字符区间 1030–1266 · 正文 sha256 <code>b0978144e26016c2beb65e89c870e67459aba04dd8af52b89e0a88dd939380eb</code> · 候选支持原文</p></li><li><a href="#lead-20261206-cd3d88de8e-src-1">回到原文摘录</a><p class="small">字符区间 2670–2940 · 正文 sha256 <code>cc22ef4c10ccfe75aa8ded0eb5ecb4fb93ce644445ff8fd248497520374a1ad8</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-cd3d88de8e-src-3">回到原文摘录</a><p class="small">字符区间 656–994 · 正文 sha256 <code>954f71351a7ac350d44e6bbca35d3e9a4a24c3b0a66e1f6154dded8c41f28810</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-cd3d88de8e-src-4">回到原文摘录</a><p class="small">字符区间 46–407 · 正文 sha256 <code>eff6bb5d73e7c7a220164eac4cc0fac78480b76ece50ebe26237d47c4bed4bdc</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-cd3d88de8e-src-6">回到原文摘录</a><p class="small">字符区间 46–407 · 正文 sha256 <code>eff6bb5d73e7c7a220164eac4cc0fac78480b76ece50ebe26237d47c4bed4bdc</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-cd3d88de8e-src-7">回到原文摘录</a><p class="small">字符区间 1107–1359 · 正文 sha256 <code>a45c75acf2baa247f881e426fe5c3a11d75680b481bb719734330f0084178b95</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-cd3d88de8e-src-2">回到原文摘录</a><p class="small">字符区间 853–1073 · 正文 sha256 <code>cc22ef4c10ccfe75aa8ded0eb5ecb4fb93ce644445ff8fd248497520374a1ad8</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-cd3d88de8e-src-5">回到原文摘录</a><p class="small">字符区间 2700–2970 · 正文 sha256 <code>cc22ef4c10ccfe75aa8ded0eb5ecb4fb93ce644445ff8fd248497520374a1ad8</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-cd3d88de8e-src-8">回到原文摘录</a><p class="small">字符区间 1370–1434 · 正文 sha256 <code>cc22ef4c10ccfe75aa8ded0eb5ecb4fb93ce644445ff8fd248497520374a1ad8</code> · 筛选与补证原文</p></li></ol><h4>四维状态</h4><div class="lead-dims" role="region" aria-label="四维状态表" tabindex="0"><table><thead><tr><th>维度</th><th>状态</th><th>依据 / 缺口</th></tr></thead><tbody><tr><th>需求</th><td class="status-unknown">未确认</td><td>未完成四维核验；原文标明属于其他市场的证据不能计入当前候选。</td></tr><tr><th>进入</th><td class="status-unknown">未确认</td><td>未完成四维核验；原文标明属于其他市场的证据不能计入当前候选。</td></tr><tr><th>优势</th><td class="status-unknown">未确认</td><td>未完成四维核验；原文标明属于其他市场的证据不能计入当前候选。</td></tr><tr><th>经济性</th><td class="status-unknown">未确认</td><td>未完成四维核验；原文标明属于其他市场的证据不能计入当前候选。</td></tr></tbody></table></div><h4>三类发现</h4><p><b>真实且尚未解决的需求</b> · 待核实线索 · 缺口或替代核查待补</p><h4>研究评分</h4><p>总分 20/100</p><ul><li>竞争与切入 10</li><li>需求强度 25</li><li>我们为什么能进入 15</li><li>我们可执行性 30</li><li>利润空间 15</li><li>付费意愿 20</li></ul></details></section></article><article class="lead-card" id="lead-20261206-48f9aaa1ee"><header><p class="lead-warning">非商业推荐 · 证据未闭环</p><h2>待核实候选：AI代理与CLI代理在凭据注入后仍可通过输出泄漏密钥</h2></header><nav class="lead-index" aria-label="待核实研究稿目录：待核实候选：AI代理与CLI代理在凭据注入后仍可通过输出泄漏密钥"><ul><li><a href="#lead-20261206-48f9aaa1ee-background">背景</a></li><li><a href="#lead-20261206-48f9aaa1ee-offer">内容</a></li><li><a href="#lead-20261206-48f9aaa1ee-economics">利润</a></li><li><a href="#lead-20261206-48f9aaa1ee-fit">团队适配与外部竞争</a></li><li><a href="#lead-20261206-48f9aaa1ee-execution">执行</a></li><li><a href="#lead-20261206-48f9aaa1ee-evidence">来源与证据</a></li></ul></nav><p class="small">研究状态 · 达到研究稿门槛</p><section class="lead-chapter" id="lead-20261206-48f9aaa1ee-background"><h3>背景</h3><p><b>待核实研究稿类型</b>　尚未解决的痛点</p><p><b>当前状态</b>　未达到商业稿资格，保留为待核实研究稿（32/100，资格线 60）</p><p><b>写稿</b>　已派发，尚未进入本期精选。</p><p><b>谁遇到问题</b>　AI代理及CLI代理开发者（包括OpenClaw及常规CLI代理使用者）</p><p><b>要解决的任务</b>　在代理运行过程中安全管理API凭据并防止密钥泄漏</p><p><b>其他待对照的做法</b>　本地开源脱敏/代理工具（leaktap、aquaman、fnox、nono、mcp-warden、vaultproxy）、商业密钥与执行层工具（Envs.AI、AgentShield、Swytchcode、1Password op run、Doppler、Infisical、HashiCorp Vault）及代理宿主内置沙箱脱敏（Claude Code实验性network.tlsTerminate、Codex开发中默认关闭、Docker Sandboxes、NVIDIA OpenShell）</p></section><section class="lead-chapter" id="lead-20261206-48f9aaa1ee-offer"><h3>内容</h3><p><b>拟服务对象</b>　AI代理及CLI代理开发者（包括OpenClaw及常规CLI代理使用者）</p><p><b>拟交付物（试做假设）</b>　若在代理执行链路中引入输出级密钥脱敏或使代理无法直接读取原始密钥的代理隔离机制，可降低密钥通过聊天、日志和提交信息泄漏的风险</p><p><b>一次交付怎么做（假设）</b></p><ol><li>用一份客户授权的样本还原现有做法，确认「在代理运行过程中安全管理API凭据并防止密钥泄漏」的验收口径。</li><li>按这个口径试交付「若在代理执行链路中引入输出级密钥脱敏或使代理无法直接读取原始密钥的代理隔离机制，可降低密钥通过聊天、日志和提交信息泄漏的风险」，请实际使用者对照旧流程验收。</li></ol></section><section class="lead-chapter" id="lead-20261206-48f9aaa1ee-economics"><h3>利润</h3><p><b>月利润</b>　数据不足，无法给出可靠金额。</p><p><b>怎么算</b>　月付费客户数 ×（每位客户每月实收 − 每位客户的获客、交付和支持成本）− 月固定支出。若单客贡献为正，盈亏平衡客户数等于月固定支出除以单客贡献，向上取整。</p><p><b>还缺的数据</b>　同一市场、币种和收费周期的报价、月付费客户数、交付上限和月固定支出</p><p><b>利润能否持续</b>　要确认客户继续付费的原因、续费数量，以及重复交付和售后占用的时间。</p></section><section class="lead-chapter" id="lead-20261206-48f9aaa1ee-fit"><h3>团队适配与外部竞争</h3><p><b>团队画像已参与评估</b>　初步可用于试做的能力类型为技术交付能力。具体负责人、投入和交付案例仍需确认。</p><p><b>我们可以怎么试（假设）</b>　若在代理执行链路中引入输出级密钥脱敏或使代理无法直接读取原始密钥的代理隔离机制，可降低密钥通过聊天、日志和提交信息泄漏的风险</p><p><b>竞争对照</b>　目前缺能对应同一客户任务的具名竞品原文。</p><p><b>竞品利润</b>　当前材料缺对应产品或业务分部的利润披露。</p></section><section class="lead-chapter" id="lead-20261206-48f9aaa1ee-execution"><h3>执行</h3><ol class="lead-actions"><li><p><b>研究负责人先确认任务</b>　原文标明属于其他市场的证据不能计入当前候选。 产出一份客户、当前做法和验收标准的记录。</p></li><li><p><b>交付负责人做一次小试</b>　 只用一个经授权的样本，交付若在代理执行链路中引入输出级密钥脱敏或使代理无法直接读取原始密钥的代理隔离机制，可降低密钥通过聊天、日志和提交信息泄漏的风险。记录工时、错误和客户反馈。</p></li><li><p><b>经营负责人决定是否继续</b>　只在验收达标且有付款意愿、单客成本可解释时继续。 若Claude Code与Codex将掩码输入与出口脱敏设为默认开启且解决记录留存问题，或目标开发者访谈普遍表明leaktap/aquaman等免费开源方案已够用且对独立第三方产品零付费意愿，则直接放弃（reject）</p></li></ol></section><section class="lead-chapter" id="lead-20261206-48f9aaa1ee-evidence"><h3>来源与证据</h3><p class="small"><a href="https://news.ycombinator.com/item?id=47457197" target="_blank" rel="noopener noreferrer">查看信号原文</a> · 事件日期：2026-03-20 · 日期依据：页面原始发布日期 · 研究日：2026-12-06</p><ol class="lead-evidence"><li id="lead-20261206-48f9aaa1ee-src-1"><a href="https://news.ycombinator.com/item?id=47457197" target="_blank" rel="noopener noreferrer">We saw how 30 AI agent projects handle authorization-93% use unscoped API keys</a><blockquote>even with perfect credential injection, agents can still leak secrets through their output. An agent that received a key via a proxy can print it into a chat window, a log, or a commit message.</blockquote><p class="small">公开资料 · 2026-03-20T16:47:30+00:00</p></li><li id="lead-20261206-48f9aaa1ee-src-2"><a href="https://github.com/anthropics/claude-code/issues/83724" target="_blank" rel="noopener noreferrer">[BUG] OPUS 5 NERFED BY ANTROPIC: IT LEAKED A LIVE SUPABASE SECRET, wastes tokens on unproductive edit loops &amp; repeatedly ignores rules set by the user.</a><blockquote>The user had to treat it as compromised and rotate credentials, costing roughly one hour of unplanned work.</blockquote><p class="small">供应商自述</p></li><li id="lead-20261206-48f9aaa1ee-src-3"><a href="https://github.com/anthropics/claude-code/issues/90301" target="_blank" rel="noopener noreferrer">[Security] No sanctioned channel to hand Claude a secret — a map of 18 open requests and the minimal primitive that unblocks them</a><blockquote>PreToolUse can rewrite a tool&#x27;s arguments via updatedInput, so a hook can rewrite a command — but whatever it writes there becomes the tool input and is recorded, so the secret still lands in the transcript. PostToolUse has no updatedOutput counterpart.</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-48f9aaa1ee-src-5"><a href="https://keystore.io/blog/why-agents-shouldnt-hold-keys" target="_blank" rel="noopener noreferrer">Why AI Agents Should Never Hold API Keys — Keystore Blog</a><blockquote>In February 2026, a three-person startup woke up to an $82,314 bill from Google Cloud. Their Gemini API key had been stolen, and in 48 hours the attacker ran up a 46,000% increase in usage. The key had been sitting in a .env file accessible to their development agent.</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-48f9aaa1ee-src-6"><a href="https://aquaman.sh/docs/compare" target="_blank" rel="noopener noreferrer">aquaman vs other agent credential tools</a><blockquote>On the coding-agent path the wrapped command receives the real value for its lifetime. Output redaction catches accidental exposure, not a command that deliberately transforms the value.</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-48f9aaa1ee-src-8"><a href="https://github.com/vssinghh/leaktap" target="_blank" rel="noopener noreferrer">Show HN: Leaktap, find and scrub secrets in Claude/Codex/MCP logs</a><blockquote>Find and scrub leaked secrets in local AI coding logs, SQLite state, MCP configs, and plugins, or wrap live CLI and MCP sessions to stop secrets from leaving your machine.</blockquote><p class="small">供应商自述 · 2026-12-01T16:35:00+00:00</p></li><li id="lead-20261206-48f9aaa1ee-src-4"><a href="https://github.com/anthropics/claude-code/issues/83724" target="_blank" rel="noopener noreferrer">[BUG] OPUS 5 NERFED BY ANTROPIC: IT LEAKED A LIVE SUPABASE SECRET, wastes tokens on unproductive edit loops &amp; repeatedly ignores rules set by the user.</a><blockquote>the model printed a live Supabase secret into the chat transcript. In a session a few days before this one, the model echoed the user&#x27;s Supabase secret value into chat rather than referencing it by name or passing it unechoed. The secret was thereby written into the conversation transcript and into whatever logging and retention that transcript is subject to.</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-48f9aaa1ee-src-7"><a href="https://aquaman.sh/docs/compare" target="_blank" rel="noopener noreferrer">aquaman vs other agent credential tools</a><blockquote>Claude Code sandbox credentials (built in) | At egress in mask mode, which needs the sandbox and the experimental network.tlsTerminate setting | Environment variables and files on the machine | No | None documented | | Codex credential masking (built in) | At egress. Under development and off by default</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-48f9aaa1ee-src-10"><a href="https://github.com/vssinghh/leaktap" target="_blank" rel="noopener noreferrer">Show HN: Leaktap, find and scrub secrets in Claude/Codex/MCP logs</a><blockquote>Live wrapping supports Claude Code (claude), Codex CLI (codex), Antigravity CLI (agy), and local MCP servers. Offline scan also checks configs and state left by Cursor, Windsurf, Cline, Roo Code, Zed, Continue, Aider, and similar editors.</blockquote><p class="small">公开资料 · 2026-12-01T16:35:00+00:00</p></li></ol><details class="commercial-lead-audit"><summary>证据核对记录</summary><details class="commercial-audit"><summary>验证待办</summary><p class="small">只生成待办，不搜索、不外联。缺少所需证据时，该项仍待核实。</p><ol class="lead-actions"><li><b>缺口：优势</b> · 目标角色：资产权利方与作出续约或换供决定的买家<p>要查：合同或条款中的归属、留存与复用约定，买方续约或换供理由</p><p>问题：新进入者能合法留存和复用什么？买家的续约或换供记录是否显示这项资产有价值？</p><p class="small">可判定为通过：权利约定允许留存与复用，且买方记录显示它影响定价或留存</p><p class="small">可判定为否定：合同禁止留存或复用所声称的资产，或同条件买家记录显示该资产未形成所声称的优势</p></li><li><b>缺口：经济性</b> · 目标角色：披露实际收入与履约成本的经营方<p>要查：实收或结算记录、成交单据和同一交付范围内的成本明细</p><p>问题：每个收费单位实际收到多少？扣掉获客、交付与售后的成本后还能留下多少？</p><p class="small">可判定为通过：能够用同口径的实收与主要成本核算单位利润，且结果可留存利润</p><p class="small">可判定为否定：同口径的实收和成本显示该收费单位无法留存利润</p></li><li><b>缺口：需求</b> · 目标角色：待核实的客户角色：实际使用者、采购方与付款方<p>要查：买方发出的采购、验收或续约记录，以及主动披露的使用和付款记录</p><p>问题：谁在执行这项任务、谁实际付款、是否复购？记录能确认到哪一步？</p><p class="small">可判定为通过：同一客户任务有买方一手使用或验收记录；付费和复购分别有对应记录</p><p class="small">可判定为否定：买方原始记录确认所声称的采购、使用或续约并未发生，或实际对应另一项任务</p></li></ol></details><p class="small">证据类型：公开资料、供应商自述</p><h4>原文定位</h4><ol class="lead-evidence"><li><a href="#lead-20261206-48f9aaa1ee-src-1">回到原文摘录</a><p class="small">字符区间 412–605 · 正文 sha256 <code>00913a77b7d71289b6f31b80e415e51e67d9fc88225ca96d872a13989978f40a</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-48f9aaa1ee-src-2">回到原文摘录</a><p class="small">字符区间 1286–1393 · 正文 sha256 <code>d8ee9ef769a4016913f471edfb5e6c82e989336065007559618fb41cd93115a2</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-48f9aaa1ee-src-3">回到原文摘录</a><p class="small">字符区间 23012–23265 · 正文 sha256 <code>d85b7a129de953d35a32f161d0ba6177870a98ab289e9b5081b207c0ed81c333</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-48f9aaa1ee-src-5">回到原文摘录</a><p class="small">字符区间 82–350 · 正文 sha256 <code>579907d840b214e3780cf0d59c5cd99dc1273334e62c91a56b3814d8458d9f04</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-48f9aaa1ee-src-6">回到原文摘录</a><p class="small">字符区间 13807–13993 · 正文 sha256 <code>0acb72ae43e4ee80818515210dc073d7ecaf098b1fd09af74476a37c8425e698</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-48f9aaa1ee-src-8">回到原文摘录</a><p class="small">字符区间 0–171 · 正文 sha256 <code>4f9fcb1769b1b14c44b40df07efe79d8f7352e47daf10dc3c6283fa2ae0e990c</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-48f9aaa1ee-src-4">回到原文摘录</a><p class="small">字符区间 924–1285 · 正文 sha256 <code>d8ee9ef769a4016913f471edfb5e6c82e989336065007559618fb41cd93115a2</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-48f9aaa1ee-src-7">回到原文摘录</a><p class="small">字符区间 4641–4945 · 正文 sha256 <code>0acb72ae43e4ee80818515210dc073d7ecaf098b1fd09af74476a37c8425e698</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-48f9aaa1ee-src-10">回到原文摘录</a><p class="small">字符区间 412–650 · 正文 sha256 <code>4f9fcb1769b1b14c44b40df07efe79d8f7352e47daf10dc3c6283fa2ae0e990c</code> · 信号观察原文（vssinghh）</p></li></ol><h4>四维状态</h4><div class="lead-dims" role="region" aria-label="四维状态表" tabindex="0"><table><thead><tr><th>维度</th><th>状态</th><th>依据 / 缺口</th></tr></thead><tbody><tr><th>需求</th><td class="status-unknown">未确认</td><td>未完成四维核验；原文标明属于其他市场的证据不能计入当前候选。</td></tr><tr><th>进入</th><td class="status-unknown">未确认</td><td>未完成四维核验；原文标明属于其他市场的证据不能计入当前候选。</td></tr><tr><th>优势</th><td class="status-unknown">未确认</td><td>未完成四维核验；原文标明属于其他市场的证据不能计入当前候选。</td></tr><tr><th>经济性</th><td class="status-unknown">未确认</td><td>未完成四维核验；原文标明属于其他市场的证据不能计入当前候选。</td></tr></tbody></table></div><h4>三类发现</h4><p><b>真实且尚未解决的需求</b> · 待核实线索 · 缺口或替代核查待补</p><h4>研究评分</h4><p>总分 32/100</p><ul><li>竞争与切入 18</li><li>需求强度 62</li><li>我们为什么能进入 22</li><li>我们可执行性 38</li><li>利润空间 20</li><li>付费意愿 20</li></ul></details></section></article><article class="lead-card" id="lead-20261206-64f60a2247"><header><p class="lead-warning">非商业推荐 · 证据未闭环</p><h2>待核实候选：短剧出海方按集采购中→英/葡字幕翻译与AI配音，要求24小时加急交付</h2></header><nav class="lead-index" aria-label="待核实研究稿目录：待核实候选：短剧出海方按集采购中→英/葡字幕翻译与AI配音，要求24小时加急交付"><ul><li><a href="#lead-20261206-64f60a2247-background">背景</a></li><li><a href="#lead-20261206-64f60a2247-offer">内容</a></li><li><a href="#lead-20261206-64f60a2247-economics">利润</a></li><li><a href="#lead-20261206-64f60a2247-fit">团队适配与外部竞争</a></li><li><a href="#lead-20261206-64f60a2247-execution">执行</a></li><li><a href="#lead-20261206-64f60a2247-evidence">来源与证据</a></li></ul></nav><p class="small">研究状态 · 达到研究稿门槛</p><section class="lead-chapter" id="lead-20261206-64f60a2247-background"><h3>背景</h3><p><b>待核实研究稿类型</b>　新需求与供需缺口</p><p><b>当前状态</b>　最终商业资格待核</p><p><b>写稿</b>　已派发，尚未进入本期精选。</p><p><b>谁遇到问题</b>　短剧出海制作方（买方）与多语译配供应方</p><p><b>要解决的任务</b>　把1–2分钟单集中文字幕翻译成外语并做AI配音、硬字幕压制</p></section><section class="lead-chapter" id="lead-20261206-64f60a2247-offer"><h3>内容</h3><p><b>拟服务对象</b>　短剧出海制作方（买方）与多语译配供应方</p><p><b>拟交付物（试做假设）</b>　若出海短剧集数与语种数持续增加，24小时加急与多语种叠加会成为常态需求；后续可核对同地区同品类供应帖的报价区间、日产能（3–5集）与排期是否出现缺口</p><p><b>一次交付怎么做（假设）</b></p><ol><li>用一份客户授权的样本还原现有做法，确认「把1–2分钟单集中文字幕翻译成外语并做AI配音、硬字幕压制」的验收口径。</li><li>按这个口径试交付「若出海短剧集数与语种数持续增加，24小时加急与多语种叠加会成为常态需求；后续可核对同地区同品类供应帖的报价区间、日产能（3–5集）与排期是否出现缺口」，请实际使用者对照旧流程验收。</li></ol></section><section class="lead-chapter" id="lead-20261206-64f60a2247-economics"><h3>利润</h3><p><b>月利润</b>　数据不足，无法给出可靠金额。</p><p><b>怎么算</b>　月付费客户数 ×（每位客户每月实收 − 每位客户的获客、交付和支持成本）− 月固定支出。若单客贡献为正，盈亏平衡客户数等于月固定支出除以单客贡献，向上取整。</p><p><b>还缺的数据</b>　同口径单价、月付费量、单客交付成本及月固定支出</p><p><b>利润能否持续</b>　要确认客户继续付费的原因、续费数量，以及重复交付和售后占用的时间。</p></section><section class="lead-chapter" id="lead-20261206-64f60a2247-fit"><h3>团队适配与外部竞争</h3><p><b>团队适配未评估</b>　缺少本候选可对应的团队能力记录。</p><p><b>我们可以怎么试（假设）</b>　若出海短剧集数与语种数持续增加，24小时加急与多语种叠加会成为常态需求；后续可核对同地区同品类供应帖的报价区间、日产能（3–5集）与排期是否出现缺口</p><p><b>竞争对照</b>　目前缺能对应同一客户任务的具名竞品原文。</p><p><b>竞品利润</b>　当前材料缺对应产品或业务分部的利润披露。</p></section><section class="lead-chapter" id="lead-20261206-64f60a2247-execution"><h3>执行</h3><ol class="lead-actions"><li><p><b>研究负责人先确认任务</b>　核对市场范围、买方实际付款与可核算报价后，再决定是否进入商业稿。 产出一份客户、当前做法和验收标准的记录。</p></li><li><p><b>交付负责人做一次小试</b>　 只用一个经授权的样本，交付若出海短剧集数与语种数持续增加，24小时加急与多语种叠加会成为常态需求；后续可核对同地区同品类供应帖的报价区间、日产能（3–5集）与排期是否出现缺口。记录工时、错误和客户反馈。</p></li><li><p><b>经营负责人决定是否继续</b>　只在验收达标且有付款意愿、单客成本可解释时继续。 如果客户无需切换、没有明确改善或无法覆盖主要交付成本，就停止扩大投入。</p></li></ol></section><section class="lead-chapter" id="lead-20261206-64f60a2247-evidence"><h3>来源与证据</h3><p class="small"><a href="https://jugongxu.com/Home/Contents/22564.html" target="_blank" rel="noopener noreferrer">查看信号原文</a> · 事件日期：未知 · 日期依据：未知 · 研究日：2026-12-06</p><ol class="lead-evidence"><li id="lead-20261206-64f60a2247-src-1"><a href="https://jugongxu.com/Home/Contents/22564.html" target="_blank" rel="noopener noreferrer">短剧出海字幕翻译配音承接制作AI多语译配24小时出 - 供应 - 剧供需</a><blockquote>【时效与参考价】（单集 1–2 分钟） · 只做字幕：80–120 元/集 · 字幕 + 配音：150–200 元/集 · 字幕 + 配音 + 口型：250–350 元/集 整季 30–60 集：1.5–2.5 万，按集数阶梯。 加急 24 小时交付 +50%；每加一个语种 +30%。</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-64f60a2247-src-2"><a href="https://lmtw.com/mzw/content/detail/id/241493" target="_blank" rel="noopener noreferrer">短剧出海生死竞速:当AI译制比人工快10倍,慢公司正在被淘汰？ | 流媒体网</a><blockquote>何云长表示，麦芽的译制剧会先用AI快翻，再通过人工审校。</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-64f60a2247-src-3"><a href="https://lmtw.com/mzw/content/detail/id/241493" target="_blank" rel="noopener noreferrer">短剧出海生死竞速:当AI译制比人工快10倍,慢公司正在被淘汰？ | 流媒体网</a><blockquote>一集1到2分钟的短剧，需要先翻译台词，再去做配音、校对字幕时间轴等后期工作，100分钟的视频可能需要7到10天;涉及配音的译制剧工期相对更长，目前大约在15天左右。</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-64f60a2247-src-4"><a href="https://jugongxu.com/Home/Contents/22564.html" target="_blank" rel="noopener noreferrer">短剧出海字幕翻译配音承接制作AI多语译配24小时出 - 供应 - 剧供需</a><blockquote>整季 30–60 集：1.5–2.5 万，按集数阶梯。 加急 24 小时交付 +50%；每加一个语种 +30%。 首单免费试做 1 集，验收合格再走批量；预付 50%，验收后结清。</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-64f60a2247-src-5"><a href="https://jugongxu.com/Home/Contents/22564.html" target="_blank" rel="noopener noreferrer">短剧出海字幕翻译配音承接制作AI多语译配24小时出 - 供应 - 剧供需</a><blockquote>【产能】 可并行 2 部剧，日产能 3–5 集，长剧可排期。</blockquote><p class="small">公开资料</p></li></ol><p class="small">本候选补证查询 · 有返回 2。有返回还需核对原文能否支持各项判断。</p><details class="commercial-lead-audit"><summary>证据核对记录</summary><details class="commercial-audit"><summary>验证待办</summary><p class="small">只生成待办，不搜索、不外联。缺少所需证据时，该项仍待核实。</p><ol class="lead-actions"><li><b>缺口：优势</b> · 目标角色：资产权利方与作出续约或换供决定的买家<p>要查：合同或条款中的归属、留存与复用约定，买方续约或换供理由</p><p>问题：新进入者能合法留存和复用什么？买家的续约或换供记录是否显示这项资产有价值？</p><p class="small">可判定为通过：权利约定允许留存与复用，且买方记录显示它影响定价或留存</p><p class="small">可判定为否定：合同禁止留存或复用所声称的资产，或同条件买家记录显示该资产未形成所声称的优势</p></li><li><b>缺口：经济性</b> · 目标角色：披露实际收入与履约成本的经营方<p>要查：实收或结算记录、成交单据和同一交付范围内的成本明细</p><p>问题：每个收费单位实际收到多少？扣掉获客、交付与售后的成本后还能留下多少？</p><p class="small">可判定为通过：能够用同口径的实收与主要成本核算单位利润，且结果可留存利润</p><p class="small">可判定为否定：同口径的实收和成本显示该收费单位无法留存利润</p></li><li><b>缺口：需求</b> · 目标角色：待核实的客户角色：实际使用者、采购方与付款方<p>要查：买方发出的采购、验收或续约记录，以及主动披露的使用和付款记录</p><p>问题：谁在执行这项任务、谁实际付款、是否复购？记录能确认到哪一步？</p><p class="small">可判定为通过：同一客户任务有买方一手使用或验收记录；付费和复购分别有对应记录</p><p class="small">可判定为否定：买方原始记录确认所声称的采购、使用或续约并未发生，或实际对应另一项任务</p></li></ol></details><p class="small">证据类型：公开资料</p><h4>原文定位</h4><ol class="lead-evidence"><li><a href="#lead-20261206-64f60a2247-src-1">回到原文摘录</a><p class="small">字符区间 472–615 · 正文 sha256 <code>63ddc91098cae2354bb2e0e34164babce78ce0fef3aa7d93b44183a7d2fa1796</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-64f60a2247-src-2">回到原文摘录</a><p class="small">字符区间 2041–2069 · 正文 sha256 <code>e76d079cb309987da05272100d0cffa781d26bb3c86047a03bddcf3c4c59f42d</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-64f60a2247-src-3">回到原文摘录</a><p class="small">字符区间 1787–1869 · 正文 sha256 <code>e76d079cb309987da05272100d0cffa781d26bb3c86047a03bddcf3c4c59f42d</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-64f60a2247-src-4">回到原文摘录</a><p class="small">字符区间 559–649 · 正文 sha256 <code>63ddc91098cae2354bb2e0e34164babce78ce0fef3aa7d93b44183a7d2fa1796</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-64f60a2247-src-5">回到原文摘录</a><p class="small">字符区间 724–754 · 正文 sha256 <code>63ddc91098cae2354bb2e0e34164babce78ce0fef3aa7d93b44183a7d2fa1796</code> · 筛选与补证原文</p></li></ol><h4>四维状态</h4><div class="lead-dims" role="region" aria-label="四维状态表" tabindex="0"><table><thead><tr><th>维度</th><th>状态</th><th>依据 / 缺口</th></tr></thead><tbody><tr><th>需求</th><td class="status-unknown">未确认</td><td>未完成四维核验；核对下一期同口径数据、受影响方和替代解释</td></tr><tr><th>进入</th><td class="status-unknown">未确认</td><td>未完成四维核验；核对下一期同口径数据、受影响方和替代解释</td></tr><tr><th>优势</th><td class="status-unknown">未确认</td><td>未完成四维核验；核对下一期同口径数据、受影响方和替代解释</td></tr><tr><th>经济性</th><td class="status-unknown">未确认</td><td>未完成四维核验；核对下一期同口径数据、受影响方和替代解释</td></tr></tbody></table></div><h4>三类发现</h4><p><b>emerging_demand</b> · 初判／未核验 · 尚未核验市场范围与买方付款路径。</p></details></section></article><article class="lead-card" id="lead-20261206-a3e681ce97"><header><p class="lead-warning">非商业推荐 · 证据未闭环</p><h2>待核实候选：从 LiteLLM 迁移时预算与团队限额无法导入，需人工重建</h2></header><nav class="lead-index" aria-label="待核实研究稿目录：待核实候选：从 LiteLLM 迁移时预算与团队限额无法导入，需人工重建"><ul><li><a href="#lead-20261206-a3e681ce97-background">背景</a></li><li><a href="#lead-20261206-a3e681ce97-offer">内容</a></li><li><a href="#lead-20261206-a3e681ce97-economics">利润</a></li><li><a href="#lead-20261206-a3e681ce97-fit">团队适配与外部竞争</a></li><li><a href="#lead-20261206-a3e681ce97-execution">执行</a></li><li><a href="#lead-20261206-a3e681ce97-evidence">来源与证据</a></li></ul></nav><p class="small">研究状态 · 查过、证据不足</p><section class="lead-chapter" id="lead-20261206-a3e681ce97-background"><h3>背景</h3><p><b>待核实研究稿类型</b>　尚未解决的痛点</p><p><b>当前状态</b>　最终商业资格待核</p><p><b>谁遇到问题</b>　从 LiteLLM 迁移到 GoModel 的平台团队</p><p><b>要解决的任务</b>　迁移虚拟密钥、团队与预算配置</p></section><section class="lead-chapter" id="lead-20261206-a3e681ce97-offer"><h3>内容</h3><p><b>拟服务对象</b>　从 LiteLLM 迁移到 GoModel 的平台团队</p><p><b>拟交付物（试做假设）</b>　若迁移缺口普遍，后续应能查到迁移后预算重建的工单或脚本，且数量随 LiteLLM 用户迁移增长</p><p><b>一次交付怎么做（假设）</b></p><ol><li>用一份客户授权的样本还原现有做法，确认「迁移虚拟密钥、团队与预算配置」的验收口径。</li><li>按这个口径试交付「若迁移缺口普遍，后续应能查到迁移后预算重建的工单或脚本，且数量随 LiteLLM 用户迁移增长」，请实际使用者对照旧流程验收。</li></ol></section><section class="lead-chapter" id="lead-20261206-a3e681ce97-economics"><h3>利润</h3><p><b>月利润</b>　数据不足，无法给出可靠金额。</p><p><b>怎么算</b>　月付费客户数 ×（每位客户每月实收 − 每位客户的获客、交付和支持成本）− 月固定支出。若单客贡献为正，盈亏平衡客户数等于月固定支出除以单客贡献，向上取整。</p><p><b>还缺的数据</b>　同口径单价、月付费量、单客交付成本及月固定支出</p><p><b>利润能否持续</b>　要确认客户继续付费的原因、续费数量，以及重复交付和售后占用的时间。</p></section><section class="lead-chapter" id="lead-20261206-a3e681ce97-fit"><h3>团队适配与外部竞争</h3><p><b>团队适配未评估</b>　缺少本候选可对应的团队能力记录。</p><p><b>我们可以怎么试（假设）</b>　若迁移缺口普遍，后续应能查到迁移后预算重建的工单或脚本，且数量随 LiteLLM 用户迁移增长</p><p><b>竞争对照</b>　目前缺能对应同一客户任务的具名竞品原文。</p><p><b>竞品利润</b>　当前材料缺对应产品或业务分部的利润披露。</p></section><section class="lead-chapter" id="lead-20261206-a3e681ce97-execution"><h3>执行</h3><ol class="lead-actions"><li><p><b>研究负责人先确认任务</b>　核对市场范围、买方实际付款与可核算报价后，再决定是否进入商业稿。 产出一份客户、当前做法和验收标准的记录。</p></li><li><p><b>交付负责人做一次小试</b>　 只用一个经授权的样本，交付若迁移缺口普遍，后续应能查到迁移后预算重建的工单或脚本，且数量随 LiteLLM 用户迁移增长。记录工时、错误和客户反馈。</p></li><li><p><b>经营负责人决定是否继续</b>　只在验收达标且有付款意愿、单客成本可解释时继续。 如果客户无需切换、没有明确改善或无法覆盖主要交付成本，就停止扩大投入。</p></li></ol></section><section class="lead-chapter" id="lead-20261206-a3e681ce97-evidence"><h3>来源与证据</h3><p class="small"><a href="https://gomodel.enterpilot.io/docs/guides/migrate-from-litellm" target="_blank" rel="noopener noreferrer">查看信号原文</a> · 事件日期：未知 · 日期依据：未知 · 研究日：2026-12-06</p><ol class="lead-evidence"><li id="lead-20261206-a3e681ce97-src-1"><a href="https://gomodel.enterpilot.io/docs/guides/migrate-from-litellm" target="_blank" rel="noopener noreferrer">Migrating from LiteLLM</a><blockquote>Not imported, and listed in the report: - blocked or expired keys, and keys of blocked teams (deactivated if an earlier run imported them); - budgets without budget_duration: GoModel budgets reset every period; - spend: budgets start from zero, and the report shows LiteLLM’s current spend next to each one; - team member budgets and per-model budgets and limits.</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-a3e681ce97-src-2"><a href="https://www.swarms.ai/zh/blog/best-litellm-alternative" target="_blank" rel="noopener noreferrer">2026 年最佳 LiteLLM 替代方案：RouteHub 及另外 5 个选择</a><blockquote>局限： RouteHub 只是一个库。它没有代理服务器、预算、花费记录、回调或路由器；fallbacks、metadata 和 caching 等 LiteLLM 专有参数会被接受但不起作用。</blockquote><p class="small">公开资料 · 2026-10-10</p></li><li id="lead-20261206-a3e681ce97-src-3"><a href="https://www.swarms.ai/zh/blog/best-litellm-alternative" target="_blank" rel="noopener noreferrer">2026 年最佳 LiteLLM 替代方案：RouteHub 及另外 5 个选择</a><blockquote>不能。RouteHub 是在你的进程中运行的 Python 库。如果你需要一个带预算和虚拟 key 的共享端点，请使用 Portkey、Bifrost、Otari 或 LiteLLM 代理本身这样的网关服务器。</blockquote><p class="small">公开资料 · 2026-10-10</p></li><li id="lead-20261206-a3e681ce97-src-4"><a href="https://gomodel.enterpilot.io/docs/zh/guides/migrate-from-litellm" target="_blank" rel="noopener noreferrer">从 LiteLLM 迁移</a><blockquote>以下内容不会导入，并会列在报告中： - 被封禁或已过期的密钥，以及被封禁团队的密钥（如果之前的运行已导入它们，则会被停用）； - 没有 budget_duration 的预算：GoModel 预算在每个周期都会重置； - 支出：预算从零开始，报告会在每个预算旁显示 LiteLLM 当前的支出； - 团队成员预算，以及按模型设置的预算和限制。</blockquote><p class="small">公开资料</p></li><li id="lead-20261206-a3e681ce97-src-5"><a href="https://gomodel.enterpilot.io/docs/about/roadmap" target="_blank" rel="noopener noreferrer">Roadmap</a><blockquote>Facilitate migration from LiteLLM to GoModel - gomodel migrate litellm config.yaml converter and migration guide - Importing virtual keys, teams, users, budgets, and rate limits from the LiteLLM database - Carrying over LiteLLM spend</blockquote><p class="small">公开资料</p></li></ol><p class="small">本候选补证查询 · 有返回 6。有返回还需核对原文能否支持各项判断。</p><details class="commercial-lead-audit"><summary>证据核对记录</summary><details class="commercial-audit"><summary>验证待办</summary><p class="small">只生成待办，不搜索、不外联。缺少所需证据时，该项仍待核实。</p><ol class="lead-actions"><li><b>缺口：优势</b> · 目标角色：资产权利方与作出续约或换供决定的买家<p>要查：合同或条款中的归属、留存与复用约定，买方续约或换供理由</p><p>问题：新进入者能合法留存和复用什么？买家的续约或换供记录是否显示这项资产有价值？</p><p class="small">可判定为通过：权利约定允许留存与复用，且买方记录显示它影响定价或留存</p><p class="small">可判定为否定：合同禁止留存或复用所声称的资产，或同条件买家记录显示该资产未形成所声称的优势</p></li><li><b>缺口：经济性</b> · 目标角色：披露实际收入与履约成本的经营方<p>要查：实收或结算记录、成交单据和同一交付范围内的成本明细</p><p>问题：每个收费单位实际收到多少？扣掉获客、交付与售后的成本后还能留下多少？</p><p class="small">可判定为通过：能够用同口径的实收与主要成本核算单位利润，且结果可留存利润</p><p class="small">可判定为否定：同口径的实收和成本显示该收费单位无法留存利润</p></li><li><b>缺口：需求</b> · 目标角色：待核实的客户角色：实际使用者、采购方与付款方<p>要查：买方发出的采购、验收或续约记录，以及主动披露的使用和付款记录</p><p>问题：谁在执行这项任务、谁实际付款、是否复购？记录能确认到哪一步？</p><p class="small">可判定为通过：同一客户任务有买方一手使用或验收记录；付费和复购分别有对应记录</p><p class="small">可判定为否定：买方原始记录确认所声称的采购、使用或续约并未发生，或实际对应另一项任务</p></li></ol></details><p class="small">证据类型：公开资料</p><h4>原文定位</h4><ol class="lead-evidence"><li><a href="#lead-20261206-a3e681ce97-src-1">回到原文摘录</a><p class="small">字符区间 4037–4400 · 正文 sha256 <code>1a0a92f4dbd4ab13f767ebdd4461ecb5f6d3e7da8e94ee970c404df524a01be2</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-a3e681ce97-src-2">回到原文摘录</a><p class="small">字符区间 2808–2904 · 正文 sha256 <code>a601c081cadf46a585108236a1050f70f33cda55c853ed1acbf3603cca315b02</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-a3e681ce97-src-3">回到原文摘录</a><p class="small">字符区间 7997–8102 · 正文 sha256 <code>a601c081cadf46a585108236a1050f70f33cda55c853ed1acbf3603cca315b02</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-a3e681ce97-src-4">回到原文摘录</a><p class="small">字符区间 2189–2360 · 正文 sha256 <code>7b6af254020342556e469dc49397b519f02009e32da0a297dfe0016e49992c76</code> · 筛选与补证原文</p></li><li><a href="#lead-20261206-a3e681ce97-src-5">回到原文摘录</a><p class="small">字符区间 1377–1610 · 正文 sha256 <code>e5bfe32043b40ce92b8af8ddb2db1a4b2aa0c1019dfe3a19cf3696075ef44901</code> · 筛选与补证原文</p></li></ol><h4>四维状态</h4><div class="lead-dims" role="region" aria-label="四维状态表" tabindex="0"><table><thead><tr><th>维度</th><th>状态</th><th>依据 / 缺口</th></tr></thead><tbody><tr><th>需求</th><td class="status-unknown">未确认</td><td>未完成四维核验；找另一独立买家的同条件受阻记录，核同一作业和事件身份</td></tr><tr><th>进入</th><td class="status-unknown">未确认</td><td>未完成四维核验；找另一独立买家的同条件受阻记录，核同一作业和事件身份；找与受阻记录对应的实际返工、时间、损失或现有人工支出</td></tr><tr><th>优势</th><td class="status-unknown">未确认</td><td>未完成四维核验；找另一独立买家的同条件受阻记录，核同一作业和事件身份；找与受阻记录对应的实际返工、时间、损失或现有人工支出</td></tr><tr><th>经济性</th><td class="status-unknown">未确认</td><td>未完成四维核验；找另一独立买家的同条件受阻记录，核同一作业和事件身份；找与受阻记录对应的实际返工、时间、损失或现有人工支出</td></tr></tbody></table></div><h4>三类发现</h4><p><b>真实且尚未解决的需求</b> · 初判／未核验 · 尚未核验市场范围与买方付款路径。</p></details></section></article></div></main><footer><span>少量精选，留一点时间给自己的判断。</span><span><a href="/feasible-reading/sources/">数据源状态</a></span></footer></div><script>(function(){var KEY='feasible_saved_v1';var EKEY='feasible_excluded_v1';function readK(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a.map(String):[];}catch(e){return [];}}function writeK(k,arr){try{localStorage.setItem(k,JSON.stringify(arr));}catch(e){}}function setBadge(sel,n,extraCls){var nav=document.querySelector(sel);if(!nav)return;var b=nav.querySelector('.nav-badge');if(n){if(!b){b=document.createElement('span');b.className='nav-badge'+(extraCls?' '+extraCls:'');nav.appendChild(b);}b.textContent=String(n);}else if(b){b.remove();}}function sync(){var ids=readK(KEY);var set={};ids.forEach(function(x){set[x]=true;});document.querySelectorAll('.js-save').forEach(function(b){var on=!!set[String(b.dataset.aid)];b.classList.toggle('on',on);b.textContent=on?'已收藏 ✓':'＋ 收藏';});setBadge('[data-nav-saved]',ids.length,'');setBadge('[data-nav-excluded]',readK(EKEY).length,'excl');}window.__feasibleSyncSaved=sync;document.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('.js-save'):null;if(!b)return;e.preventDefault();e.stopPropagation();var id=String(b.dataset.aid);var ids=readK(KEY);var i=ids.indexOf(id);if(i>=0)ids.splice(i,1);else ids.unshift(id);writeK(KEY,ids);sync();});sync();})();</script></body></html>
