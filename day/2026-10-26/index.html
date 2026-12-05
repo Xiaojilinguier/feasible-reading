@@ -464,6 +464,81 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .opportunity-article .small{color:var(--muted)}
 @media(max-width:650px){.opportunity-article{padding:20px 18px;border-radius:16px;margin-top:18px}
   .opportunity-article h1{font-size:28px}.opportunity-article .intro{font-size:15px}}
+/* Modern executive badges, Profit Card, Action Timeline, Kill-Switch & /radar Dashboard */
+.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
+.pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
+.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
+.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
+.pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
+.pill-score{background:#18223a;color:#fff}
+.pill-profit{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pill-impact{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
+.score-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 24px;padding:14px 16px;background:#f8fafc;border:1px solid var(--line);border-radius:14px}
+.score-cell{text-align:center;font-size:12px;color:var(--muted)}.score-cell b{display:block;font-size:16px;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.score-cell.s2 b{color:#166534}.score-cell.s1 b{color:#92400e}.score-cell.s0 b{color:#991b1b}
+.profit-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border:1px solid #d7e2f8;border-radius:16px;padding:20px 22px;margin:12px 0 18px;box-shadow:0 4px 14px rgba(24,34,58,.04)}
+.pc-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pc-title{font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.pc-cell{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pc-cell.primary{border-color:#344fb0;background:#f0f4ff}
+.pc-cell span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.pc-cell strong{font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-cell.primary strong{color:#233b94}
+.pc-meta{font-size:13px;color:#334155;line-height:1.7;margin:6px 0}
+.pc-meta b{color:var(--ink)}
+.pc-inputs{width:100%;border-collapse:collapse;font-size:12px;margin:10px 0}
+.pc-inputs th,.pc-inputs td{text-align:left;padding:6px 8px;border-bottom:1px solid #e6ecf7}
+.pc-inputs th{color:var(--muted);font-weight:600}
+.pc-assumptions{margin:10px 0 0;padding-left:18px;font-size:12px;color:#475569}
+.pc-assumptions li{margin:4px 0}
+.step-timeline{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+.step-item{display:grid;grid-template-columns:34px 1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.step-num{width:30px;height:30px;border-radius:999px;background:#344fb0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0}
+.step-out{margin-top:8px;padding:8px 12px;background:#f4f7fb;border-radius:8px;font-size:13px;color:#334155}
+.kill-box{margin-top:16px;background:#fff5f5;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:0 12px 12px 0;padding:14px 18px;font-size:14px;color:#7f1d1d}
+.kill-box strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:#991b1b}
+.radar-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 24px}
+.kpi-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.kpi-box span{display:block;font-size:12px;color:var(--muted)}.kpi-box b{display:block;font-size:28px;color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
+.radar-filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:18px 0 24px;display:grid;gap:12px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter-label{font-size:12px;color:var(--muted);font-weight:600;margin-right:4px}
+.filter-chip{border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:550;transition:all .15s}
+.filter-chip:hover{border-color:#94a3b8;color:var(--ink)}
+.filter-chip.active{background:#344fb0;color:#fff;border-color:#344fb0}
+.radar-search{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;width:min(340px,100%);outline:none}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.radar-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .16s,transform .16s}
+.radar-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.radar-card h3{font-size:17px;line-height:1.45;margin:0;font-weight:650}.radar-card h3 a:hover{color:var(--green)}
+.radar-card .excerpt{font-size:13px;color:#475569;line-height:1.7;margin:0}
+.radar-card .next{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;font-size:12px;color:#344fb0}
+.lb-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:20px 0 28px;overflow-x:auto}
+.lb-table{width:100%;border-collapse:collapse;font-size:13px}
+.lb-table th,.lb-table td{text-align:left;padding:10px 10px;border-bottom:1px solid #eef2f7;vertical-align:middle}
+.lb-table th{color:var(--muted);font-weight:600;font-size:12px}
+.radar-card{cursor:pointer}
+.radar-card .why{font-size:12px;color:#1e40af;background:#eff6ff;padding:8px 11px;border-radius:10px;line-height:1.55;margin:0}
+.radar-card .card-foot{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
+.sig-open-btn{border:0;background:#eef2ff;color:#344fb0;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.sig-open-btn:hover{background:#344fb0;color:#fff}
+.sig-modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.52);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+.sig-modal-bg.open{display:flex}
+.sig-modal{background:#fff;border-radius:20px;width:min(680px,100%);max-height:86vh;overflow-y:auto;padding:28px 30px;box-shadow:0 24px 60px rgba(15,23,42,.24);position:relative}
+.sig-close{position:absolute;top:18px;right:20px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;width:32px;height:32px;font-size:18px;line-height:1}
+.sig-close:hover{color:var(--ink);background:#e2e8f0}
+.sig-modal h2{font-size:21px;line-height:1.4;margin:10px 0 12px;padding-right:36px;color:var(--ink)}
+.sig-box{background:#f8faff;border:1px solid #dbe5fb;border-radius:14px;padding:15px 18px;margin:14px 0;font-size:14px;line-height:1.8;color:#1e293b}
+.sig-box b{display:block;font-size:12px;color:#344fb0;margin-bottom:5px;letter-spacing:.04em}
+.sig-orig{background:#f8fafc;border-left:3px solid #cbd5e1;border-radius:0 10px 10px 0;padding:12px 14px;font-size:12px;color:#475569;margin:14px 0;line-height:1.65;word-break:break-word}
+.sig-modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.sig-ext-btn{display:inline-flex;align-items:center;gap:6px;background:#18223a;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
+.sig-ext-btn:hover{opacity:.88}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid{grid-template-columns:1fr}.sig-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
-<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-10-26/" class="active" aria-current=page>当日精选</a><a href="/feasible-reading/day/2026-10-26/#insights" class="">认知资讯</a><a href="/feasible-reading/leads/2026-10-26/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-10-26/" class="">数据源</a></nav></header>
+<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-10-26/" class="active" aria-current=page>当日精选</a><a href="/feasible-reading/day/2026-10-26/#insights" class="">认知资讯</a><a href="/feasible-reading/radar/" class="">信号雷达</a><a href="/feasible-reading/leads/2026-10-26/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-10-26/" class="">数据源</a></nav></header>
 <main><div class="hero edition-hero"><div><p class="eyebrow">往期精选</p><h1>这一天，值得你看的生意。</h1><p>3 条商业精选 · 6 条认知资讯 · 阅读约 14 分钟</p><div class="reader-actions"><a class="reader-primary" href="#business">看商业精选</a><a href="/feasible-reading/leads/2026-10-26/">浏览待核实研究稿 ↗</a></div></div><div class="datebox">2026<b>10.26</b>星期一</div></div><p class="small">更新于 10月27日 01:06（北京时间）</p><div class="notice">这是 2026-10-26 的精选。<a href="/feasible-reading/">回到最新一期 →</a></div><div class="section-head" id="business"><h2>商业精选</h2></div><div class="cards business-cards"><article class="card lead"><div class="kicker"><span class="kind">机会观察</span><span>2026年10月21日发布，10月26日读取官网与定价页</span></div><h3><a href="/feasible-reading/read/285/">代理替多用户调用API，按调用卖权限网关</a></h3><p>团队共用Slack账号、代理却拿同一把下游API密钥，越权调用成为安全评审焦点。Alter做代理与下游API之间的权限层，托管凭据、按终端用户身份执行策略并留审计，按调用量而非席位收费。它把多家团队重复搭建的认证与合规管道摊成共用基础设施；但客户使用和付款均为创始人自述，SOC 2仍在进行中，标价不等于实收，本人也无企业安全评审渠道。</p><div class="readiness">新需求 · 进入设想待验证</div><div class="plan"><div><b>为什么现在</b><span>创始人称，多用户代理执行下游系统操作时，逐用户权限和凭据隔离会成为上线障碍。这是可以验证的组件化方向，不能仅凭该发布证明普遍需求或实付。</span></div><div><b>进入假设</b><span>假设：为中小代理团队做只覆盖3至5家高频下游系统、可导出审计的小型权限网关，用其现有安全问卷做切入。</span></div><div><b>先验证什么</b><span>用一到两份真实安全问卷，交付可运行的小样并记录对方是否把凭据托管与审计列为上线前置条件、是否愿意进入付费试用。</span></div><div><b>怎样扩大</b><span>网关策略、凭据库与审计导出对不同客户可复用，收入随调用量增长；扩张受限于企业安全评审周期、SOC 2资质和对各家提供方的持续兼容测试。</span></div></div><div class="bottom"><a class="read" href="/feasible-reading/read/285/">看进入路径与来源 <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="kicker"><span class="kind">机会观察</span><span>2026年9月28日产品发布；定价页持续观察</span></div><h3><a href="/feasible-reading/read/286/">把Word改稿的格式维护做成订阅接口</a></h3><p>Vespper把.docx投影成HTML交给AI代理改写，再用微调小模型把HTML改动回写原OOXML，避开代理反复调试Word底层结构。创始人列举法律科技、简历优化、政府政策备忘录和生命科学监管表格等用法，并给出按编辑量订阅的公开价目，但客户清单和性能对比均为卖方自述，没有独立付款、续费或结果数据。</p><div class="readiness">新模式 · 进入设想待验证</div><div class="plan"><div><b>为什么现在</b><span>代理进入法律和受监管文档工作，而通用模型及低层库在OOXML上耗费上下文，出现把格式层单独外包的窗口。</span></div><div><b>进入假设</b><span>假设针对某一类高价值文档模板做专用编辑接口，按完成文档份数或编辑量收费，验证客户是否愿为格式准确率付溢价。</span></div><div><b>先验证什么</b><span>用公开示例文档搭一个最小编辑流程，观察同一模板在连续十次格式改动中是否仍需人工修版。</span></div><div><b>怎样扩大</b><span>接口可被多个垂直代理复用，收入随客户文档量增长；瓶颈是格式长尾维护和微软原生AI竞争。</span></div></div><div class="bottom"><a class="read" href="/feasible-reading/read/286/">看进入路径与来源 <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="kicker"><span class="kind">模式借鉴</span><span>2021年出海，2023年黑五榜单；素材读取于2026年10月，来源未注明多数页面日期</span></div><h3><a href="/feasible-reading/read/287/">霍曼少SKU烘干箱切入日本小户型，靠亚马逊类目第一带出品类矩阵</a></h3><p>深圳霍曼2021年进入亚马逊日本、欧美等站点，以可拆窗互动、多容量版本的烘干箱适配日本小户型养宠家庭，媒体转述其半年做到日本站宠物烘干箱类目第一。其打法是一个品类只开发一两款、共十七款产品，再向饮水机、喂食器、猫砂盆延伸。营收增长、爆款率与复购率均为品牌自述经媒体转述，成本和平台费用未披露，只能作为选品与平台流量的机制复盘。</p><div class="readiness">经营参照 · 进入设想待验证</div><div class="plan"><div><b>模式看点</b><span>媒体回顾霍曼2021年进入亚马逊日本站、半年取得烘干箱类目第一，并称日本烘干箱市场当时存在空白、居住面积偏小；这是历史经营参照，不能证明当前仍有市场缺口。</span></div><div><b>进入假设</b><span>假设针对日本小户型养猫家庭，做一款容量与互动设计差异化的宠物烘干箱，走亚马逊日本站单站点积累评价，再以饮水机等相邻品类复用同一用户。</span></div><div><b>怎样扩大</b><span>可复用部分是单一站点的listing运营、评价积累与同一用户群的品类延伸；扩大依赖新品成功率和平台流量，不完全依赖本人逐单工时，但售后与认证仍需持续投入。</span></div><div><b>进入难点</b><span>新品在日本站可能难以积累评价与排名，广告投入换不来自然流量；售后、安全测试与当地产品要求仍可能提高履约成本。</span></div></div><div class="bottom"><a class="read" href="/feasible-reading/read/287/">看进入路径与来源 <span aria-hidden="true">↗</span></a></div></article></div><section class="cognition" id="insights"><div class="section-head"><h2>认知研究</h2><span>问题 · 数据 · 反证 · 持续跟踪</span></div><div class="news-grid"><article class="news"><div class="kicker"><span class="kind">研究</span><span>10月23日发布报告；10月24—25日出现订阅额度讨论</span></div><h3><a href="/feasible-reading/read/288/">日均词元消耗翻四倍，国内均价反而涨近一倍</a></h3><p>信通院10月23日报告给出反直觉数据：2026年6月国内词元日均消耗约500万亿，是2025年12月的近4倍；同期归一化均价从6.8元升到13.46元，涨近一倍。单Token更便宜的说法，正被单任务成本取代。</p><div class="bottom"><a class="read" href="/feasible-reading/read/288/">读解读 <span aria-hidden="true">↗</span></a></div></article><article class="news"><div class="kicker"><span class="kind">变化</span><span>10月26日发布，意见截至11月24日</span></div><h3><a href="/feasible-reading/read/289/">商务部拟对侵害商业秘密的外国实体限进出口</a></h3><p>10月26日，商务部就《保护中国商业秘密特别规定》征求意见：外国实体在国际经贸活动中侵害中国商业秘密，并危害中国国家安全或构成现实威胁的，商务部可决定调查，并可限制或禁止其对华货物、技术进出口及境内新增投资。</p><div class="bottom"><a class="read" href="/feasible-reading/read/289/">读解读 <span aria-hidden="true">↗</span></a></div></article><article class="news"><div class="kicker"><span class="kind">变化</span><span>10月25日披露；活动自9月15日持续，截至10月24日仍在演化</span></div><h3><a href="/feasible-reading/read/290/">被盗GitHub令牌批量植入工作流，1.35万分支泄密</a></h3><p>Wiz追踪的Gheist活动自9月15日起，用被盗GitHub令牌向令牌可达的每个仓库推送sync-check工作流，把密钥以base32写入Actions日志、再经API取走并删除运行记录；已回收850多个账号下1.35万多个分支，攻击不使用外部C2。</p><div class="bottom"><a class="read" href="/feasible-reading/read/290/">读解读 <span aria-hidden="true">↗</span></a></div></article><article class="news"><div class="kicker"><span class="kind">变化</span><span>10月23日签署公告，10月30日生效</span></div><h3><a href="/feasible-reading/read/291/">美对加338关税换品：胶合板移出，阀门地毯入列</a></h3><p>白宫10月23日称，特朗普签署公告调整对加拿大338关税清单：移出胶合板、部分纸制品、机械与制冷设备、包装箱，换入部分阀门、地毯、废弃物等，10月30日生效；该税叠加232关税，且不因USMCA原产地而豁免。</p><div class="bottom"><a class="read" href="/feasible-reading/read/291/">读解读 <span aria-hidden="true">↗</span></a></div></article><article class="news"><div class="kicker"><span class="kind">变化</span><span>10月26日凌晨消息；模型10月24日发布</span></div><h3><a href="/feasible-reading/read/292/">Kimi新模型上线两天限流，官方补25%月额度</a></h3><p>10月24日发布的Kimi K3.1 Pro支持100万上下文，API未命中缓存输入13元/百万Token、输出68元，但订阅用户很快遇到限流和额度异常消耗；10月26日凌晨官方道歉，给所有订阅用户一次性恢复25%月额度。模型单价下降不等于订阅变便宜，额度规则和并发限制才是用户实际支付的价格。</p><div class="bottom"><a class="read" href="/feasible-reading/read/292/">读解读 <span aria-hidden="true">↗</span></a></div></article><article class="news"><div class="kicker"><span class="kind">研究</span><span>报告10月20日发布；10月25日中文报道</span></div><h3><a href="/feasible-reading/read/293/">Linux基金会：AI写码快52%，四分之一PR属低质</a></h3><p>Linux基金会新调查访问234名开源开发者与维护者：使用生成式AI的人估计编码时间减少52%，维护者估计约25%的入站PR属低质量或AI生成，大型项目中比例达31%。59%的维护者称贡献数量增加，大型项目上64%的受访者称评审时间上升。AI压低的是提交成本，不是合并成本。</p><div class="bottom"><a class="read" href="/feasible-reading/read/293/">读解读 <span aria-hidden="true">↗</span></a></div></article></div></section></main><footer><span>少量精选，留一点时间给自己的判断。</span></footer></div></body></html>

@@ -464,6 +464,81 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .opportunity-article .small{color:var(--muted)}
 @media(max-width:650px){.opportunity-article{padding:20px 18px;border-radius:16px;margin-top:18px}
   .opportunity-article h1{font-size:28px}.opportunity-article .intro{font-size:15px}}
+/* Modern executive badges, Profit Card, Action Timeline, Kill-Switch & /radar Dashboard */
+.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
+.pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
+.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
+.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
+.pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
+.pill-score{background:#18223a;color:#fff}
+.pill-profit{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pill-impact{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
+.score-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 24px;padding:14px 16px;background:#f8fafc;border:1px solid var(--line);border-radius:14px}
+.score-cell{text-align:center;font-size:12px;color:var(--muted)}.score-cell b{display:block;font-size:16px;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.score-cell.s2 b{color:#166534}.score-cell.s1 b{color:#92400e}.score-cell.s0 b{color:#991b1b}
+.profit-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border:1px solid #d7e2f8;border-radius:16px;padding:20px 22px;margin:12px 0 18px;box-shadow:0 4px 14px rgba(24,34,58,.04)}
+.pc-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pc-title{font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.pc-cell{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pc-cell.primary{border-color:#344fb0;background:#f0f4ff}
+.pc-cell span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.pc-cell strong{font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-cell.primary strong{color:#233b94}
+.pc-meta{font-size:13px;color:#334155;line-height:1.7;margin:6px 0}
+.pc-meta b{color:var(--ink)}
+.pc-inputs{width:100%;border-collapse:collapse;font-size:12px;margin:10px 0}
+.pc-inputs th,.pc-inputs td{text-align:left;padding:6px 8px;border-bottom:1px solid #e6ecf7}
+.pc-inputs th{color:var(--muted);font-weight:600}
+.pc-assumptions{margin:10px 0 0;padding-left:18px;font-size:12px;color:#475569}
+.pc-assumptions li{margin:4px 0}
+.step-timeline{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+.step-item{display:grid;grid-template-columns:34px 1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.step-num{width:30px;height:30px;border-radius:999px;background:#344fb0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0}
+.step-out{margin-top:8px;padding:8px 12px;background:#f4f7fb;border-radius:8px;font-size:13px;color:#334155}
+.kill-box{margin-top:16px;background:#fff5f5;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:0 12px 12px 0;padding:14px 18px;font-size:14px;color:#7f1d1d}
+.kill-box strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:#991b1b}
+.radar-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 24px}
+.kpi-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.kpi-box span{display:block;font-size:12px;color:var(--muted)}.kpi-box b{display:block;font-size:28px;color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
+.radar-filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:18px 0 24px;display:grid;gap:12px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter-label{font-size:12px;color:var(--muted);font-weight:600;margin-right:4px}
+.filter-chip{border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:550;transition:all .15s}
+.filter-chip:hover{border-color:#94a3b8;color:var(--ink)}
+.filter-chip.active{background:#344fb0;color:#fff;border-color:#344fb0}
+.radar-search{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;width:min(340px,100%);outline:none}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.radar-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .16s,transform .16s}
+.radar-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.radar-card h3{font-size:17px;line-height:1.45;margin:0;font-weight:650}.radar-card h3 a:hover{color:var(--green)}
+.radar-card .excerpt{font-size:13px;color:#475569;line-height:1.7;margin:0}
+.radar-card .next{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;font-size:12px;color:#344fb0}
+.lb-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:20px 0 28px;overflow-x:auto}
+.lb-table{width:100%;border-collapse:collapse;font-size:13px}
+.lb-table th,.lb-table td{text-align:left;padding:10px 10px;border-bottom:1px solid #eef2f7;vertical-align:middle}
+.lb-table th{color:var(--muted);font-weight:600;font-size:12px}
+.radar-card{cursor:pointer}
+.radar-card .why{font-size:12px;color:#1e40af;background:#eff6ff;padding:8px 11px;border-radius:10px;line-height:1.55;margin:0}
+.radar-card .card-foot{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
+.sig-open-btn{border:0;background:#eef2ff;color:#344fb0;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.sig-open-btn:hover{background:#344fb0;color:#fff}
+.sig-modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.52);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+.sig-modal-bg.open{display:flex}
+.sig-modal{background:#fff;border-radius:20px;width:min(680px,100%);max-height:86vh;overflow-y:auto;padding:28px 30px;box-shadow:0 24px 60px rgba(15,23,42,.24);position:relative}
+.sig-close{position:absolute;top:18px;right:20px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;width:32px;height:32px;font-size:18px;line-height:1}
+.sig-close:hover{color:var(--ink);background:#e2e8f0}
+.sig-modal h2{font-size:21px;line-height:1.4;margin:10px 0 12px;padding-right:36px;color:var(--ink)}
+.sig-box{background:#f8faff;border:1px solid #dbe5fb;border-radius:14px;padding:15px 18px;margin:14px 0;font-size:14px;line-height:1.8;color:#1e293b}
+.sig-box b{display:block;font-size:12px;color:#344fb0;margin-bottom:5px;letter-spacing:.04em}
+.sig-orig{background:#f8fafc;border-left:3px solid #cbd5e1;border-radius:0 10px 10px 0;padding:12px 14px;font-size:12px;color:#475569;margin:14px 0;line-height:1.65;word-break:break-word}
+.sig-modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.sig-ext-btn{display:inline-flex;align-items:center;gap:6px;background:#18223a;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
+.sig-ext-btn:hover{opacity:.88}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid{grid-template-columns:1fr}.sig-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
-<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-10-26/" class="active" aria-current=page>当日精选</a><a href="/feasible-reading/day/2026-10-26/#insights" class="">认知资讯</a><a href="/feasible-reading/leads/2026-10-26/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-10-26/" class="">数据源</a></nav></header>
+<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-10-26/" class="active" aria-current=page>当日精选</a><a href="/feasible-reading/day/2026-10-26/#insights" class="">认知资讯</a><a href="/feasible-reading/radar/" class="">信号雷达</a><a href="/feasible-reading/leads/2026-10-26/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-10-26/" class="">数据源</a></nav></header>
 <main><article class="commercial-detail"><a class="back" href="/feasible-reading/day/2026-10-26/">← 返回 2026-10-26 精选</a><header class="commercial-hero"><p class="small">历史商业稿 · 2026-10-26</p><h1>代理替多用户调用API，按调用卖权限网关</h1><p class="intro">团队共用Slack账号、代理却拿同一把下游API密钥，越权调用成为安全评审焦点。Alter做代理与下游API之间的权限层，托管凭据、按终端用户身份执行策略并留审计，按调用量而非席位收费。它把多家团队重复搭建的认证与合规管道摊成共用基础设施；但客户使用和付款均为创始人自述，SOC 2仍在进行中，标价不等于实收，本人也无企业安全评审渠道。</p></header><div class="commercial-layout"><nav class="commercial-index" aria-label="商业稿目录"><ul><li><a href="#commercial-background">背景</a></li><li><a href="#commercial-offer">内容</a></li><li><a href="#commercial-economics">利润</a></li><li><a href="#commercial-fit">团队适配与外部竞争</a></li><li><a href="#commercial-execution">执行</a></li><li><a href="#commercial-evidence">来源与证据</a></li></ul></nav><div class="commercial-body"><section id="commercial-background"><h2>背景</h2><section class=""><h3>具体发生了什么</h3><p>Alter在Hacker News发布面向多用户代理的访问控制产品，称代理通过Slack等入口服务多人时，下游CRM或计费系统仍使用共享密钥，代理实际权限等于该密钥<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。官网称其作为代理层按请求注入凭据，按终端用户执行参数级策略、人工审批并输出审计日志，覆盖140家提供方，SOC 2标注进行中<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。定价页按API调用量分档：免费层含每月1万次调用，Starter含10万次、Growth含100万次并可超额按每千次计费，三档以上按用户、代理和应用数量不限席位，仅超额调用与定制部署另计<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。</p></section><section class=""><h3>为什么值得看</h3><p>代理从聊天走向替人执行写操作后，才出现“一人登录、全员共享下游密钥”的具体越权问题；这是随代理写操作新增的采购任务，而非泛泛的AI安全叙事。若安全问卷确实卡住代理上线，围绕少数高频系统的轻量网关有单点切入空间；但创始人对“已用于SRE、后台代理和断网代理”的说法均为自述，尚未看到合同或评审通过材料。</p></section></section><section id="commercial-offer"><h2>内容</h2><section class=""><h3>钱怎样流动</h3><p>付款人是构建内部多用户代理的软件团队，以及需让客户通过安全审查的代理产品公司；他们为省去自建多租户认证、凭据轮换和审计留存而付费。收入按经代理完成的下游请求计，订阅档含配额，超额加收；创始人称多家初创公司和一家国防承包商在用，但未披露实付、留存或合同金额，定价页金额只是挂牌。</p></section></section><section id="commercial-economics"><h2>利润</h2><p>原稿未提供可核算利润的同口径数据。</p></section><section id="commercial-fit"><h2>团队适配与外部竞争</h2><section class=""><h3>我们的判断</h3><p>值得作为新基础设施需求深挖：它把安全评审前的凭据托管、身份映射和审计导出做成标准件，交付随调用量增长而非按客户数增人。可借鉴之处是先覆盖3至5家高频下游系统做小样，把客户现有安全问卷当获客入口；但信任是最大变量，SOC 2未完成、客户对“看不到源码的认证产品”的质疑在讨论中出现，成熟大厂自建或传统PAM厂商都是替代。</p></section><section class="limitation"><h3>一个具体限制</h3><p>SOC 2仍标注进行中，且尚无任何客户具名案例或评审通过记录；把安全问卷缺口当付费理由只是假设，本人也没有企业安全负责人的可触达渠道。</p></section></section><section id="commercial-execution"><h2>执行</h2><section><h3>新窗口与进入假设</h3><p class="small">事实依据与进入推断分开阅读；有限验证不代表已经盈利。</p><div class="plan"><div><b>为什么现在</b><span>创始人称，多用户代理执行下游系统操作时，逐用户权限和凭据隔离会成为上线障碍<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。这是可以验证的组件化方向，不能仅凭该发布证明普遍需求或实付。</span></div><div><b>可以验证的进入点</b><span>假设：为中小代理团队做只覆盖3至5家高频下游系统、可导出审计的小型权限网关，用其现有安全问卷做切入。</span></div><div><b>首批客户从哪里找</b><span>通过MCP与LangChain类开发者社区、代理产品早期用户及安全问卷交流接触工程负责人；本人尚无企业安全评审渠道。</span></div><div><b>一次具体验证</b><span>用一到两份真实安全问卷，交付可运行的小样并记录对方是否把凭据托管与审计列为上线前置条件、是否愿意进入付费试用。</span></div><div><b>经营怎样扩大</b><span>网关策略、凭据库与审计导出对不同客户可复用，收入随调用量增长；扩张受限于企业安全评审周期、SOC 2资质和对各家提供方的持续兼容测试。</span></div><div><b>最可能失败的原因</b><span>团队可能选择自建认证或直接用框架内置方案，安全问卷痛点不足，导致试用后不付费。</span></div></div></section><section><h3>如果你想尝试</h3><p class="small">值得验证 · 以下为结合档案提出的方案与规划估算，不是已成交数据。</p><div class="plan"><div><b>付款客户</b><span>构建内部多用户代理、需要让客户通过安全审查的软件团队与代理产品公司</span></div><div><b>首单交付</b><span>覆盖少数高频下游系统、带身份映射与审计导出的小型代理权限网关</span></div></div></section></section><section id="commercial-evidence"><h2>来源与证据</h2><div class="commercial-sources"><p class="small">摘录匹配只表示文字与页面一致；经营数据仍须按来源性质理解。判断与推断见上文。</p><div class="source" id="source-1"><a href="https://news.ycombinator.com/item?id=50176908" target="_blank" rel="noopener noreferrer">[1] Alter：面向多用户智能体的访问控制</a><p class="small">Hacker News · 2026-10-21 · 摘录与页面匹配</p><p>多用户代理共享下游密钥带来越权风险，以及创始人自述的产品任务与客户场景</p><p class="small">证据边界：全部为创始人自述，未披露付款、合同、留存或安全评审结果；评论者的提问只反映讨论兴趣，不是购买证据；发布帖不能证明规模或可复制性。</p><p class="small">证据边界：评论者是同行与潜在用户的技术讨论，不是付款承诺；技术与合规摩擦、实施成本与客户愿付价格均未证明。</p><details><summary>查看原文摘录</summary><p class="small">原题：Launch HN: Alter (YC S25) – Access control for multi-user agents</p><blockquote>everyone signs in with their own account, but the agent connects to the CRM or billing system with one shared API key</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div><div class="source" id="source-2"><a href="https://alterauth.com/" target="_blank" rel="noopener noreferrer">[2] Alter官网：AI智能体的特权访问管理</a><p class="small">Alter · 来源未标日期 · 摘录与页面匹配</p><p>参数级默认拒绝策略、人工审批、审计日志、140家提供方与SOC 2进行中等产品披露</p><p class="small">证据边界：产品功能广告不能独自构成真实需求；&#x27;帮助通过客户安全评审&#x27;是卖方定位，未附任何评审通过文件；SOC 2进行中说明对大客户存在合规阻塞。</p><details><summary>查看原文摘录</summary><p class="small">原题：Alter 官网：Privileged access management for AI agents</p><blockquote>Default-deny policy down to the parameter, and approval for risky calls</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div><div class="source" id="source-3"><a href="https://alterauth.com/pricing" target="_blank" rel="noopener noreferrer">[3] Alter 的定价页面</a><p class="small">Alter · 来源未标日期 · 摘录与页面匹配</p><p>按调用量而非席位计费的分层定价与超额计费口径</p><p class="small">证据边界：标价不是实收，未披露实际客户分布、折扣、年约金额或流失；计费口径为经代理完成的提供方请求，客户实际调用量未知，不能据此推算收入或利润。</p><details><summary>查看原文摘录</summary><p class="small">原题：Alter 定价页</p><blockquote>Start free. Pay for calls, not seats.</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div></div></section><div class="article-actions"><a class="back" href="/feasible-reading/day/2026-10-26/">← 返回 2026-10-26 精选</a></div></div></div></article></main><footer><span>少量精选，留一点时间给自己的判断。</span></footer></div></body></html>

@@ -464,6 +464,81 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .opportunity-article .small{color:var(--muted)}
 @media(max-width:650px){.opportunity-article{padding:20px 18px;border-radius:16px;margin-top:18px}
   .opportunity-article h1{font-size:28px}.opportunity-article .intro{font-size:15px}}
+/* Modern executive badges, Profit Card, Action Timeline, Kill-Switch & /radar Dashboard */
+.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
+.pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
+.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
+.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
+.pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
+.pill-score{background:#18223a;color:#fff}
+.pill-profit{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pill-impact{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
+.score-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 24px;padding:14px 16px;background:#f8fafc;border:1px solid var(--line);border-radius:14px}
+.score-cell{text-align:center;font-size:12px;color:var(--muted)}.score-cell b{display:block;font-size:16px;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.score-cell.s2 b{color:#166534}.score-cell.s1 b{color:#92400e}.score-cell.s0 b{color:#991b1b}
+.profit-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border:1px solid #d7e2f8;border-radius:16px;padding:20px 22px;margin:12px 0 18px;box-shadow:0 4px 14px rgba(24,34,58,.04)}
+.pc-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pc-title{font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.pc-cell{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pc-cell.primary{border-color:#344fb0;background:#f0f4ff}
+.pc-cell span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.pc-cell strong{font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-cell.primary strong{color:#233b94}
+.pc-meta{font-size:13px;color:#334155;line-height:1.7;margin:6px 0}
+.pc-meta b{color:var(--ink)}
+.pc-inputs{width:100%;border-collapse:collapse;font-size:12px;margin:10px 0}
+.pc-inputs th,.pc-inputs td{text-align:left;padding:6px 8px;border-bottom:1px solid #e6ecf7}
+.pc-inputs th{color:var(--muted);font-weight:600}
+.pc-assumptions{margin:10px 0 0;padding-left:18px;font-size:12px;color:#475569}
+.pc-assumptions li{margin:4px 0}
+.step-timeline{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+.step-item{display:grid;grid-template-columns:34px 1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.step-num{width:30px;height:30px;border-radius:999px;background:#344fb0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0}
+.step-out{margin-top:8px;padding:8px 12px;background:#f4f7fb;border-radius:8px;font-size:13px;color:#334155}
+.kill-box{margin-top:16px;background:#fff5f5;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:0 12px 12px 0;padding:14px 18px;font-size:14px;color:#7f1d1d}
+.kill-box strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:#991b1b}
+.radar-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 24px}
+.kpi-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.kpi-box span{display:block;font-size:12px;color:var(--muted)}.kpi-box b{display:block;font-size:28px;color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
+.radar-filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:18px 0 24px;display:grid;gap:12px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter-label{font-size:12px;color:var(--muted);font-weight:600;margin-right:4px}
+.filter-chip{border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:550;transition:all .15s}
+.filter-chip:hover{border-color:#94a3b8;color:var(--ink)}
+.filter-chip.active{background:#344fb0;color:#fff;border-color:#344fb0}
+.radar-search{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;width:min(340px,100%);outline:none}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.radar-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .16s,transform .16s}
+.radar-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.radar-card h3{font-size:17px;line-height:1.45;margin:0;font-weight:650}.radar-card h3 a:hover{color:var(--green)}
+.radar-card .excerpt{font-size:13px;color:#475569;line-height:1.7;margin:0}
+.radar-card .next{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;font-size:12px;color:#344fb0}
+.lb-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:20px 0 28px;overflow-x:auto}
+.lb-table{width:100%;border-collapse:collapse;font-size:13px}
+.lb-table th,.lb-table td{text-align:left;padding:10px 10px;border-bottom:1px solid #eef2f7;vertical-align:middle}
+.lb-table th{color:var(--muted);font-weight:600;font-size:12px}
+.radar-card{cursor:pointer}
+.radar-card .why{font-size:12px;color:#1e40af;background:#eff6ff;padding:8px 11px;border-radius:10px;line-height:1.55;margin:0}
+.radar-card .card-foot{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
+.sig-open-btn{border:0;background:#eef2ff;color:#344fb0;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.sig-open-btn:hover{background:#344fb0;color:#fff}
+.sig-modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.52);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+.sig-modal-bg.open{display:flex}
+.sig-modal{background:#fff;border-radius:20px;width:min(680px,100%);max-height:86vh;overflow-y:auto;padding:28px 30px;box-shadow:0 24px 60px rgba(15,23,42,.24);position:relative}
+.sig-close{position:absolute;top:18px;right:20px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;width:32px;height:32px;font-size:18px;line-height:1}
+.sig-close:hover{color:var(--ink);background:#e2e8f0}
+.sig-modal h2{font-size:21px;line-height:1.4;margin:10px 0 12px;padding-right:36px;color:var(--ink)}
+.sig-box{background:#f8faff;border:1px solid #dbe5fb;border-radius:14px;padding:15px 18px;margin:14px 0;font-size:14px;line-height:1.8;color:#1e293b}
+.sig-box b{display:block;font-size:12px;color:#344fb0;margin-bottom:5px;letter-spacing:.04em}
+.sig-orig{background:#f8fafc;border-left:3px solid #cbd5e1;border-radius:0 10px 10px 0;padding:12px 14px;font-size:12px;color:#475569;margin:14px 0;line-height:1.65;word-break:break-word}
+.sig-modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.sig-ext-btn{display:inline-flex;align-items:center;gap:6px;background:#18223a;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
+.sig-ext-btn:hover{opacity:.88}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid{grid-template-columns:1fr}.sig-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
-<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-10-23/" class="">当日精选</a><a href="/feasible-reading/day/2026-10-23/#insights" class="active" aria-current=page>认知资讯</a><a href="/feasible-reading/leads/2026-10-23/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-10-23/" class="">数据源</a></nav></header>
+<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-10-23/" class="">当日精选</a><a href="/feasible-reading/day/2026-10-23/#insights" class="active" aria-current=page>认知资讯</a><a href="/feasible-reading/radar/" class="">信号雷达</a><a href="/feasible-reading/leads/2026-10-23/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-10-23/" class="">数据源</a></nav></header>
 <main><article class="article"><a class="back" href="/feasible-reading/day/2026-10-23/">← 返回 2026-10-23 精选</a><div style="margin-top:24px"><div class="kicker"><span class="kind">变化</span><span>10月22日消息；10月17日研究者报告</span><span>刊期 2026-10-23</span></div></div><h1>eMudhra宣布退出全球TLS证书业务</h1><p class="intro">10月22日，印度数字信任服务商 eMudhra 宣布自愿退出全球 SSL/TLS 证书业务。该业务约占其全球收入1%，却因八个中间证书私钥过弱被浏览器 取消信任，两个交易日股价跌36%。低毛利合规生意，事故成本却按信任定价。</p><section class=""><h2>具体发生了什么</h2><p>eMudhra 董事会决定自愿退出全球 SSL/TLS 证书业务，称该业务约占全球收入1%，因数据主权与合规要求、成本上升及大型机构免费签发证书，回报已明显下降<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。公司称发现后14小时内吊销受影响CA，未从受影响CA签发终端证书，基础设施未入侵、无数据泄露，并将通过合作伙伴免费为受影响客户换发证书<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>。路透社报道，独立安全研究者上周末发现其多张关键证书私钥过弱，印度CERT-In随后发布公告称部分中间证书受损，Google、Mozilla、苹果、微软等浏览器方封禁其数字证书，公司股价两个交易日跌40%<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。印度时报报道，事件源于2025年4月30日的密钥生成流程，硬件采购延迟致密钥在印度生成后导出，脚本错误加复核控制不足产生弱密钥；约3万张G3根下证书受取消信任波及；两日股价跌36%<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。</p></section><section class=""><h2>钱怎样流动</h2><p>客户（网站、软件和在线服务运营方）为浏览器认可的证书付费，机构靠签发与生命周期管理收费。eMudhra 称全球 SSL/TLS 只占收入约1%，长期受合规成本上升与免费证书挤压<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>；收入占比与股价跌幅均为公司及媒体报道口径，并非实际损失结算。</p></section><section class=""><h2>为什么值得看</h2><p>TLS 证书早已被免费证书压成低毛利合规生意，1%的收入却能引发公司级信任危机。我的判断是：信任类基础设施的单位经济必须把“出事时的损失”算进成本，而不是只看签发成本；一次密钥生成疏漏，代价由整家公司的股价与声誉承担。</p></section><section class=""><h2>我们的判断</h2><p>退出是止损而非修复：被 取消信任 的根不会因退出而恢复。可借鉴之处在于，强合规、低毛利业务要用事故概率与声誉损失重算 ROI，而不是按单张证书毛利判断是否值得做。</p></section><section class="limitation"><h2>一个具体限制</h2><p>公司坚持未签发终端证书、基础设施未入侵且无数据泄露，实际伪造风险与客户流失程度尚无独立核验；主因判断（合规成本与免费证书挤压）来自公司自述。</p></section><div class="sourcebox"><h2>来源与事实依据</h2><p class="small">摘录匹配只表示文字与页面一致；经营数据仍须按来源性质理解。判断与推断见上文。</p><div class="source" id="source-1"><a href="https://emudhra.com/en/press-release/emudhra-to-exit-global-ssl-tls-certificate-business" target="_blank" rel="noopener noreferrer">[1] eMudhra将退出全球SSL/TLS证书业务</a><p class="small">eMudhra · 2026-10-22 · 摘录与页面匹配</p><p>该业务约占全球收入1%；14小时内吊销CA；免费换发</p><details><summary>查看原文摘录</summary><p class="small">原题：eMudhra to Exit global SSL/TLS Certificate Business</p><blockquote>contributing to about 1% of the global revenue</blockquote></details></div><div class="source" id="source-2"><a href="https://finance.yahoo.com/technology/articles/indian-firm-emudhra-exits-global-123540524.html" target="_blank" rel="noopener noreferrer">[2] 印度公司eMudhra在漏洞披露后退出全球数字证书业务</a><p class="small">路透社 · 2026-10-22 · 摘录与页面匹配</p><p>董事会决定自愿退出全球SSL/TLS业务；浏览器方封禁；股价两日跌40%</p><details><summary>查看原文摘录</summary><p class="small">原题：Indian firm eMudhra exits global digital certificates business after vulnerability disclosure</p><blockquote>Indian digital trust services provider eMudhra on Thursday said it would voluntarily withdraw from the global SSL/TLS certificate business</blockquote></details></div><div class="source" id="source-3"><a href="https://timesofindia.indiatimes.com/business/india-business/emudhra-to-exit-global-ssl/tls-biz-as-shares-30000-certificates-affected/articleshow/135122792.cms" target="_blank" rel="noopener noreferrer">[3] eMudhra将退出全球SSL/TLS业务，股价受影响，涉及3万张证书</a><p class="small">印度时报 · 2026-10-22 · 摘录与页面匹配</p><p>两日股价跌36%；约3万张G3根下证书受影响；密钥生成与复核失误细节</p><details><summary>查看原文摘录</summary><p class="small">原题：eMudhra to exit global SSL/TLS biz as shares; 30,000 certificates affected</p><blockquote>In two sessions since the incident, its stock price has crashed 36%</blockquote></details></div></div><div class="article-actions"><a class="back" href="/feasible-reading/day/2026-10-23/">← 返回 2026-10-23 精选</a></div></article></main><footer><span>少量精选，留一点时间给自己的判断。</span></footer></div></body></html>
