@@ -464,6 +464,81 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .opportunity-article .small{color:var(--muted)}
 @media(max-width:650px){.opportunity-article{padding:20px 18px;border-radius:16px;margin-top:18px}
   .opportunity-article h1{font-size:28px}.opportunity-article .intro{font-size:15px}}
+/* Modern executive badges, Profit Card, Action Timeline, Kill-Switch & /radar Dashboard */
+.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
+.pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
+.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
+.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
+.pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
+.pill-score{background:#18223a;color:#fff}
+.pill-profit{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pill-impact{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
+.score-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 24px;padding:14px 16px;background:#f8fafc;border:1px solid var(--line);border-radius:14px}
+.score-cell{text-align:center;font-size:12px;color:var(--muted)}.score-cell b{display:block;font-size:16px;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.score-cell.s2 b{color:#166534}.score-cell.s1 b{color:#92400e}.score-cell.s0 b{color:#991b1b}
+.profit-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border:1px solid #d7e2f8;border-radius:16px;padding:20px 22px;margin:12px 0 18px;box-shadow:0 4px 14px rgba(24,34,58,.04)}
+.pc-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pc-title{font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.pc-cell{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pc-cell.primary{border-color:#344fb0;background:#f0f4ff}
+.pc-cell span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.pc-cell strong{font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-cell.primary strong{color:#233b94}
+.pc-meta{font-size:13px;color:#334155;line-height:1.7;margin:6px 0}
+.pc-meta b{color:var(--ink)}
+.pc-inputs{width:100%;border-collapse:collapse;font-size:12px;margin:10px 0}
+.pc-inputs th,.pc-inputs td{text-align:left;padding:6px 8px;border-bottom:1px solid #e6ecf7}
+.pc-inputs th{color:var(--muted);font-weight:600}
+.pc-assumptions{margin:10px 0 0;padding-left:18px;font-size:12px;color:#475569}
+.pc-assumptions li{margin:4px 0}
+.step-timeline{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+.step-item{display:grid;grid-template-columns:34px 1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.step-num{width:30px;height:30px;border-radius:999px;background:#344fb0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0}
+.step-out{margin-top:8px;padding:8px 12px;background:#f4f7fb;border-radius:8px;font-size:13px;color:#334155}
+.kill-box{margin-top:16px;background:#fff5f5;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:0 12px 12px 0;padding:14px 18px;font-size:14px;color:#7f1d1d}
+.kill-box strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:#991b1b}
+.radar-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 24px}
+.kpi-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.kpi-box span{display:block;font-size:12px;color:var(--muted)}.kpi-box b{display:block;font-size:28px;color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
+.radar-filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:18px 0 24px;display:grid;gap:12px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter-label{font-size:12px;color:var(--muted);font-weight:600;margin-right:4px}
+.filter-chip{border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:550;transition:all .15s}
+.filter-chip:hover{border-color:#94a3b8;color:var(--ink)}
+.filter-chip.active{background:#344fb0;color:#fff;border-color:#344fb0}
+.radar-search{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;width:min(340px,100%);outline:none}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.radar-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .16s,transform .16s}
+.radar-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.radar-card h3{font-size:17px;line-height:1.45;margin:0;font-weight:650}.radar-card h3 a:hover{color:var(--green)}
+.radar-card .excerpt{font-size:13px;color:#475569;line-height:1.7;margin:0}
+.radar-card .next{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;font-size:12px;color:#344fb0}
+.lb-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:20px 0 28px;overflow-x:auto}
+.lb-table{width:100%;border-collapse:collapse;font-size:13px}
+.lb-table th,.lb-table td{text-align:left;padding:10px 10px;border-bottom:1px solid #eef2f7;vertical-align:middle}
+.lb-table th{color:var(--muted);font-weight:600;font-size:12px}
+.radar-card{cursor:pointer}
+.radar-card .why{font-size:12px;color:#1e40af;background:#eff6ff;padding:8px 11px;border-radius:10px;line-height:1.55;margin:0}
+.radar-card .card-foot{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
+.sig-open-btn{border:0;background:#eef2ff;color:#344fb0;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.sig-open-btn:hover{background:#344fb0;color:#fff}
+.sig-modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.52);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+.sig-modal-bg.open{display:flex}
+.sig-modal{background:#fff;border-radius:20px;width:min(680px,100%);max-height:86vh;overflow-y:auto;padding:28px 30px;box-shadow:0 24px 60px rgba(15,23,42,.24);position:relative}
+.sig-close{position:absolute;top:18px;right:20px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;width:32px;height:32px;font-size:18px;line-height:1}
+.sig-close:hover{color:var(--ink);background:#e2e8f0}
+.sig-modal h2{font-size:21px;line-height:1.4;margin:10px 0 12px;padding-right:36px;color:var(--ink)}
+.sig-box{background:#f8faff;border:1px solid #dbe5fb;border-radius:14px;padding:15px 18px;margin:14px 0;font-size:14px;line-height:1.8;color:#1e293b}
+.sig-box b{display:block;font-size:12px;color:#344fb0;margin-bottom:5px;letter-spacing:.04em}
+.sig-orig{background:#f8fafc;border-left:3px solid #cbd5e1;border-radius:0 10px 10px 0;padding:12px 14px;font-size:12px;color:#475569;margin:14px 0;line-height:1.65;word-break:break-word}
+.sig-modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.sig-ext-btn{display:inline-flex;align-items:center;gap:6px;background:#18223a;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
+.sig-ext-btn:hover{opacity:.88}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid{grid-template-columns:1fr}.sig-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
-<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-11-01/" class="active" aria-current=page>当日精选</a><a href="/feasible-reading/day/2026-11-01/#insights" class="">认知资讯</a><a href="/feasible-reading/leads/2026-11-01/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-11-01/" class="">数据源</a></nav></header>
+<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-11-01/" class="active" aria-current=page>当日精选</a><a href="/feasible-reading/day/2026-11-01/#insights" class="">认知资讯</a><a href="/feasible-reading/radar/" class="">信号雷达</a><a href="/feasible-reading/leads/2026-11-01/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-11-01/" class="">数据源</a></nav></header>
 <main><article class="commercial-detail"><a class="back" href="/feasible-reading/day/2026-11-01/">← 返回 2026-11-01 精选</a><header class="commercial-hero"><p class="small">历史商业稿 · 2026-11-01</p><h1>AI与无代码应用安全扫描：首笔按次付款后如何复购</h1><p class="intro">匿名创始人在Reddit自述：为AI与无代码应用做安全扫描，662次免费检查后出现首笔按次购买，随后困惑如何带来复购；他另设月度订阅，客户来自社区分享而非投放。Fix Me AI同任务已做免费扫描加付费审计报价。可作为待验证进入假设，不能当成熟生意。</p></header><div class="commercial-layout"><nav class="commercial-index" aria-label="商业稿目录"><ul><li><a href="#commercial-background">背景</a></li><li><a href="#commercial-offer">内容</a></li><li><a href="#commercial-economics">利润</a></li><li><a href="#commercial-fit">团队适配与外部竞争</a></li><li><a href="#commercial-execution">执行</a></li><li><a href="#commercial-evidence">来源与证据</a></li></ul></nav><div class="commercial-body"><section id="commercial-background"><h2>背景</h2><section class=""><h3>具体发生了什么</h3><p>创始人称产品检查暴露密钥、开放数据库规则等AI建站常见漏洞，免费层运行数周无销售，之后有客户一次购买五次扫描<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。另一篇博客转述一位Reddit创始人的口径称其两人团队数月毛流水与累计付费客户数，并提到短视频图文带来注册<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。Fix Me AI公开免费扫描与审计报价，国际价尚标注将开放<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。</p></section><section class=""><h3>为什么值得看</h3><p>值得看的是任务由“能不能扫”转向“扫出问题后怎么修、怎么再买”。我的推断：免费扫描器已多，付费点若只停在报告列举，复购难成立；修复提示和复核才是可重复收费的动作。</p></section></section><section id="commercial-offer"><h2>内容</h2><section class=""><h3>钱怎样流动</h3><p>按次扫描收费并另设月度订阅，另有审计报价；博客转述的毛流水属创始人自述，非审计收入，退款与基础设施成本未披露。</p></section></section><section id="commercial-economics"><h2>利润</h2><section><h3>来源披露的金额</h3><p>首笔按次扫描付款：35美元，一次；原帖未注明具体购买日期；卖方/经营者自述。<a class="ref" href="#source-1" aria-label="来源1">[1]</a></p><details><summary>查看财务事实原文</summary><blockquote>Then a few days ago someone bought five $7 scans ($35 total).</blockquote></details></section></section><section id="commercial-fit"><h2>团队适配与外部竞争</h2><section><h3>为什么值得你继续研究</h3><div class="plan"><div><b>买家任务</b><span>用Lovable、Bolt、Replit等快速上线应用的非技术建站者，在上线前检查暴露密钥、开放数据库规则和缺失安全头，并拿到可粘贴给AI构建器的修复步骤与复扫结果<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>。</span></div><div><b>已有支出</b><span>匿名创始人自述有客户按次购买扫描，金额见financials，并设置Pro订阅；这是自述，不能证明复购或独立买家<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。Fix Me AI公开免费扫描和付费审计报价，国际价标注coming soon，未证明实际成交<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。</span></div><div><b>替代竞争</b><span>免费扫描器、平台自带安全设置、人工检查，以及Fix Me AI同任务的免费扫描加付费审计<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>。切换理由是非技术用户看不懂通用扫描，需要可直接粘贴的修复提示和复扫；但免费工具已能发现部分问题，若付费只停在报告列举，切换理由很弱。</span></div><div><b>利润环节</b><span>可能来自按次扫描、审计包和持续复扫订阅；利润不在扫一次，而在修复后复核、持续监控和降低误报。原文只有首笔按次付款与订阅设置，订阅成交尚未证明<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。</span></div><div><b>扩大机制</b><span>固定某一构建器加托管数据库栈时，检查规则、修复提示和报告可复用，复扫可形成订阅理由；扩张到多栈要重做规则，误报、安全信誉与支持仍需人工，这是瓶颈。</span></div><div><b>进入难点</b><span>最难补的是独立付费与复购证据、误报控制和安全信誉；还要在不靠低价单次扫描的情况下，建立持续监控的付费理由。</span></div></div></section><section class=""><h3>我们的判断</h3><p>可作为单栈窄口验证：只做某一构建器加托管数据库的扫描与修复提示，观察同一买家是否二次付费。竞争来自免费扫描器与平台自带设置，信任与误报处理是门槛。</p></section><section class="limitation"><h3>一个具体限制</h3><p>首笔付款仅匿名自述，无独立买家确认或流水凭证；博客数字属二手转述，不能据此推断复购率或获客成本可行。</p></section></section><section id="commercial-execution"><h2>执行</h2><section><h3>新窗口与进入假设</h3><p class="small">事实依据与进入推断分开阅读；有限验证不代表已经盈利。</p><div class="plan"><div><b>为什么现在</b><span>AI与无代码建站普及后，安全配置被移出常规工程流程；原帖于2026-11-01发布并称数日前出现首笔按次付款；Fix Me AI以免费扫描加审计报价供给<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>。</span></div><div><b>可以验证的进入点</b><span>假设：只针对某一构建器加托管数据库栈，提供付费扫描、逐条修复提示与复扫，验证同一买家是否二次购买。</span></div><div><b>首批客户从哪里找</b><span>可在AI建站与无代码社区的公开讨论帖接触搭建者；尚未获得付费客户，需自行发帖与逐一回应。</span></div><div><b>一次具体验证</b><span>公开扫描一批自愿提交的同类应用，记录免费到付费的转化与是否有同一买家再次购买；若付费仅止于一次性报告则推翻。</span></div><div><b>经营怎样扩大</b><span>假设：同一构建器栈的扫描规则与修复提示模板可复用于新客户，复扫可形成订阅理由；若误报控制或信任积累不足，这一复用与订阅假设不成立，异常判断仍需人工。</span></div><div><b>最可能失败的原因</b><span>免费扫描器和平台自带安全设置已覆盖基础检查，付费意愿可能只停留在个别焦虑用户。</span></div></div></section><section><h3>如果你想尝试</h3><p class="small">值得验证 · 以下为结合档案提出的方案与规划估算，不是已成交数据。</p><div class="plan"><div><b>付款客户</b><span>用Lovable、Bolt、Replit等快速上线应用的非技术型独立开发者与小团队</span></div><div><b>首单交付</b><span>针对单一构建器与托管数据库组合的付费安全扫描，附可粘贴的修复提示与复扫</span></div></div></section></section><section id="commercial-evidence"><h2>来源与证据</h2><div class="commercial-sources"><p class="small">摘录匹配只表示文字与页面一致；经营数据仍须按来源性质理解。判断与推断见上文。</p><div class="source" id="source-1"><a href="https://www.reddit.com/r/EntrepreneurRideAlong/comments/1xkr9pz/first_paid_order_after_662_free_checks_how_do_i" target="_blank" rel="noopener noreferrer">[1] 完成662次免费检查后获得首笔付费订单：如何把一名客户发展为十名客户</a><p class="small">Reddit · 2026-11-01 · 摘录与页面匹配</p><p>匿名创始人自述首笔按次付款及其后续复购困惑</p><p class="small">证据边界：匿名自述未经独立核实；只有单笔付款，不能证明独立买家、复购、留存、CAC、完整成本或普遍需求，也不能据此声称已具备试水条件。</p><details><summary>查看原文摘录</summary><p class="small">原题：First paid order after 662 free checks. How do I turn 1 customer into 10?</p><blockquote>Then a few days ago someone bought five $7 scans ($35 total).</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div><div class="source" id="source-2"><a href="https://elma.sh/blog/security-saas-growth-strategy" target="_blank" rel="noopener noreferrer">[2] 安全类SaaS业务增长策略：价值1.1万美元的增长经验与教训</a><p class="small">Elma · 2026-10-06 · 摘录与页面匹配</p><p>转述该扫描产品的检查任务与获客渠道，属二手评论</p><p class="small">证据边界：二手转述且原文自述未审计，不是独立验证；不能证明数字真实、与来源1同一产品、买家独立付款、复购或可复制获客。</p><details><summary>查看原文摘录</summary><p class="small">原题：Security SaaS Growth Strategy: $11K Growth Lessons | Elma</p><blockquote>The product accepts a public URL or GitHub repository and looks for exposed frontend secrets, permissive database rules, and missing security headers.</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div><div class="source" id="source-3"><a href="https://fixmeai.app/" target="_blank" rel="noopener noreferrer">[3] 发现你用直觉编程方式做出的产品中的安全漏洞：提供免费直觉检查工具</a><p class="small">Fix Me AI · 来源未标日期 · 摘录与页面匹配</p><p>同任务供给方的免费扫描与付费审计报价结构</p><p class="small">证据边界：产品功能广告与报价页，不是买家使用或成交证据；国际价标注coming soon，不能证明有人实际购买、付费意愿或收入。</p><details><summary>查看原文摘录</summary><p class="small">原题：Find the security holes in your vibe-coded product | Free Vibe Check | Fix Me AI</p><blockquote>Launch Audit ₹499 (was ₹1,599) · 20 of 20 spots left</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div></div></section><div class="article-actions"><a class="back" href="/feasible-reading/day/2026-11-01/">← 返回 2026-11-01 精选</a></div></div></div></article></main><footer><span>少量精选，留一点时间给自己的判断。</span></footer></div></body></html>

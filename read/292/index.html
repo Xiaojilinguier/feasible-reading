@@ -464,6 +464,81 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .opportunity-article .small{color:var(--muted)}
 @media(max-width:650px){.opportunity-article{padding:20px 18px;border-radius:16px;margin-top:18px}
   .opportunity-article h1{font-size:28px}.opportunity-article .intro{font-size:15px}}
+/* Modern executive badges, Profit Card, Action Timeline, Kill-Switch & /radar Dashboard */
+.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
+.pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
+.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
+.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
+.pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
+.pill-score{background:#18223a;color:#fff}
+.pill-profit{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pill-impact{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
+.score-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 24px;padding:14px 16px;background:#f8fafc;border:1px solid var(--line);border-radius:14px}
+.score-cell{text-align:center;font-size:12px;color:var(--muted)}.score-cell b{display:block;font-size:16px;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.score-cell.s2 b{color:#166534}.score-cell.s1 b{color:#92400e}.score-cell.s0 b{color:#991b1b}
+.profit-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border:1px solid #d7e2f8;border-radius:16px;padding:20px 22px;margin:12px 0 18px;box-shadow:0 4px 14px rgba(24,34,58,.04)}
+.pc-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pc-title{font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.pc-cell{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pc-cell.primary{border-color:#344fb0;background:#f0f4ff}
+.pc-cell span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.pc-cell strong{font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-cell.primary strong{color:#233b94}
+.pc-meta{font-size:13px;color:#334155;line-height:1.7;margin:6px 0}
+.pc-meta b{color:var(--ink)}
+.pc-inputs{width:100%;border-collapse:collapse;font-size:12px;margin:10px 0}
+.pc-inputs th,.pc-inputs td{text-align:left;padding:6px 8px;border-bottom:1px solid #e6ecf7}
+.pc-inputs th{color:var(--muted);font-weight:600}
+.pc-assumptions{margin:10px 0 0;padding-left:18px;font-size:12px;color:#475569}
+.pc-assumptions li{margin:4px 0}
+.step-timeline{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+.step-item{display:grid;grid-template-columns:34px 1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.step-num{width:30px;height:30px;border-radius:999px;background:#344fb0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0}
+.step-out{margin-top:8px;padding:8px 12px;background:#f4f7fb;border-radius:8px;font-size:13px;color:#334155}
+.kill-box{margin-top:16px;background:#fff5f5;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:0 12px 12px 0;padding:14px 18px;font-size:14px;color:#7f1d1d}
+.kill-box strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:#991b1b}
+.radar-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 24px}
+.kpi-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.kpi-box span{display:block;font-size:12px;color:var(--muted)}.kpi-box b{display:block;font-size:28px;color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
+.radar-filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:18px 0 24px;display:grid;gap:12px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter-label{font-size:12px;color:var(--muted);font-weight:600;margin-right:4px}
+.filter-chip{border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:550;transition:all .15s}
+.filter-chip:hover{border-color:#94a3b8;color:var(--ink)}
+.filter-chip.active{background:#344fb0;color:#fff;border-color:#344fb0}
+.radar-search{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;width:min(340px,100%);outline:none}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.radar-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .16s,transform .16s}
+.radar-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.radar-card h3{font-size:17px;line-height:1.45;margin:0;font-weight:650}.radar-card h3 a:hover{color:var(--green)}
+.radar-card .excerpt{font-size:13px;color:#475569;line-height:1.7;margin:0}
+.radar-card .next{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;font-size:12px;color:#344fb0}
+.lb-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:20px 0 28px;overflow-x:auto}
+.lb-table{width:100%;border-collapse:collapse;font-size:13px}
+.lb-table th,.lb-table td{text-align:left;padding:10px 10px;border-bottom:1px solid #eef2f7;vertical-align:middle}
+.lb-table th{color:var(--muted);font-weight:600;font-size:12px}
+.radar-card{cursor:pointer}
+.radar-card .why{font-size:12px;color:#1e40af;background:#eff6ff;padding:8px 11px;border-radius:10px;line-height:1.55;margin:0}
+.radar-card .card-foot{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
+.sig-open-btn{border:0;background:#eef2ff;color:#344fb0;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.sig-open-btn:hover{background:#344fb0;color:#fff}
+.sig-modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.52);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+.sig-modal-bg.open{display:flex}
+.sig-modal{background:#fff;border-radius:20px;width:min(680px,100%);max-height:86vh;overflow-y:auto;padding:28px 30px;box-shadow:0 24px 60px rgba(15,23,42,.24);position:relative}
+.sig-close{position:absolute;top:18px;right:20px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;width:32px;height:32px;font-size:18px;line-height:1}
+.sig-close:hover{color:var(--ink);background:#e2e8f0}
+.sig-modal h2{font-size:21px;line-height:1.4;margin:10px 0 12px;padding-right:36px;color:var(--ink)}
+.sig-box{background:#f8faff;border:1px solid #dbe5fb;border-radius:14px;padding:15px 18px;margin:14px 0;font-size:14px;line-height:1.8;color:#1e293b}
+.sig-box b{display:block;font-size:12px;color:#344fb0;margin-bottom:5px;letter-spacing:.04em}
+.sig-orig{background:#f8fafc;border-left:3px solid #cbd5e1;border-radius:0 10px 10px 0;padding:12px 14px;font-size:12px;color:#475569;margin:14px 0;line-height:1.65;word-break:break-word}
+.sig-modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.sig-ext-btn{display:inline-flex;align-items:center;gap:6px;background:#18223a;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
+.sig-ext-btn:hover{opacity:.88}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid{grid-template-columns:1fr}.sig-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
-<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-10-26/" class="">当日精选</a><a href="/feasible-reading/day/2026-10-26/#insights" class="active" aria-current=page>认知资讯</a><a href="/feasible-reading/leads/2026-10-26/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-10-26/" class="">数据源</a></nav></header>
+<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-10-26/" class="">当日精选</a><a href="/feasible-reading/day/2026-10-26/#insights" class="active" aria-current=page>认知资讯</a><a href="/feasible-reading/radar/" class="">信号雷达</a><a href="/feasible-reading/leads/2026-10-26/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-10-26/" class="">数据源</a></nav></header>
 <main><article class="article"><a class="back" href="/feasible-reading/day/2026-10-26/">← 返回 2026-10-26 精选</a><div style="margin-top:24px"><div class="kicker"><span class="kind">变化</span><span>10月26日凌晨消息；模型10月24日发布</span><span>刊期 2026-10-26</span></div></div><h1>Kimi新模型上线两天限流，官方补25%月额度</h1><p class="intro">10月24日发布的Kimi K3.1 Pro支持100万上下文，API未命中缓存输入13元/百万Token、输出68元，但订阅用户很快遇到限流和额度异常消耗；10月26日凌晨官方道歉，给所有订阅用户一次性恢复25%月额度。模型单价下降不等于订阅变便宜，额度规则和并发限制才是用户实际支付的价格。</p><section class=""><h2>具体发生了什么</h2><p>K3.1 Pro同步上线网页、App、Kimi Code与API，完整权重计划11月4日前发布<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。发布后订阅用户集中反映限流与额度消耗过快<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。10月26日Kimi在X承认“速率限制及不必要的配额消耗”，当天为所有订阅用户重置额度，恢复25%月用量，已用低于25%的归零<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。</p></section><section class=""><h2>为什么值得看</h2><p>这暴露订阅制定价的变量：用户买的是额度与并发，不是每Token单价。模型越强、用户越多，算力越先成为约束，降价拉新会把压力转给已付费用户。评估AI工具成本时要看限额、限速和超额规则，不能只看价目表。</p></section><section class=""><h2>我们的判断</h2><p>可记住的是，模型降价与订阅体验变差可以同时发生。对做AI服务的人，选模型除了单价，还要预留额度耗尽后的降级方案，否则客户侧交付会断在供应商限流上。</p></section><section class="limitation"><h2>一个具体限制</h2><p>25%是一次性补偿，官方未公布新的额度计算或限流规则，后续是否复发无法从公告判断。</p></section><div class="sourcebox"><h2>来源与事实依据</h2><p class="small">摘录匹配只表示文字与页面一致；经营数据仍须按来源性质理解。判断与推断见上文。</p><div class="source" id="source-1"><a href="https://www.ithome.com/1/017/284.htm" target="_blank" rel="noopener noreferrer">[1] Kimi K3.1 Pro 正式发布：月之暗面最强 3 万亿级模型，编程智能体测评超 GPT-6</a><p class="small">IT之家 · 2026-10-24 · 摘录与页面匹配</p><p>K3.1 Pro发布时间、百万上下文、上线渠道与API定价</p><details><summary>查看原文摘录</summary><blockquote>Terminal-Bench 4.0 通过真实环境中资源受限的终端任务考察编程智能体的能力，每项任务均设有严格的专项测试。</blockquote></details></div><div class="source" id="source-2"><a href="https://finance.sina.cn/7x24/2026-10-26/detail-iniwnuwc9384926.d.html?vt=4" target="_blank" rel="noopener noreferrer">[2] Kimi：对于K3.1 Pro订阅套餐出现的速率限制及不必要的配额消耗问题深表歉意</a><p class="small">新浪财经 · 2026-10-26 · 摘录与页面匹配</p><p>官方10月26日道歉并给所有订阅用户一次性恢复25%月额度</p><details><summary>查看原文摘录</summary><blockquote>今天，所有订阅套餐的用户都将获得一次性使用配额重置，恢复25%的月使用额度（已使用额度低于25%的用户使用量将重置为零）</blockquote></details></div><div class="source" id="source-3"><a href="https://www.panewslab.com/zh/articles/01a174d8-848e-747c-b579-5c42570d1c39" target="_blank" rel="noopener noreferrer">[3] 月之暗面就Kimi K3.1 Pro限流致歉，为订阅用户重置25%月度额度</a><p class="small">PANews · 2026-10-26 · 摘录与页面匹配</p><p>问题为速率限制与额度异常消耗，官方在X发帖致歉</p><details><summary>查看原文摘录</summary><blockquote>Kimi（月之暗面）在X平台发帖称，就K3.1 Pro订阅套餐出现的速率限制及额度异常消耗问题致歉</blockquote></details></div></div><div class="article-actions"><a class="back" href="/feasible-reading/day/2026-10-26/">← 返回 2026-10-26 精选</a></div></article></main><footer><span>少量精选，留一点时间给自己的判断。</span></footer></div></body></html>

@@ -464,6 +464,81 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .opportunity-article .small{color:var(--muted)}
 @media(max-width:650px){.opportunity-article{padding:20px 18px;border-radius:16px;margin-top:18px}
   .opportunity-article h1{font-size:28px}.opportunity-article .intro{font-size:15px}}
+/* Modern executive badges, Profit Card, Action Timeline, Kill-Switch & /radar Dashboard */
+.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
+.pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
+.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
+.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
+.pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
+.pill-score{background:#18223a;color:#fff}
+.pill-profit{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pill-impact{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
+.score-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 24px;padding:14px 16px;background:#f8fafc;border:1px solid var(--line);border-radius:14px}
+.score-cell{text-align:center;font-size:12px;color:var(--muted)}.score-cell b{display:block;font-size:16px;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.score-cell.s2 b{color:#166534}.score-cell.s1 b{color:#92400e}.score-cell.s0 b{color:#991b1b}
+.profit-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border:1px solid #d7e2f8;border-radius:16px;padding:20px 22px;margin:12px 0 18px;box-shadow:0 4px 14px rgba(24,34,58,.04)}
+.pc-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pc-title{font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.pc-cell{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pc-cell.primary{border-color:#344fb0;background:#f0f4ff}
+.pc-cell span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.pc-cell strong{font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-cell.primary strong{color:#233b94}
+.pc-meta{font-size:13px;color:#334155;line-height:1.7;margin:6px 0}
+.pc-meta b{color:var(--ink)}
+.pc-inputs{width:100%;border-collapse:collapse;font-size:12px;margin:10px 0}
+.pc-inputs th,.pc-inputs td{text-align:left;padding:6px 8px;border-bottom:1px solid #e6ecf7}
+.pc-inputs th{color:var(--muted);font-weight:600}
+.pc-assumptions{margin:10px 0 0;padding-left:18px;font-size:12px;color:#475569}
+.pc-assumptions li{margin:4px 0}
+.step-timeline{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+.step-item{display:grid;grid-template-columns:34px 1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.step-num{width:30px;height:30px;border-radius:999px;background:#344fb0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0}
+.step-out{margin-top:8px;padding:8px 12px;background:#f4f7fb;border-radius:8px;font-size:13px;color:#334155}
+.kill-box{margin-top:16px;background:#fff5f5;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:0 12px 12px 0;padding:14px 18px;font-size:14px;color:#7f1d1d}
+.kill-box strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:#991b1b}
+.radar-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 24px}
+.kpi-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.kpi-box span{display:block;font-size:12px;color:var(--muted)}.kpi-box b{display:block;font-size:28px;color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
+.radar-filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:18px 0 24px;display:grid;gap:12px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter-label{font-size:12px;color:var(--muted);font-weight:600;margin-right:4px}
+.filter-chip{border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:550;transition:all .15s}
+.filter-chip:hover{border-color:#94a3b8;color:var(--ink)}
+.filter-chip.active{background:#344fb0;color:#fff;border-color:#344fb0}
+.radar-search{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;width:min(340px,100%);outline:none}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.radar-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .16s,transform .16s}
+.radar-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.radar-card h3{font-size:17px;line-height:1.45;margin:0;font-weight:650}.radar-card h3 a:hover{color:var(--green)}
+.radar-card .excerpt{font-size:13px;color:#475569;line-height:1.7;margin:0}
+.radar-card .next{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;font-size:12px;color:#344fb0}
+.lb-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:20px 0 28px;overflow-x:auto}
+.lb-table{width:100%;border-collapse:collapse;font-size:13px}
+.lb-table th,.lb-table td{text-align:left;padding:10px 10px;border-bottom:1px solid #eef2f7;vertical-align:middle}
+.lb-table th{color:var(--muted);font-weight:600;font-size:12px}
+.radar-card{cursor:pointer}
+.radar-card .why{font-size:12px;color:#1e40af;background:#eff6ff;padding:8px 11px;border-radius:10px;line-height:1.55;margin:0}
+.radar-card .card-foot{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
+.sig-open-btn{border:0;background:#eef2ff;color:#344fb0;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.sig-open-btn:hover{background:#344fb0;color:#fff}
+.sig-modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.52);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+.sig-modal-bg.open{display:flex}
+.sig-modal{background:#fff;border-radius:20px;width:min(680px,100%);max-height:86vh;overflow-y:auto;padding:28px 30px;box-shadow:0 24px 60px rgba(15,23,42,.24);position:relative}
+.sig-close{position:absolute;top:18px;right:20px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;width:32px;height:32px;font-size:18px;line-height:1}
+.sig-close:hover{color:var(--ink);background:#e2e8f0}
+.sig-modal h2{font-size:21px;line-height:1.4;margin:10px 0 12px;padding-right:36px;color:var(--ink)}
+.sig-box{background:#f8faff;border:1px solid #dbe5fb;border-radius:14px;padding:15px 18px;margin:14px 0;font-size:14px;line-height:1.8;color:#1e293b}
+.sig-box b{display:block;font-size:12px;color:#344fb0;margin-bottom:5px;letter-spacing:.04em}
+.sig-orig{background:#f8fafc;border-left:3px solid #cbd5e1;border-radius:0 10px 10px 0;padding:12px 14px;font-size:12px;color:#475569;margin:14px 0;line-height:1.65;word-break:break-word}
+.sig-modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.sig-ext-btn{display:inline-flex;align-items:center;gap:6px;background:#18223a;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
+.sig-ext-btn:hover{opacity:.88}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid{grid-template-columns:1fr}.sig-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
-<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-10-30/" class="">当日精选</a><a href="/feasible-reading/day/2026-10-30/#insights" class="active" aria-current=page>认知资讯</a><a href="/feasible-reading/leads/2026-10-30/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-10-30/" class="">数据源</a></nav></header>
+<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-10-30/" class="">当日精选</a><a href="/feasible-reading/day/2026-10-30/#insights" class="active" aria-current=page>认知资讯</a><a href="/feasible-reading/radar/" class="">信号雷达</a><a href="/feasible-reading/leads/2026-10-30/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-10-30/" class="">数据源</a></nav></header>
 <main><article class="article"><a class="back" href="/feasible-reading/day/2026-10-30/">← 返回 2026-10-30 精选</a><div style="margin-top:24px"><div class="kicker"><span class="kind">主研究</span><span>原刊 2026-10-30 · 核查于 2026-10-30 · 数据期间见正文</span></div></div><h1>宇树人形机器人：销量撑起收入，毛利率却在回落</h1><p class="intro">宇树招股书披露，2025年度人形机器人销量5,215台，收入增长贡献中销量变动占164.47%、单价变动为-64.47%，同期毛利率由69.26%降至63.18%。收入增长主要由销量拉动、单价为负贡献；原文将毛利率回落归因于G1机型占比上升与主动降价，同时提到生产与采购降本推动单位成本下降，但未量化各因素，毛利价量拆解仍缺失。</p><p class="small">统计期间与来源日期：数据期间为2025年度（招股书披露口径）；来源发布日期未知，最近核查日2026-10-30。</p><section><h2>研究问题与当前判断</h2><p>宇树人形机器人收入增长靠销量还是价格，毛利率为何回落？</p><p>收入增长由销量驱动、单价为负贡献；毛利价量拆解与单位成本金额未披露，毛利率回落来自G1结构下移与主动降价，单位成本下降（定性）可部分对冲，决定毛利增长归属的关键变量仍未知。</p></section><section><h2>收入拆解：销量完成增长，单价是拖累</h2><p>按原文贡献拆解，2025年度销量变动对收入增长贡献164.47%，单价变动贡献-64.47%<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。收入=销量×单价，销量增幅足以覆盖单价下滑，收入因此增长；但单价为负意味着平均售价在下降。这一拆解只适用于收入，不能直接说明毛利。</p></section><section><h2>毛利与竞争解释：区分原文定性与待验证拆解</h2><p>毛利=销量×(单价−单位成本)。单价下降压缩单位毛利，除非单位成本降得更快。原文给出2025年毛利率63.18%、2024年69.26%<a class="ref" href="#source-1" aria-label="来源1">[1]</a>与毛利金额54826.61万元<a class="ref" href="#source-1" aria-label="来源1">[1]</a>，并称生产降本和采购降本推动单位成本稳步下降，但未披露单位成本金额与毛利价量拆解<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。原文把毛利率回落归因于G1成为主力机型与2025年适当下调售价<a class="ref" href="#source-1" aria-label="来源1">[1]</a>；同时提到行业竞争日益激烈、公司为巩固份额调整定价，这是原文对公司竞争行为的定性表述，不是本稿独立测算的“以价换量”结论。结构下移与主动降价都会压低平均单价与毛利率，成本下降可部分对冲，净效应未知。</p></section><details><summary>核对数据与口径 · 7项</summary><div class="fact-table"><table><thead><tr><th>事实 / 数值</th><th>期间与口径</th><th>证据边界</th></tr></thead><tbody><tr><td>人形机器人销量：5215台 <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>2025年度 · 宇树科技人形机器人/实际</td><td>本项为2025年度人形机器人销量（台）；与招股说明书其他章节可能出现的“出货量”或不同期间口径不可直接等同，也不能据此推算收入或毛利。</td></tr><tr><td>人形机器人毛利率：63.18% <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>2025年度 · 宇树科技人形机器人/实际</td><td>本项为2025年度毛利率；原文同句另列2024年度69.26%、2023年度87.67%，本项不能单独计算或给出下降百分点，也不能推出毛利额增长由销量还是价格驱动。</td></tr><tr><td>人形机器人毛利率：69.26% <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>2024年度 · 宇树科技人形机器人/实际</td><td>本项为2024年度毛利率；不能单独说明2025年毛利率回落原因或毛利额价量拆解。</td></tr><tr><td>人形机器人销售收入增长贡献度：销量变动影响：164.47% <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>2025年度 · 宇树科技人形机器人/实际（收入同比变动贡献拆解）</td><td>本项是2025年度收入同比增长的贡献度，不是销量同比增速；原文销量同比为1,165.78%，不能把164.47%当作销量增速，也不能推出毛利贡献。</td></tr><tr><td>人形机器人销售收入增长贡献度：单价变动影响：-64.47% <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>2025年度 · 宇树科技人形机器人/实际（收入同比变动贡献拆解）</td><td>本项是2025年度收入同比增长的贡献度，负值表示单价变动拖累；不能推出单价同比降幅（原文为-36.10%）或毛利率降幅。</td></tr><tr><td>人形机器人毛利金额：54826.61万元 <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>2025年度 · 宇树科技人形机器人/实际（主营业务毛利构成）</td><td>本项为2025年度毛利金额；原文未给毛利变动的销量/单价拆解，不能据此判断毛利增长主要由销量还是价格驱动。</td></tr><tr><td>人形机器人毛利率回落原因：G1产品结构及2025年售价下调：文字说明 <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>2025年度 · 宇树科技人形机器人/实际</td><td>文本原因，未量化G1产品结构与2025年售价下调各自影响；不能推出其他产品或期间。</td></tr></tbody></table></div></details><section class="limitation"><h2>最强反证与竞争解释</h2><p>若单位成本降幅大于单价降幅，则销量扩张可带来毛利增长；若单位成本降幅小于单价降幅，则单位毛利被摊薄，毛利增长更依赖销量。原文仅披露单位成本下降的定性方向，未给金额与毛利价量拆解，因此这是条件性推断，不是既成事实<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。</p></section><details><summary>继续跟踪哪些变化</summary><section><h2>什么会改变这个判断</h2><ul><li><b>人形机器人单位成本与毛利率（年度口径）</b>：若后续披露单位成本降幅大于单价降幅，则毛利率回落可被成本下降部分对冲，毛利增长更可能由销量驱动。 <small>待采集，尚无证据</small></li><li><b>G1与其余机型收入占比</b>：若G1占比继续上升且毛利率同步下行，则结构效应为主；若占比稳定而毛利率仍降，则降价因素更重。 <small>待采集，尚无证据</small></li><li><b>毛利变动的销量/单价贡献拆解</b>：若后续披露毛利增长中销量贡献为正、价格贡献为负，则支持原文所述以价换量的定性判断。 <small>待采集，尚无证据</small></li></ul></section></details><p class="small">首次建立基准：区分收入端（销量主导、单价拖累）与毛利端（拆解缺失、仅知毛利率回落与单位成本下降的定性方向），并列出单位成本这一待验证变量。 · 最近核查 2026-10-30</p><details><summary>展开事实导语</summary><p>招股书披露，2025年度宇树人形机器人销量5,215台<a class="ref" href="#source-1" aria-label="来源1">[1]</a>；收入增长贡献拆解显示，销量变动影响164.47%、单价变动影响-64.47%<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。同期人形机器人毛利率为63.18%，2024年度为69.26%<a class="ref" href="#source-1" aria-label="来源1">[1]</a>；2025年度毛利金额为54826.61万元<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。原文将2025年毛利率回落归因于G1成为主力销售机型及当年适当下调产品销售价格，同时提到生产降本和采购降本推动单位成本下降，未量化各因素影响<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。</p></details><section class="limitation"><h2>一个具体限制</h2><p>本次材料未披露人形机器人毛利变动的销量/单价拆解与单位成本金额，也未量化G1结构与降价各自影响；原文仅给出单位成本下降的定性方向。来源发布日期未知。</p></section><div class="sourcebox"><h2>来源与事实依据</h2><p class="small">摘录匹配只表示文字与页面一致；经营数据仍须按来源性质理解。判断与推断见上文。</p><div class="source" id="source-1"><a href="https://www.unitree.com/disclosure/listedinfo/announcement/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%E6%8B%9B%E8%82%A1%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf" target="_blank" rel="noopener noreferrer">[1] 宇树招股说明书：分产品毛利、销量与客户经营章节</a><p class="small">unitree.com · 来源未标日期 · 摘录与页面匹配</p><p>原文披露的人形机器人销量，口径与限制见事实表。</p><details><summary>查看原文摘录</summary><blockquote>1,350.62 7,770.45 报告期内， 公司投资活动产生的现金流量净额波动主要为公司购买和处置理 [PDF实际第208页] 宇树科技股份有限公司 招股说明书 1-1-207 报告期内，公司人形机器人产品的销售情况如下： 项目 2025 年度 2024 年度 2023 年度 数额 变动 数额 变动 数额 销量（台） 5,215 1,165.78% 412 8,140.00% 5 平均单价（万</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div></div><div class="article-actions"><a class="back" href="/feasible-reading/day/2026-10-30/">← 返回 2026-10-30 精选</a></div></article></main><footer><span>少量精选，留一点时间给自己的判断。</span></footer></div></body></html>

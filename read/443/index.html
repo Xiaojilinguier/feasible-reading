@@ -1,0 +1,544 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shopify门店自提配送头部应用Zapiet增长停滞与流失信号研究 · Feasible</title><style>
+:root{--paper:#f7f6f2;--ink:#24372f;--muted:#6c756e;--line:#dedfd6;--green:#315c43;--tint:#edf1e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #7d9c7b;outline-offset:4px}
+.wrap{width:min(1020px,calc(100% - 64px));margin:auto}.top{height:90px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}.brand{font-size:21px;font-weight:650;letter-spacing:1px;display:flex;align-items:center;gap:10px}.mark{width:30px;height:30px;color:var(--green)}nav{display:flex;align-items:center;gap:32px;font-size:14px}nav a{color:var(--muted);position:relative}nav a.active{color:var(--ink);font-weight:650}nav a.active:after{content:'';position:absolute;bottom:-12px;left:0;right:0;height:2px;background:var(--green)}
+.hero{padding:54px 0 40px;display:flex;justify-content:space-between;align-items:center;gap:24px}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--green);margin:0 0 12px}.hero h1{font-family:'Songti SC','Noto Serif CJK SC',serif;font-size:38px;line-height:1.4;font-weight:650;letter-spacing:1px;margin:0 0 12px}.hero p{color:var(--muted);margin:0;font-size:14px}.datebox{border-left:1px solid var(--line);padding-left:30px;min-width:140px;text-align:center;color:var(--muted);font-size:12px}.datebox b{display:block;font:45px/1.35 Georgia,serif;color:var(--ink)}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:14px 0 18px}.section-head h2{font-size:18px;font-weight:600;margin:0}.section-head span{font-size:12px;color:var(--muted)}.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{background:#fffefa;border:1px solid var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column;position:relative}.card.lead{grid-column:1/-1;background:var(--tint);border-color:#d5dfce;padding:32px}.kicker{font-size:12px;color:var(--muted);display:flex;gap:12px;align-items:center;flex-wrap:wrap}.kind{font-weight:600;color:var(--green)}.card h3{font-family:'Songti SC','Noto Serif CJK SC',serif;font-size:23px;line-height:1.5;margin:14px 0 12px;font-weight:650}.card.lead h3{font-size:29px;max-width:850px}.card p{margin:0 0 22px;line-height:1.9;font-size:15px;color:#405044}.card .bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:13px}.read{color:var(--green);font-weight:600}.read:hover{text-decoration:underline}.save{border:0;background:transparent;padding:3px 0;color:var(--muted);font-size:12px}.save.on{color:var(--green)}.save:hover{color:var(--green)}.save-form{margin:0}
+.business-cards>.card:last-child:nth-child(2){grid-column:1/-1}
+.cognition{margin-top:52px}.news-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}.news-grid>.news:last-child:nth-child(odd){grid-column:1/-1}.news{padding:22px 0;border-top:1px solid var(--line)}.news h3{font-size:18px;line-height:1.65;margin:9px 0;font-weight:600}.news p{color:#536057;font-size:14px;line-height:1.9;margin:0 0 10px}.news .bottom{display:flex;justify-content:space-between;align-items:center;font-size:12px}.notice,.empty{border:1px solid var(--line);border-radius:10px;padding:26px;color:var(--muted);font-size:14px;background:#fffefa}.notice{margin-bottom:25px;background:#f0eee5;padding:12px 18px}.empty strong{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}.more{border-top:1px solid var(--line);padding-top:18px;margin-top:40px;font-size:13px;color:var(--muted)}.archive{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:14px}.archive a:hover{color:var(--green);text-decoration:underline}footer{padding:32px 0;margin-top:50px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:20px}footer a:hover{text-decoration:underline}
+.article{max-width:760px;margin:40px auto}.back{font-size:13px;color:var(--muted)}.article h1{font-family:'Songti SC','Noto Serif CJK SC',serif;font-size:34px;line-height:1.5;margin:18px 0}.article .intro{font-size:18px;line-height:1.95;padding-bottom:26px;border-bottom:1px solid var(--line);color:#495a4e}.article section{margin-top:30px}.article h2{font-size:16px;color:var(--green);margin-bottom:8px}.article section p{margin:0;white-space:pre-line}.article .limitation{border-left:3px solid #a6b49c;padding:14px 20px;background:var(--tint)}.ref{color:var(--green);font-size:12px;vertical-align:super;margin:0 2px;text-decoration:underline}.sourcebox{padding-top:22px;margin-top:35px;border-top:1px solid var(--line);font-size:14px}.source{padding:18px 0;border-bottom:1px solid var(--line);scroll-margin-top:24px}.source a{color:var(--green);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}.source p{margin:8px 0}.small{font-size:12px;color:var(--muted)}details summary{cursor:pointer;color:var(--muted);font-size:13px}blockquote{margin:12px 0;background:#edeee8;padding:14px 18px;color:#536057;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}.article-actions{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);margin-top:32px;padding-top:18px}.article-actions .save{font-size:14px;border:1px solid var(--line);padding:5px 18px;border-radius:6px;background:#fffefa}.admin-links{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.admin-links a{border:1px solid var(--line);padding:18px;border-radius:8px;background:#fffefa}.admin-links small{display:block;color:var(--muted)}
+@media(max-width:650px){.wrap{width:calc(100% - 36px)}.top{height:76px}.brand{font-size:18px;gap:6px}.mark{width:24px}nav{gap:18px;font-size:13px}.hero{padding:35px 0 26px;gap:12px}.hero h1{font-size:28px}.hero p{font-size:13px}.datebox{min-width:83px;padding-left:12px}.datebox b{font-size:32px}.cards,.news-grid{grid-template-columns:1fr}.card,.card.lead{padding:22px}.card h3,.card.lead h3{font-size:23px}.card p{font-size:15px}.section-head{margin-top:18px}.cognition{margin-top:35px}.article{margin-top:26px}.article h1{font-size:27px}.article .intro{font-size:17px}.admin-links{grid-template-columns:1fr 1fr}footer{margin-top:36px}.eyebrow{letter-spacing:1px}}
+
+.news.research-lead{grid-column:1/-1;background:var(--tint);padding:26px;border-radius:10px;margin-bottom:18px;border-top:0}.news.research-lead h3{font-size:25px}.fact-table{overflow-x:auto;margin:20px 0}.fact-table table{border-collapse:collapse;width:100%;font-size:13px}.fact-table th,.fact-table td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line);min-width:100px}.news.research-lead .small{max-width:850px}
+.plan{display:grid;gap:9px;margin:0 0 20px;font-size:14px;line-height:1.75}.plan div{display:grid;grid-template-columns:64px 1fr;gap:9px}.plan b{font-weight:500;color:var(--muted)}.readiness{display:inline-block;background:#e5ecdf;color:var(--green);padding:2px 9px;border-radius:4px;font-size:12px}.feedback{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}.feedback summary{font-size:12px}.reader-form{display:grid;gap:10px;margin:16px 0}.reader-form label{display:grid;gap:5px;font-size:13px;color:var(--muted)}.reader-form input:not([type=checkbox]),.reader-form select,.reader-form textarea{width:100%;padding:10px;border:1px solid var(--line);background:#fffefa;border-radius:6px;font-size:14px;line-height:1.7;font-family:inherit;color:var(--ink)}.reader-form textarea{min-height:78px;font-family:inherit}.reader-form button{justify-self:start;border:1px solid var(--line);border-radius:6px;background:var(--green);color:white;padding:7px 18px;font-size:13px}.reader-form .check{display:flex;align-items:center;gap:8px}.profile-list{padding-left:22px;font-size:15px}.profile-list li{margin:8px 0}.feedback-state{color:var(--green);font-size:12px;margin-top:10px}.profile-note{margin:20px 0;padding:16px 20px;border-left:3px solid #a6b49c;background:var(--tint);font-size:14px}.profile-actions{display:flex;gap:12px;align-items:center}.profile-actions button{font-size:12px;border:1px solid var(--line);padding:3px 12px;background:transparent;border-radius:5px;color:var(--muted)}
+
+.lead-hero{padding:42px 0 18px}.lead-hero h1{font-family:'Songti SC','Noto Serif CJK SC',serif;font-size:34px;line-height:1.45;margin:10px 0 12px}.lead-warning{display:inline-block;background:#f3e6d6;color:#7a4b1e;border:1px solid #dfc7a8;border-radius:999px;padding:4px 13px;font-size:13px;font-weight:650;letter-spacing:.4px}.lead-date{display:flex;align-items:end;gap:10px;margin:18px 0}.lead-date label{display:grid;gap:5px;font-size:12px;color:var(--muted)}.lead-date input{padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:#fffefa;font:inherit}.lead-date button{border:1px solid var(--green);border-radius:6px;background:var(--green);color:#fff;padding:8px 18px;font-size:13px}.lead-list{display:grid;gap:24px;margin:22px 0 40px}.lead-card{background:#fffefa;border:1px solid var(--line);border-left:5px solid #b98a54;border-radius:12px;padding:28px}.lead-card h2{font-family:'Songti SC','Noto Serif CJK SC',serif;font-size:25px;line-height:1.5;margin:12px 0}.lead-card h3{font-size:14px;color:var(--green);margin:24px 0 10px;letter-spacing:.4px}.lead-card p{font-size:14px;line-height:1.85;color:#405044}.lead-card blockquote{margin:8px 0;background:#f2f1e9;padding:12px 16px;border-left:3px solid #c9b79e;font-size:14px}.lead-evidence{padding-left:22px}.lead-evidence li{margin:10px 0}.lead-evidence li:target{background:#f6efe2;outline:2px solid #b98a54;outline-offset:6px}.lead-dims table{border-collapse:collapse;width:100%;font-size:13px}.lead-dims th,.lead-dims td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}.lead-dims th{width:74px;color:var(--muted);font-weight:500}.status-pass{color:#2f6b45;font-weight:650}.status-unknown{color:#8a5a26;font-weight:650}.status-fail{color:#9a3737;font-weight:650}.lead-actions{padding-left:22px}.lead-actions li{margin:12px 0}.lead-actions p{margin:5px 0}
+
+@font-face{font-family:Inter;src:url('/feasible-reading/assets/inter.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+.commercial-detail{overflow-wrap:anywhere}
+.commercial-body,.commercial-index{background:#fff;border:1px solid var(--line)}
+.commercial-layout{display:grid;align-items:start}
+.commercial-body{grid-row:1;min-width:0}
+.commercial-index{grid-row:1;position:sticky}
+.commercial-index summary,.commercial-audit summary,.commercial-lead-audit summary{cursor:pointer}
+.commercial-body>section{margin:0;border-bottom:1px solid var(--line)}
+.commercial-body h2,.commercial-body h3{font-family:inherit;margin:0 0 10px;color:var(--ink)}
+.commercial-body h3{font-size:16px}
+.commercial-body p{white-space:pre-line}
+.commercial-body ol,.commercial-body ul{padding-left:1.4em}
+.commercial-money,.commercial-rivals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.commercial-rivals{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+.commercial-money div,.commercial-rivals article{border:1px solid var(--line);min-width:0;margin:0}
+.commercial-money strong{display:block;font-variant-numeric:tabular-nums}
+.commercial-steps dl{margin:4px 0;display:grid;grid-template-columns:auto 1fr;gap:2px 12px}
+.commercial-steps dd{margin:0}.commercial-steps dt{color:var(--muted)}
+.commercial-detail .ref,.commercial-body .source a,.commercial-rivals a{text-decoration:underline}
+.commercial-detail :focus-visible,.commercial-card :focus-visible,.lead-list :focus-visible{
+  outline:2px solid #245ac2;outline-offset:4px
+}
+.commercial-detail .save,.commercial-card .save,.commercial-detail .back,.commercial-card .read{
+  display:inline-block;padding:6px 15px;border:1px solid #cfcfcf;border-radius:999px;background:#fff;color:#171717
+}
+.commercial-card .read,.commercial-detail .save.on{background:#fff;color:#2456b3;border-color:#dce4f3}
+.commercial-detail .back:hover,.commercial-detail .save:hover,.commercial-card .save:hover{border-color:#98a6bf}
+.commercial-card h3,.lead-list .lead-card h2{font-family:inherit;color:var(--ink)}
+
+body:has(.edition-hero,.commercial-detail,.lead-hero) {
+  --paper:#f5f6f8;--ink:#17191f;--muted:#5c6472;--line:#e1e4ea;--green:#2456b3;--tint:#edf2fb;
+  font-family:Inter,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;
+}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .wrap{width:min(1224px,calc(100% - 72px))}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top{height:77px;border-bottom-color:var(--line)}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top .brand{font-size:20px;letter-spacing:.06em}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav{gap:6px}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a{border-radius:999px;padding:7px 15px}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a:hover{background:#eaedf2;color:var(--ink)}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{background:#eaedf2;color:var(--ink)}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active:after{display:none}
+.edition-hero,.commercial-hero,.lead-hero {
+  color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:24px;
+  padding:clamp(27px,5vw,62px);
+}
+.edition-hero{
+  display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:23px;margin:30px 0 18px;
+  padding-block:clamp(37px,6vw,76px);
+}
+.edition-hero .reader-actions{justify-content:center}
+.edition-hero h1,.commercial-hero h1,.lead-hero h1{
+  font-family:inherit;font-size:clamp(32px,5.3vw,66px);line-height:1.13;letter-spacing:-.033em;
+  margin:12px 0 17px;font-weight:720;color:var(--ink);max-width:16em;text-wrap:balance;
+}
+.edition-hero p,.commercial-hero p,.lead-hero p{color:var(--muted);max-width:38em}
+.edition-hero h1,.edition-hero p{margin-inline:auto}
+.edition-hero .eyebrow,.commercial-hero .small{color:var(--muted);letter-spacing:.04em;font-weight:620}
+.edition-hero .datebox{
+  display:flex;align-items:baseline;justify-content:center;gap:7px;
+  min-width:0;padding:0;border:0;color:var(--muted);font-variant-numeric:tabular-nums;
+}
+.edition-hero .datebox b{font:650 15px/1.25 Inter,system-ui,sans-serif;color:var(--ink)}
+.reader-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.reader-actions a{
+  display:inline-flex;align-items:center;min-height:44px;padding:7px 18px;border-radius:999px;
+  border:1px solid #dce4f3;background:#fff;color:#2456b3;font-weight:620;font-size:14px;
+  transition:background-color .18s,border-color .18s;
+}
+.reader-actions a:hover{background:#eff4fd;border-color:#d0ddef}
+.reader-actions a:focus-visible,.commercial-hero .reader-actions a:focus-visible{outline-color:#245ac2}
+.reader-actions a.reader-primary{background:#245ac2;border-color:#245ac2;color:#fff}
+.reader-actions a.reader-primary:hover{background:#1c4ba5;border-color:#1c4ba5}
+.commercial-detail,.commercial-card,.lead-list{--ink:#17191f;--muted:#5c6472;--line:#e1e4ea;--green:#2456b3;--tint:#edf2fb}
+.commercial-detail{margin:25px 0 70px}
+.commercial-detail .back{padding:5px 12px;background:#fff;border-color:var(--line);color:var(--muted)}
+.commercial-hero{margin:16px 0 22px}
+.commercial-hero > p:first-child{display:inline-flex;background:#f1f3f6;border-radius:999px;padding:3px 12px}
+.commercial-hero h1{max-width:16em;font-size:clamp(30px,4.7vw,58px);margin-top:13px}
+.commercial-hero p:not(.small){max-width:40em;font-size:clamp(15px,1.5vw,18px)}
+.commercial-glance{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));background:#fff;
+  border:1px solid var(--line);border-radius:17px;overflow:hidden;margin-bottom:30px;
+}
+.commercial-glance div{padding:14px 22px;min-width:0}
+.commercial-glance div+div{border-left:1px solid var(--line)}
+.commercial-glance dt{color:var(--muted);font-size:12px;font-weight:650;letter-spacing:.04em}
+.commercial-glance dd{margin:2px 0 0;font-size:15px;font-weight:625;line-height:1.6}
+.commercial-layout{grid-template-columns:minmax(178px,215px) minmax(0,1fr);gap:28px}
+.commercial-index{grid-column:1;padding:16px;border-radius:17px;top:20px}
+.commercial-index summary{padding:5px 8px;margin:0 0 4px}
+.commercial-index ul{list-style:none;margin:3px 0 0;padding:0}
+.commercial-index a{display:block;border-radius:8px;color:var(--muted);padding:5px 9px;font-size:14px;line-height:1.55}
+.commercial-index a:hover,.commercial-index a:focus-visible,.commercial-index a[aria-current=location]{
+  background:var(--tint);color:var(--green);
+}
+.commercial-index a[aria-current=location]{font-weight:680}
+.commercial-body{grid-column:2;padding:0 clamp(22px,4.2vw,62px);border-radius:22px}
+.commercial-body>section{padding:34px 0;scroll-margin-top:18px}
+.commercial-body>section:last-of-type{border-bottom:0}
+.commercial-body h2{font-size:clamp(23px,2.8vw,30px);line-height:1.25;letter-spacing:-.02em;margin-bottom:20px}
+.commercial-body h3{margin-top:16px}
+.commercial-body p{color:#414755;line-height:1.9;margin:8px 0 12px}
+.commercial-body p b,.commercial-steps li>b{color:var(--ink)}
+.commercial-money,.commercial-rivals{gap:12px;margin:10px 0 18px}
+.commercial-money div,.commercial-rivals article{border-radius:14px;background:#f8f9fb;padding:15px}
+.commercial-money .base{background:var(--tint);border-color:#d7e2f8}
+.commercial-money .base strong{color:var(--green)}
+.commercial-money strong{font-size:clamp(20px,2vw,28px);letter-spacing:-.045em;overflow-wrap:anywhere}
+.commercial-body .commercial-steps{padding-left:1.7em}
+.commercial-steps>li{margin:14px 0;border:1px solid var(--line);border-radius:13px;background:#f8f9fb;padding:12px 15px}
+.commercial-steps>li::marker{color:var(--muted);font-weight:730}
+.commercial-steps dl{margin-top:7px}
+.commercial-sources .source{
+  margin:12px 0;padding:15px 17px;border:1px solid var(--line);border-radius:12px;background:#fafbfc;scroll-margin-top:20px;
+}
+.commercial-sources .source:target{border-color:#809fd8;box-shadow:0 0 0 3px #e6eefc}
+.commercial-sources .source>a{color:var(--green);font-weight:680;text-decoration-thickness:1px;text-underline-offset:3px}
+.commercial-sources blockquote,.lead-list .lead-card blockquote{
+  background:#f0f2f6;border-left:2px solid #ccd5e5;color:#414755;padding:11px 14px;margin:8px 0 12px;border-radius:0 8px 8px 0
+}
+.commercial-audit,.commercial-lead-audit{
+  background:#f8f9fb;border:1px solid var(--line);border-radius:12px;padding:10px 15px;margin-top:15px;
+}
+.commercial-audit summary,.commercial-lead-audit summary{color:var(--ink);font-weight:660;min-height:30px}
+.commercial-detail .article-actions{margin:12px 0 22px}
+.section-head:has(+.business-cards){margin-top:32px}
+.section-head:has(+.business-cards) h2{font-size:25px;letter-spacing:-.02em;color:var(--ink)}
+.edition-hero ~ .business-cards:has(>.commercial-card){
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;
+}
+.edition-hero ~ .business-cards:has(>.commercial-card)>.card{grid-column:auto}
+.commercial-card,.lead-list .lead-card{
+  border:1px solid var(--line);border-radius:20px;background:#fff;overflow-wrap:anywhere;
+}
+.commercial-card .kicker{color:var(--muted);font-weight:670}
+.commercial-card h3{line-height:1.35;letter-spacing:-.018em}
+.commercial-card .read:hover{background:#eff4fd;border-color:#d0ddef}
+.commercial-card .commercial-card-profit{font-weight:670;color:var(--ink)}
+.lead-hero{margin:30px 0 24px}
+.lead-hero h1{font-size:clamp(35px,5.1vw,58px)}
+.lead-hero p{font-size:16px}
+.lead-hero .lead-warning{background:#f8f4ec;color:#725220;border-color:#e9dfce;font-size:13px}
+.lead-hero .lead-date{margin:16px 0 0}
+.lead-hero .lead-date label,.lead-hero .lead-date summary{color:var(--muted)}
+.lead-hero .lead-date button{background:#245ac2;border-color:#245ac2;border-radius:999px;color:#fff;font-weight:680}
+.lead-hero .lead-date input{color:var(--ink);background:#fff;border-color:var(--line)}
+.lead-list{gap:18px}
+.lead-list .lead-card{padding:clamp(17px,4vw,30px);border-left:1px solid var(--line)}
+.lead-list .lead-card h2{font-size:clamp(22px,3.2vw,30px);line-height:1.33;letter-spacing:-.018em}
+.lead-list .lead-card p{font-size:15px;color:#414755}
+.lead-list .lead-card .lead-warning{margin:0;color:#734417;background:#fcf2e2;border-color:#efdfc5;font-size:12px}
+.lead-list .lead-dims{overflow-x:auto}
+.lead-list .lead-dims table{min-width:410px}
+@media(max-width:760px){
+  body:has(.edition-hero,.commercial-detail,.lead-hero) .wrap{width:calc(100% - 30px)}
+  .edition-hero,.commercial-hero,.lead-hero{border-radius:20px}
+  .edition-hero h1,.commercial-hero h1,.commercial-hero p:not(.small){max-width:100%}
+  .edition-hero{gap:18px}
+  .commercial-glance{grid-template-columns:1fr;margin-bottom:17px}
+  .commercial-glance div{padding:11px 16px}
+  .commercial-glance div+div{border-left:0;border-top:1px solid var(--line)}
+  .commercial-layout{display:flex;flex-direction:column;gap:12px}
+  .commercial-layout>*{width:100%}
+  .commercial-index{position:static;order:-1;padding:10px 13px}
+  .commercial-body{border-radius:17px}
+  .commercial-body>section{padding:26px 0}
+  .commercial-money,.commercial-rivals{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  body:has(.edition-hero,.commercial-detail,.lead-hero) .wrap{width:calc(100% - 24px)}
+  body:has(.edition-hero,.commercial-detail,.lead-hero) .top{height:auto;min-height:70px;padding:8px 0;flex-wrap:wrap}
+  body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav{gap:0;flex-wrap:wrap}
+  body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a{padding:4px 8px;font-size:12px}
+  .edition-hero,.lead-hero{margin-top:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reader-actions a{transition:none}}
+
+@font-face{font-family:InterBrand;src:url('/feasible-reading/assets/inter.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --paper:#f5f6fa;--ink:#18223a;--muted:#526078;--line:#dfe5f1;--soft:#edf1fb;--green:#344fb0;--tint:#eaf0ff;
+  --radius:18px;--radius-sm:12px;--shadow:0 1px 2px rgba(24,34,58,.04),0 12px 30px rgba(42,60,111,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 InterBrand,Inter,-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #0a0a0b;outline-offset:3px;border-radius:8px}
+.wrap{width:min(1160px,calc(100% - 64px));margin:0 auto}
+.top{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:17px;font-weight:650;letter-spacing:-.02em;display:flex;align-items:center;gap:9px}
+.mark{width:22px;height:22px;color:#0a0a0b}
+nav{display:flex;align-items:center;gap:4px;font-size:14px;font-weight:520}
+nav a{color:var(--muted);padding:7px 13px;border-radius:999px;transition:background .16s,color .16s}
+nav a:hover{background:var(--soft);color:var(--ink)}
+nav a.active{background:var(--soft);color:var(--ink);font-weight:620}
+nav a.active:after{display:none}
+.hero{padding:76px 0 46px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;border:0}
+.eyebrow{font-family:'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',-apple-system,sans-serif;font-size:12px;letter-spacing:.14em;color:var(--muted);margin:0 0 6px;font-weight:600}
+.hero h1{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:clamp(38px,6vw,72px);line-height:1.04;letter-spacing:-.045em;font-weight:700;margin:0;max-width:16em;text-wrap:balance;color:var(--ink)}
+.hero p{color:var(--muted);font-size:17px;margin:0;max-width:38em}
+.datebox{border:0;padding:0;min-width:0;display:flex;align-items:baseline;gap:8px;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.datebox b{font:600 15px/1.3 InterBrand,Inter,sans-serif;color:var(--ink)}
+.section-head{margin:34px 0 16px;display:flex;align-items:baseline;justify-content:space-between}
+.section-head h2{font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:650;margin:0;color:var(--muted)}
+.section-head span{font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column;position:relative;transition:border-color .18s,box-shadow .18s,transform .18s}
+.card:hover{border-color:#d9d9de;box-shadow:var(--shadow);transform:translateY(-2px)}
+.card.lead{grid-column:1/-1;background:var(--soft);border-color:transparent;padding:34px}
+.kicker{font-size:12px;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-weight:520}
+.kind{font-weight:650;color:var(--ink);letter-spacing:.02em}
+.card h3{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:22px;line-height:1.32;letter-spacing:-.025em;margin:14px 0 12px;font-weight:650}
+.card.lead h3{font-size:clamp(26px,3.2vw,36px);letter-spacing:-.035em;max-width:18em}
+.card p{margin:0 0 20px;line-height:1.75;font-size:15px;color:#52525b}
+.card .bottom{border-top:1px solid var(--line);padding-top:16px;margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:13px}
+.read{display:inline-flex;align-items:center;gap:6px;background:#0a0a0b;color:#fff;border-radius:999px;padding:8px 16px;font-weight:600;font-size:13px;transition:opacity .16s;text-decoration:none}
+.read:hover{opacity:.85;text-decoration:none}
+.save{border:1px solid var(--line);background:#fff;color:var(--muted);padding:7px 14px;border-radius:999px;font-size:12px}
+.save:hover{color:var(--ink);border-color:#d4d4d8}
+.save.on{background:var(--soft);color:var(--ink)}
+.news-grid{grid-template-columns:1fr 1fr;gap:0 40px}
+.news{border-top:1px solid var(--line);padding:24px 0}
+.news h3{font-size:19px;line-height:1.4;letter-spacing:-.02em;font-weight:620;margin:8px 0}
+.news p{color:#52525b;font-size:14px;line-height:1.75}
+.notice,.empty{border:1px solid var(--line);border-radius:var(--radius);padding:26px;color:var(--muted);background:#fff}
+.notice{background:var(--soft);border-color:transparent;padding:12px 18px;font-size:13px}
+.empty strong{display:block;color:var(--ink);font-size:17px;margin-bottom:6px;letter-spacing:-.02em}
+.more{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-size:13px;color:var(--muted)}
+.archive{display:flex;gap:8px 18px;flex-wrap:wrap;margin-top:14px}
+.archive a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:28px 0 40px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:20px}
+footer a:hover{color:var(--ink);text-decoration:underline}
+.article{max-width:760px;margin:44px auto 20px}
+.back{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12px;color:var(--muted);background:#fff}
+.back:hover{color:var(--ink);border-color:#d4d4d8}
+.article h1{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:clamp(30px,4.4vw,46px);line-height:1.16;letter-spacing:-.04em;font-weight:700;margin:22px 0 18px}
+.article .intro{font-size:19px;line-height:1.7;color:#52525b;padding-bottom:26px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+.article section{margin-top:34px}
+.article h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:650}
+.article section p{color:#3f3f46;line-height:1.85;margin:0}
+.article .limitation{border:0;border-left:2px solid #0a0a0b;background:var(--soft);border-radius:0 12px 12px 0;padding:16px 20px}
+.ref{color:var(--ink);font-size:11px;vertical-align:super;text-decoration:underline;text-underline-offset:2px}
+.sourcebox{border-top:1px solid var(--line);margin-top:48px;padding-top:24px;font-size:14px}
+.sourcebox h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.source{border-bottom:1px solid var(--line);padding:18px 0;scroll-margin-top:24px}
+.source a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.source p{margin:8px 0;color:#52525b}
+.small{font-size:12px;color:var(--muted)}
+details summary{cursor:pointer;color:var(--muted);font-size:13px}
+details summary:hover{color:var(--ink)}
+blockquote{margin:12px 0;background:var(--soft);border:0;border-radius:12px;padding:14px 18px;color:#52525b;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.article-actions{border-top:1px solid var(--line);margin-top:38px;padding-top:18px}
+.article-actions .save{font-size:13px;padding:8px 16px}
+.plan{display:grid;gap:8px;margin:0 0 18px;font-size:14px;line-height:1.7}
+.plan div{display:grid;grid-template-columns:82px 1fr;gap:10px}
+.plan b{font-weight:560;color:var(--muted)}
+.readiness{display:inline-flex;background:var(--soft);color:var(--ink);padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;margin-bottom:14px}
+.reader-form input:not([type=checkbox]),.reader-form select,.reader-form textarea{border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px 12px;font:inherit;font-size:14px;color:var(--ink);width:100%}
+.reader-form button{border:0;border-radius:999px;background:#0a0a0b;color:#fff;padding:9px 18px;font-size:13px;font-weight:600}
+.profile-note{border:0;border-left:2px solid #0a0a0b;background:var(--soft);border-radius:0 12px 12px 0;padding:16px 20px}
+.lead-hero{padding:56px 0 8px;text-align:left}
+.lead-hero h1{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:clamp(30px,4.4vw,44px);line-height:1.18;letter-spacing:-.04em;margin:10px 0 12px;font-weight:700}
+.lead-warning{display:inline-flex;background:#fff3e6;color:#8a4b12;border:1px solid #f2d4b3;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:620}
+.lead-hero .lead-date{margin-top:18px}
+.lead-hero .lead-date input{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:#fff;font:inherit;font-size:13px;color:var(--ink)}
+.lead-hero .lead-date button{background:#0a0a0b;border:1px solid #0a0a0b;border-radius:999px;color:#fff;padding:9px 18px;font-size:13px;font-weight:600}
+.lead-hero .lead-date button:hover{opacity:.86}
+.lead-list{gap:16px}
+.lead-card{border:1px solid var(--line);border-left:0;border-radius:var(--radius);background:#fff;padding:30px;transition:border-color .18s,box-shadow .18s}
+.lead-card:hover{border-color:#d9d9de;box-shadow:var(--shadow)}
+.lead-card h2{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:26px;line-height:1.25;letter-spacing:-.03em;font-weight:680;margin:12px 0}
+.lead-card h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:650;margin:26px 0 10px}
+.lead-card p{color:#52525b;font-size:14px;line-height:1.78}
+.lead-card blockquote{background:var(--soft);border:0;border-radius:12px;padding:12px 16px;font-size:13px}
+.lead-dims table{font-size:13px;border-collapse:collapse;width:100%}
+.lead-dims th,.lead-dims td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+.lead-dims th{color:var(--muted);font-weight:500;width:80px}
+.status-pass{color:#0a0a0b;font-weight:650}.status-unknown{color:#8a4b12;font-weight:650}.status-fail{color:#9a3737;font-weight:650}
+.lead-actions li{margin:12px 0}
+.admin-links a{border:1px solid var(--line);border-radius:14px;background:#fff}
+body:has(.edition-hero,.commercial-detail,.lead-hero) {
+  --paper:#f5f6fa;--ink:#18223a;--muted:#526078;--line:#dfe5f1;--soft:#edf1fb;--green:#344fb0;--tint:#eaf0ff;
+  background:var(--paper);font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;
+}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .wrap{width:min(1160px,calc(100% - 64px))}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top{height:67px;border-bottom-color:var(--line)}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top .brand{font-size:17px;letter-spacing:-.02em}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav{gap:4px}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a{border-radius:999px;padding:7px 13px}
+body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{background:var(--tint);color:var(--green)}
+.top .mark{color:var(--green)}
+.edition-hero,.commercial-hero,.lead-hero{border:1px solid var(--line);border-radius:26px}
+.edition-hero{
+  background:linear-gradient(118deg,#e2ebff 2%,#eef0ff 60%,#e7def6 100%);border-color:#dce3f7;
+  display:grid;justify-items:center;gap:24px;margin:24px 0 14px;padding:clamp(34px,5vw,64px) 24px;
+}
+.edition-hero h1,.commercial-hero h1,.lead-hero h1{
+  font-size:clamp(36px,5.9vw,68px);line-height:1.12;letter-spacing:-.045em;font-weight:710;
+  max-width:16em;margin:0;text-wrap:balance;
+}
+.edition-hero p,.commercial-hero p,.lead-hero p{color:var(--muted);max-width:43em;margin:0}
+.edition-hero .eyebrow{color:#425aa5;letter-spacing:.12em;font-weight:700;font-size:12px;margin:0 auto 11px}
+.edition-hero h1{margin:0 auto 14px}
+.edition-hero .datebox{
+  display:flex;gap:8px;border:0;padding:0;color:var(--muted);justify-content:center;line-height:1.35
+}
+.edition-hero .datebox b{font:650 15px/1.3 InterBrand,Inter,sans-serif;color:var(--ink)}
+.reader-actions a{border-color:#cfd9f0;background:#f9faff;color:var(--green);font-weight:650}
+.reader-actions a:hover{background:#fff;border-color:#aebce5}
+.reader-actions a.reader-primary,.commercial-card .read,.commercial-detail .save.on{
+  background:var(--green);border-color:var(--green);color:#fff
+}
+.reader-actions a.reader-primary:hover,.commercial-card .read:hover{background:#29429d;border-color:#29429d;color:#fff}
+.section-head:has(+.business-cards){margin-top:34px}
+.news .kind{color:#28684f}
+.commercial-card{background:linear-gradient(#f3f6ff,#fff 65%)}
+.commercial-card[data-category=market_shift]{background:linear-gradient(#eff7f4,#fff 65%)}
+.commercial-card[data-category=unmet_need]{background:linear-gradient(#f6f1fd,#fff 65%)}
+.commercial-card .kicker{color:#344fb0;font-size:12px;letter-spacing:.055em}
+.commercial-card[data-category=market_shift] .kicker{color:#356459}
+.commercial-card[data-category=unmet_need] .kicker{color:#674895}
+.commercial-card h3 a:hover{color:var(--green)}
+.commercial-detail,.commercial-card,.lead-list{--ink:#18223a;--muted:#526078;--line:#dfe5f1;--green:#344fb0;--tint:#edf1ff}
+.commercial-detail{margin:20px 0 58px}
+.commercial-hero{
+  background:linear-gradient(115deg,#edf3ff,#f4f2ff);
+  padding:clamp(23px,4.3vw,48px);margin:12px 0 20px;
+}
+.commercial-hero > p:first-child{
+  background:#e0e8fc;color:#344982;border-radius:999px;padding:4px 11px;font-size:12px;letter-spacing:.035em
+}
+.commercial-hero h1{font-size:clamp(29px,4.4vw,52px);margin:12px 0 13px}
+.commercial-layout{grid-template-columns:minmax(176px,210px) minmax(0,1fr);gap:18px}
+.commercial-index,.lead-index{
+  display:block;border:1px solid var(--line);border-radius:16px;background:#fff;padding:10px
+}
+.commercial-index ul,.lead-index ul{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.commercial-index a,.lead-index a{
+  display:block;border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.4;color:var(--ink)
+}
+.commercial-index a:hover,.commercial-index a[aria-current=location],.lead-index a:hover{
+  background:var(--tint);color:var(--green)
+}
+.commercial-index a[href="#commercial-evidence"],.lead-index a[href$="-evidence"]{color:var(--green);font-weight:680}
+.commercial-body{border:1px solid var(--line);border-radius:20px;padding:0 clamp(22px,4vw,52px);background:#fff}
+.commercial-body h2{font-size:clamp(24px,2.6vw,32px);letter-spacing:-.03em;font-weight:690}
+.commercial-body p{color:#3a4660;line-height:1.85}
+.commercial-money div,.commercial-rivals article{background:var(--soft);border-radius:14px}
+.commercial-money .base{background:#e5eeff;color:#243b85;border-color:#d4dffc}
+.commercial-glance{margin:23px 0 0;border-color:var(--line);border-radius:15px;background:#f5f7fd}
+.commercial-glance div{padding:12px 15px}
+.commercial-glance dt{color:var(--muted);font-size:12px;letter-spacing:.04em}
+.commercial-glance dd{font-weight:600;font-size:14px}
+.commercial-detail .ref,.commercial-body .source a,.lead-evidence a,.lead-chapter .ref{color:var(--green)}
+.lead-hero{background:#f9f0e7;border-color:#eddfcf;text-align:left;padding:24px 30px;margin:22px 0 14px}
+.lead-hero h1{font-size:clamp(32px,4.5vw,50px);margin:7px 0 9px}
+.lead-hero .lead-date button{background:#795121;border-color:#795121}
+.lead-hero .lead-warning,.lead-list .lead-card .lead-warning{background:#fff8ee;color:#795121;border-color:#edddc7}
+.lead-list .lead-card{padding:clamp(18px,4vw,38px);box-shadow:0 5px 24px rgba(36,49,80,.035)}
+.lead-card h2{margin-bottom:16px}
+.lead-index{background:#f5f7fd}
+.lead-index ul{grid-template-columns:repeat(6,minmax(0,1fr))}
+.lead-chapter{padding:20px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+.lead-chapter:last-child{padding-bottom:0;border:0}
+.lead-card .lead-chapter h3{
+  margin:0 0 9px;color:var(--ink);font-size:clamp(19px,2.6vw,24px);line-height:1.35;letter-spacing:-.018em
+}
+.lead-chapter p{margin:5px 0 0}
+.lead-chapter h4{margin:18px 0 8px;font-size:14px}
+.lead-evidence{display:grid;gap:8px;margin:12px 0;padding-left:24px}
+.lead-evidence a{text-decoration:underline;text-underline-offset:3px}
+.lead-evidence li:target{background:var(--tint);outline-color:#829be0}
+.commercial-audit,.commercial-lead-audit{background:#f5f7fd}
+.commercial-detail :focus-visible,.commercial-card :focus-visible,.lead-list :focus-visible{outline-color:#344fb0}
+.lead-market-evidence{overflow-x:auto}
+@media(max-width:820px){
+  .commercial-index ul,.lead-index ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 6px}
+}
+@media(max-width:480px){
+  .edition-hero,.commercial-hero,.lead-hero{border-radius:20px}
+  .edition-hero{gap:19px;padding:30px 16px}
+  .commercial-hero{padding:19px 17px}
+  .lead-hero{padding:17px 18px}
+  .commercial-index ul,.lead-index ul{grid-template-columns:minmax(0,1fr) minmax(0,1.65fr)}
+  .commercial-index a,.lead-index a{padding:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .card,.read,.save,.lead-card,nav a{transition:none}
+  .card:hover{transform:none}
+}
+@media(max-width:820px){
+  .wrap,body:has(.edition-hero,.commercial-detail,.lead-hero) .wrap{width:calc(100% - 32px)}
+  .top,body:has(.edition-hero,.commercial-detail,.lead-hero) .top{height:62px;gap:10px}
+  .brand,body:has(.edition-hero,.commercial-detail,.lead-hero) .top .brand{font-size:15px;white-space:nowrap;flex-shrink:0;gap:6px}
+  .mark{width:19px;height:19px}
+  nav,body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav{overflow-x:auto;flex-wrap:nowrap;gap:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav::-webkit-scrollbar{display:none}
+  nav a,body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a{padding:6px 9px;font-size:12px;white-space:nowrap}
+  .hero{padding:48px 0 30px}.hero h1{font-size:clamp(34px,9vw,52px)}
+  .cards,.news-grid{grid-template-columns:1fr}
+  .card,.card.lead,.lead-card{padding:22px}
+  .card.lead h3{font-size:26px}
+  .article h1{font-size:30px}.article .intro{font-size:17px}
+  .commercial-layout{display:flex;flex-direction:column;gap:12px}.commercial-layout>*{width:100%}
+  .commercial-index{position:static}.commercial-body{padding:0 20px}
+  .commercial-money{grid-template-columns:1fr}
+  .plan div{grid-template-columns:72px 1fr}
+  footer{margin-top:44px;flex-direction:column;gap:6px}
+}
+
+.archive-hero{padding:52px 0 28px;border-bottom:1px solid var(--line)}
+.archive-hero .eyebrow{margin-bottom:10px}
+.archive-hero h1{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;font-size:clamp(34px,5vw,52px);line-height:1.14;letter-spacing:-.04em;font-weight:700;margin:0 0 12px}
+.archive-hero p{max-width:640px;margin:0;color:var(--muted);font-size:14px;line-height:1.9}
+.archive-picker{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:24px 0 30px}
+.archive-picker label{display:grid;gap:6px;font-size:12px;color:var(--muted)}
+.archive-picker input{padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit;color:var(--ink)}
+.archive-picker button{border:1px solid var(--green);border-radius:999px;background:var(--green);color:#fff;padding:9px 18px;font-size:13px;font-weight:600}
+.archive-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 50px}
+.archive-day{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:5px}
+.archive-day b{font:600 17px/1.3 InterBrand,Inter,sans-serif;letter-spacing:-.01em}
+.archive-day span{font-size:12px;color:var(--muted)}
+.archive-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px;font-size:12px;font-weight:600}
+.archive-links a{color:var(--green)}
+.archive-links a:hover{text-decoration:underline}
+@media(max-width:650px){.archive-list{grid-template-columns:1fr}.archive-picker{align-items:stretch}.archive-picker label{flex:1 1 180px}}
+
+/* Opportunity research uses the same reading surface and type scale as lead cards. */
+.opportunity-article{max-width:820px;margin:28px auto 64px;padding:clamp(20px,4vw,40px);
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+  font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;color:var(--ink)}
+.opportunity-article h1{font-size:clamp(28px,4.2vw,42px);line-height:1.22;letter-spacing:-.035em;
+  font-weight:700;margin:18px 0 14px}
+.opportunity-article .intro{font-size:16px;line-height:1.8;color:var(--muted);
+  padding-bottom:22px;border-bottom-color:var(--line)}
+.opportunity-article section{margin-top:30px}
+.opportunity-article h2{font-family:InterBrand,Inter,-apple-system,'PingFang SC',sans-serif;
+  font-size:24px;line-height:1.35;letter-spacing:-.02em;text-transform:none;
+  color:var(--ink);font-weight:650;margin-bottom:12px}
+.opportunity-article section p{font-size:15px;line-height:1.78;color:#52525b}
+.opportunity-article .limitation{border:0;border-left:2px solid var(--green);background:var(--soft);
+  border-radius:0 12px 12px 0;padding:16px 20px}
+.opportunity-article blockquote{background:var(--soft);border:0;border-radius:12px;padding:12px 16px;font-size:13px}
+.opportunity-article .source a{color:var(--green);font-weight:620}
+.opportunity-article .small{color:var(--muted)}
+@media(max-width:650px){.opportunity-article{padding:20px 18px;border-radius:16px;margin-top:18px}
+  .opportunity-article h1{font-size:28px}.opportunity-article .intro{font-size:15px}}
+/* Modern executive badges, Profit Card, Action Timeline, Kill-Switch & /radar Dashboard */
+.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
+.pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
+.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
+.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
+.pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
+.pill-score{background:#18223a;color:#fff}
+.pill-profit{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pill-impact{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
+.score-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 24px;padding:14px 16px;background:#f8fafc;border:1px solid var(--line);border-radius:14px}
+.score-cell{text-align:center;font-size:12px;color:var(--muted)}.score-cell b{display:block;font-size:16px;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.score-cell.s2 b{color:#166534}.score-cell.s1 b{color:#92400e}.score-cell.s0 b{color:#991b1b}
+.profit-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border:1px solid #d7e2f8;border-radius:16px;padding:20px 22px;margin:12px 0 18px;box-shadow:0 4px 14px rgba(24,34,58,.04)}
+.pc-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pc-title{font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.pc-cell{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pc-cell.primary{border-color:#344fb0;background:#f0f4ff}
+.pc-cell span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.pc-cell strong{font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-cell.primary strong{color:#233b94}
+.pc-meta{font-size:13px;color:#334155;line-height:1.7;margin:6px 0}
+.pc-meta b{color:var(--ink)}
+.pc-inputs{width:100%;border-collapse:collapse;font-size:12px;margin:10px 0}
+.pc-inputs th,.pc-inputs td{text-align:left;padding:6px 8px;border-bottom:1px solid #e6ecf7}
+.pc-inputs th{color:var(--muted);font-weight:600}
+.pc-assumptions{margin:10px 0 0;padding-left:18px;font-size:12px;color:#475569}
+.pc-assumptions li{margin:4px 0}
+.step-timeline{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+.step-item{display:grid;grid-template-columns:34px 1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.step-num{width:30px;height:30px;border-radius:999px;background:#344fb0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0}
+.step-out{margin-top:8px;padding:8px 12px;background:#f4f7fb;border-radius:8px;font-size:13px;color:#334155}
+.kill-box{margin-top:16px;background:#fff5f5;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:0 12px 12px 0;padding:14px 18px;font-size:14px;color:#7f1d1d}
+.kill-box strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:#991b1b}
+.radar-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 24px}
+.kpi-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.kpi-box span{display:block;font-size:12px;color:var(--muted)}.kpi-box b{display:block;font-size:28px;color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
+.radar-filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:18px 0 24px;display:grid;gap:12px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter-label{font-size:12px;color:var(--muted);font-weight:600;margin-right:4px}
+.filter-chip{border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:550;transition:all .15s}
+.filter-chip:hover{border-color:#94a3b8;color:var(--ink)}
+.filter-chip.active{background:#344fb0;color:#fff;border-color:#344fb0}
+.radar-search{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;width:min(340px,100%);outline:none}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.radar-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .16s,transform .16s}
+.radar-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.radar-card h3{font-size:17px;line-height:1.45;margin:0;font-weight:650}.radar-card h3 a:hover{color:var(--green)}
+.radar-card .excerpt{font-size:13px;color:#475569;line-height:1.7;margin:0}
+.radar-card .next{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;font-size:12px;color:#344fb0}
+.lb-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:20px 0 28px;overflow-x:auto}
+.lb-table{width:100%;border-collapse:collapse;font-size:13px}
+.lb-table th,.lb-table td{text-align:left;padding:10px 10px;border-bottom:1px solid #eef2f7;vertical-align:middle}
+.lb-table th{color:var(--muted);font-weight:600;font-size:12px}
+.radar-card{cursor:pointer}
+.radar-card .why{font-size:12px;color:#1e40af;background:#eff6ff;padding:8px 11px;border-radius:10px;line-height:1.55;margin:0}
+.radar-card .card-foot{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
+.sig-open-btn{border:0;background:#eef2ff;color:#344fb0;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.sig-open-btn:hover{background:#344fb0;color:#fff}
+.sig-modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.52);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+.sig-modal-bg.open{display:flex}
+.sig-modal{background:#fff;border-radius:20px;width:min(680px,100%);max-height:86vh;overflow-y:auto;padding:28px 30px;box-shadow:0 24px 60px rgba(15,23,42,.24);position:relative}
+.sig-close{position:absolute;top:18px;right:20px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;width:32px;height:32px;font-size:18px;line-height:1}
+.sig-close:hover{color:var(--ink);background:#e2e8f0}
+.sig-modal h2{font-size:21px;line-height:1.4;margin:10px 0 12px;padding-right:36px;color:var(--ink)}
+.sig-box{background:#f8faff;border:1px solid #dbe5fb;border-radius:14px;padding:15px 18px;margin:14px 0;font-size:14px;line-height:1.8;color:#1e293b}
+.sig-box b{display:block;font-size:12px;color:#344fb0;margin-bottom:5px;letter-spacing:.04em}
+.sig-orig{background:#f8fafc;border-left:3px solid #cbd5e1;border-radius:0 10px 10px 0;padding:12px 14px;font-size:12px;color:#475569;margin:14px 0;line-height:1.65;word-break:break-word}
+.sig-modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.sig-ext-btn{display:inline-flex;align-items:center;gap:6px;background:#18223a;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
+.sig-ext-btn:hover{opacity:.88}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid{grid-template-columns:1fr}.sig-modal{padding:22px 20px}}
+</style></head><body><div class="wrap">
+<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-12-05/" class="active" aria-current=page>当日精选</a><a href="/feasible-reading/day/2026-12-05/#insights" class="">认知资讯</a><a href="/feasible-reading/radar/" class="">信号雷达</a><a href="/feasible-reading/leads/2026-12-05/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-12-05/" class="">数据源</a></nav></header>
+<main><article class="article opportunity-article"><a class="back" href="/feasible-reading/day/2026-12-05/">← 返回 2026-12-05 精选</a><p class="small" style="margin-top:16px">机会研究稿 · 早期投资信号 · 2026-12-05</p><h1>Shopify门店自提配送头部应用Zapiet增长停滞与流失信号研究</h1><div class="badges"><span class="pill pill-arch">软件与订阅（SaaS / App / AI工具）</span><span class="pill pill-tier-learn">补人或学习后能做</span><span class="pill pill-score">六项评分 11/12</span></div><p class="intro">本报告供团队决定是否针对Shopify门店自提与本地配送插件市场（Zapiet增长停滞且出现商户流失）投入首轮调研验证。截至编辑日2026年12月5日，第三方监测显示Zapiet在2026年10月覆盖4,815个活跃域名，8月以来增长停滞，自2026年3月起累计542个域名停用<a class="ref" href="#source-1" aria-label="来源1">[1]</a>；高定价及售后、报表故障正促使部分商户转向低价插件或用AI自建替代<a class="ref" href="#source-2" aria-label="来源2">[2]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>。但目前仅有竞品公开标价，尚无拟议产品报价、成本及流失域名真实迁移去向数据，竞品博客亦存在利益偏置<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。建议暂不开发，先用21天低成本核验流失归因与商户付费意愿。</p><div class="score-strip"><div class="score-cell s2"><span>背景</span><b>2/2</b></div><div class="score-cell s2"><span>内容</span><b>2/2</b></div><div class="score-cell s1"><span>利润</span><b>1/2</b></div><div class="score-cell s2"><span>适配与竞争</span><b>2/2</b></div><div class="score-cell s2"><span>执行</span><b>2/2</b></div><div class="score-cell s2"><span>证据</span><b>2/2</b></div></div><section><h2>背景</h2><p>本研究聚焦Shopify生态中依赖门店自提、同城配送日期时段预约及订单限流管理的食品餐饮与零售商户，当前编辑日期为2026年12月5日。依据第三方技术监测平台TechnologyChecker.io于2026年10月11日发布（10月15日更新，数据分析截至2026年10月11日）的统计，头部插件Zapiet - Pickup + Delivery在2026年10月共在4,815个活跃域名上被检测到，在Shipping, Fulfillment &amp; Returns分类中占比0.97%、排名第20位，约1%站点显示关闭、报错或空白<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。在已匹配行业的客户中，烘焙、咖啡馆、杂货、食品制造与餐饮占45.31%，零售占23.6%，且13.35%的企业员工超过50人，体量高于多数Shopify应用用户<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。时间趋势上，该监测始于2026年3月16日；2026年6月（3,827个域名）至7月（4,639个域名）的攀升主要源于监测方爬虫域名库轮换与检测信号口径调整，自2026年8月（4,786个）至9月（4,820个）再到10月（4,815个）已趋于平缓，同时累计有542个域名停止使用Zapiet，其中41个在复核时仍在其他主机名上运行<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。结合2026年10月13日发布的竞品对比文章与Shopify应用商店页面，Zapiet无免费方案且订单限流须升级至79.99美元/月档位<a class="ref" href="#source-2" aria-label="来源2">[2]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>，2024至2026年低星差评主要围绕客服支持、结账与日历同步故障及价格限制<a class="ref" href="#source-2" aria-label="来源2">[2]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>。目前核心未核实问题是：这542个停用域名究竟以关店退出为主，还是集中流向了低价插件或自建方案。</p></section><section><h2>内容</h2><p>谁在买与买什么：买方主要为美、英、澳、加、法等地区线上线下结合的Shopify商户，以食品烘焙、生鲜杂货、花店餐饮及多门店零售为主<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>。其采购的是按月或按年订阅的店面自提与同城配送调度插件，核心规格覆盖结账页日期时段选择、备货与截单时间、闭店日屏蔽、配送区域与费率计算、按日或时段订单限流，以及与Shopify POS的门店协同<a class="ref" href="#source-2" aria-label="来源2">[2]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>。已核买方行动：除4,815个在用域名与542个停用域名外<a class="ref" href="#source-1" aria-label="来源1">[1]</a>，Shopify应用商店公开评论显示已有商户（Golden Nibbles）因嫌价格过高、客服支持不佳及日终提醒报表长期失效而停用Zapiet，并改用Claude生成定制脚本实现原有任务<a class="ref" href="#source-2" aria-label="来源2">[2]</a>；另有跨店迁移商户（TIKA团队）因剩余9个月年付订阅退款问题与官方客服产生争议<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。此外，2024至2026年低星评论还记录了营业日历突变为闭店日、Zapiet已履约但Shopify后台未同步等运行缺陷<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。软件交付机制与替代边界：此类SaaS插件通过Shopify应用商店安装、授权读写订单与结账接口并按每30天计费交付，商业持续性高度依赖应用商店自然排名与对比导流带来的获客成本控制，以及低流失率的续费留存<a class="ref" href="#source-2" aria-label="来源2">[2]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>。需严格区分全自动与轻量替代的边界：多门店Shopify POS协同与地图配送围栏仍需专业插件自动完成；但对于单店、仅需基础日期预约和日终汇总的商户，借助AI生成轻量代码或批量导出CSV配合日历提醒已具备实际可用性<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。我方若考虑切入，候选交付仅属待验证假设，例如面向中小食品商户的高稳定性限流与报表插件，或辅助商户向低价方案迁移的工具，具体谁付费、交付边界与实际需求均待首轮核验。</p><p style="margin-top:12px"><b>核心判断：</b>这一市场变化信号具备低成本前期调查价值，但远未达到立项开发或重资源投入的标准。值得调研的依据在于三组公开事实交汇：第一，Zapiet当前覆盖4,815个活跃域名且食品餐饮占45.31%，证明垂直履约调度是真实高频刚需，而其自2026年8月起活跃域名增长停滞且7个月内累计542个域名停用<a class="ref" href="#source-1" aria-label="来源1">[1]</a>，提示存量竞争格局可能出现松动；第二，其定价门槛（基础49.99美元/月、限流79.99美元/月）大幅高于同生态替代插件（5.99至19.99美元/月）<a class="ref" href="#source-3" aria-label="来源3">[3]</a>；第三，评论区及行业对比暴露出客服体验、日终报表失灵及同步故障等明确槽点，并出现商户借助AI自建替代的信号<a class="ref" href="#source-2" aria-label="来源2">[2]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>。在经济传导上，若中小商户持续因性价比和稳定性外溢，低门槛插件或迁移工具理论上可承接部分迁移流量；但该判断的可推翻性同样极强：一旦核实542个停用域名主要源自门店倒闭而非竞品替代，或既有替代者Kite、Pickeasy、Bird已把纯限流、轻量POS与距离计费三个细分切口完全填满<a class="ref" href="#source-3" aria-label="来源3">[3]</a>，新进入者将面临极高的获客成本与极窄的差异化空间。当前供给缺口与盈利空间均属待核假设。</p></section><section><h2>利润</h2><div class="profit-card"><div class="pc-head"><span class="pc-title">程序利润/影响测算卡 · 受影响市场规模与资本势头（市场变化）</span><span class="pill pill-arch">最弱环节来源：待补核</span></div><div class="pc-grid"><div class="pc-cell primary" style="grid-column:1/-1"><span>受影响市场规模 / 资本流入</span><strong>待核实受影响行业体量</strong></div></div><table class="pc-inputs"><thead><tr><th>关键输入</th><th>数值/依据</th><th>来源等级</th></tr></thead><tbody><tr><td>官方/市场变化原始数据</td><td><b>市场变化信号需核实受影响行业体量、企业数或合规支出范围，不按单店利润门槛过滤</b></td><td>unverified</td></tr></tbody></table><p class="pc-meta"><b>计算口径：</b>市场变化按受影响行业体量/资本流入规模评估，不换算为单公司净利润</p><p class="pc-meta"><b>盈亏平衡：</b>市场变化类先确认切入形态与受影响买方付费意愿后再算盈亏线</p><p class="pc-meta"><b>最大敏感项：政策/法规实际落地节奏、受影响企业合规替代意愿与传导周期</b></p></div><p>利润待验证。原文仅含现有平台/竞品费用参考 <a class="ref" href="#source-2" aria-label="来源2">[2]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>，尚无拟议服务的可核报价与成本，当前无法生成可复算的单体财务模型。在数据来源等级与不可外推风险方面，现有价格仅为竞品公开订阅标价（其中<a class="ref" href="#source-2" aria-label="来源2">[2]</a>按1日元兑0.0062美元折算为日元展示并按店铺账单币种结算，<a class="ref" href="#source-3" aria-label="来源3">[3]</a>为美元标价且出自竞品开发者文章），缺乏拟议服务的真实成交价、付费转化率、应用商店抽成后净收入及开发客服投入；同时Zapiet存量客户中13.35%为50人以上中大企业<a class="ref" href="#source-1" aria-label="来源1">[1]</a>，其高客单留存规律绝不可外推至对价格敏感的小微商户。在经济传导与受影响范围方面，受影响主体为使用Shopify自提配送功能的食品与零售商户（头部单品当前在用4,815个域名、近7个月出现542个停用域名<a class="ref" href="#source-1" aria-label="来源1">[1]</a>）；若高定价门槛（如订单限流79.99美元/月，邮编或距离计费扩展另计14.99美元/月<a class="ref" href="#source-3" aria-label="来源3">[3]</a>）与报表故障持续发酵，中小商户预算将进一步向5.99至19.99美元/月的低价插件<a class="ref" href="#source-3" aria-label="来源3">[3]</a>或AI自建脚本转移，而重度依赖多门店POS的客户因迁移成本高仍将留存。首轮验证最先需补齐3个真实参数：(1)目标流失商户的真实愿付月费或迁移配置报价（通过15份商户结构化访谈直接记录预算）；(2)Shopify应用商店获客成本及单店研发与售后维护月成本（查阅Shopify合作伙伴后台流量竞价参考并向外部开发者询价）；(3)542个停用域名中真实迁往竞品的占比（抽样核查目标域名当前技术栈与关店比例）。</p></section><section><h2>团队适配性与外部竞争</h2><p>团队层面归纳（基于访谈画像，未经外部凭据核验 · 适配分档：补人或学习后能做）：潜在可借力方向包括「数据挖掘、广告投流规律分析、AI小模型与提效工具开发、全职线下运营、金融/抵押贷款风控经验与文旅场地对接」；需补齐项：用 1–2 周补齐该细分领域的买方决策链、真实履约成本与具名竞品定价核验。机会价值较高但超出当前熟悉领域：先按学习清单用 1–2 周补齐行业认知并寻找具备交付/渠道的外部合作方，再做小样本付费验证。 先从已核原文中列出具名同条件外部替代方案并逐项对齐计价与能力边界（均按月订阅口径，不含人工实施）：(1) Zapiet（原标杆）<a class="ref" href="#source-2" aria-label="来源2">[2]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>：无免费档；Essential档49.99美元/月（<a class="ref" href="#source-2" aria-label="来源2">[2]</a>示约8,045日元/月）含1家门店、250单/月与Shopify POS，但不含订单限流；Advanced档79.99美元/月（<a class="ref" href="#source-2" aria-label="来源2">[2]</a>示约12,873日元/月）方包含1至10个地点、1,000单/月与订单限流；Professional档179.99美元/月（<a class="ref" href="#source-2" aria-label="来源2">[2]</a>示约28,967日元/月）支持100个地点；按距离或邮编计费需另购独立应用（14.99美元/月起，按距离计费另需Shopify承运商计算运费接口）<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。(2) Kite（KiteLane出品）<a class="ref" href="#source-3" aria-label="来源3">[3]</a>：免费档含30单/月（支持时段、截单时间及按金额/重量计费）；Grow档5.99美元/月（300单/月、多地点、邮编校验）；Advanced档9.99美元/月（1,500单/月、按日/时段订单限流）；Plus档14.99美元/月（不限单量、自助改期）。其核心短板是完全不支持Shopify POS，也不支持按距离或邮编计费<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。(3) Pickeasy<a class="ref" href="#source-3" aria-label="来源3">[3]</a>：免费档10单/月即含订单限流，付费9.99美元/月起即可使用Shopify POS，精准覆盖低预算POS需求。(4) Bird<a class="ref" href="#source-3" aria-label="来源3">[3]</a>：免费档10单/月，付费19.99美元/月起且同应用内置按邮编或距离计费，但订单限流需升至49.99美元/月。(5) AI定制脚本<a class="ref" href="#source-2" aria-label="来源2">[2]</a>：成本低，但无原生POS同步与官方持续维护。结合团队现状，目前尚无经公开确认可直接在Shopify插件赛道落地的既成团队能力，属于“补人或学习后能做”的状态：潜在可借力方向涉及数据挖掘、AI提效工具开发以及线下运营与场地对接经验，但均尚未在本赛道经过交付验证；核心短板是缺少Shopify应用开发上架经验、海外食品零售商户直连渠道及POS接口适配认知。建议先用1至2周补齐买方决策链、真实履约成本与竞品定价核验，并寻找具备Shopify生态交付或商户渠道的外部合作方，从“Zapiet差评痛点对比+非POS中小食品商户限流刚需”切口做小样本验证。</p></section><section><h2>执行</h2><ol class="step-timeline"><li class="step-item"><div class="step-num">1</div><div><div>市场研究与数据分析岗（1人）在第1至5天内，面向来源<a class="ref" href="#source-1" aria-label="来源1">[1]</a>提及的Zapiet近期停用域名及Shopify应用商店低星评价商户，抽样核查50个停用域名的当前建站状态与实际替换插件，同时交叉核对Zapiet、Kite、Pickeasy、Bird实时定价及Shopify应用分成规则。</div><div class="step-out"><b>产物与过线门槛：</b>交付《50个停用域名归因核查表》与《4款竞品定价及能力边界核对表》。试单门槛：样本中确认迁往替代插件或改用自建方案的占比须不低于30%（不少于15个域名），且须锁定至少1项既有低价竞品未覆盖的高频痛点；若超70%为关店或仍在主站运行且无明显能力缺口，则停止投入。</div></div></li><li class="step-item"><div class="step-num">2</div><div><div>产品规划与行业BD岗（1至2人）在第6至14天内，针对非强依赖20家以上多门店POS的Shopify食品烘焙与本地零售商户，通过公开店铺联系方式与行业商户社群完成15家商户结构化访谈，核实其现用自提配送方案、月均预算、对AI脚本替代的实操意愿及迁移顾虑。</div><div class="step-out"><b>产物与过线门槛：</b>交付《15家目标商户需求与愿付价格访谈纪要》及首轮真实定价与获客参考参数清单。试单门槛：至少5家受访商户明确指出当前工具存在未解决痛点，且至少3家明确愿为新方案或迁移服务支付不低于9.99美元/月的订阅费（或对应一次性配置费）；未达门槛则终止立项。</div></div></li><li class="step-item"><div class="step-num">3</div><div><div>技术评估与生态合作对接岗（1人）在第15至21天内，围绕前两步验证通过的具体切口（如高稳定性订单限流与日终报表插件，或轻量迁移辅助服务），对接潜在Shopify生态开发者或代运营合作方，测算MVP开发、审核、客服维护月成本及测试获客成本，并设计小样本试跑落地页。</div><div class="step-out"><b>产物与过线门槛：</b>交付《候选交付方案成本测算与合作方评估报告》及试跑落地页原型。试单门槛：须锁定至少1家愿联合试跑的Shopify生态合作方，且估算单店获客与客服维护成本须在3至6个月预计毛利内回本；若无法锁定合作方或预计回本周期超过6个月，则立即停止推进。</div></div></li></ol><div class="kill-box"><strong>停止与止损条件</strong>当以下任一自定试单检验条件触发时，应立即停止投入或推翻原判断：(1) 流失原因证伪（试单门槛：抽样核查50个自2026年3月起停用Zapiet的历史域名<a class="ref" href="#source-1" aria-label="来源1">[1]</a>）：若超过70%的样本为闭店停业、退出Shopify或仅更换子域名，迁往其他插件或自建方案的比例低于30%，则证明“竞品替代迁徙潮”假设不成立；(2) 市场饱和与付费意愿不足（试单门槛：14天内访谈至少15家目标食品与零售商户）：若其中明确愿意为新方案或迁移服务支付不低于9.99美元/月（或明确迁移费）的商户不足3家，且受访者反馈Kite、Pickeasy或Bird<a class="ref" href="#source-3" aria-label="来源3">[3]</a>已充分解决痛点（或留存客户因多门店POS深度绑定而无迁移打算），则判定需求缺口不存在；(3) 获客与合作门槛未过线（试单门槛：21天内完成试跑落地页规划与合作接洽）：若估算获客与运维成本超过预计6个月用户毛利，或找不到至少1家愿联合试跑的Shopify生态开发/渠道合作方，则终止项目。</div></section><section><h2>来源与证据</h2><ol><li id="source-1"><a href="https://technologychecker.io/technology/zapiet" rel="noopener noreferrer">Companies Using Zapiet in 2026: Full Customer List &amp; Insights - TechnologyChecker.io</a><p class="small">2026-10-11 · technologychecker.io</p><blockquote>Zapiet reads 3,827 domains in June 2026, 4,639 in July, 4,786 in August, 4,820 in September and 4,815 in October.</blockquote><blockquote>Zapiet reads 3,827 domains in June 2026, 4,639 in July, 4,786 in August, 4,820 in September and 4,815 in October.</blockquote><blockquote>The June to July rise reflects changes on our side, both the domains we cover and the signals we detect Zapiet with, because the set of domains we crawl turns over every month as dead sites drop out and new ones are added. Since August the line is flat.</blockquote></li><li id="source-2"><a href="https://apps.shopify.com/click-and-collect?locale=zh-CN" rel="noopener noreferrer">安排您的提货、送货和发货订单 | Shopify 应用商店</a><p class="small">日期未核实 · apps.shopify.com</p><blockquote>I got Claude to do what they were doing for me. This app was so overpriced, customer service was not helpful and often not very knowledgeable. The reports that would alert me at the end of the day never worked. Program had limitation with codes and texts. Couldn&#x27;t believe I got Claude to do a better job than this. Save your money.</blockquote><blockquote>I got Claude to do what they were doing for me. This app was so overpriced, customer service was not helpful and often not very knowledgeable.</blockquote></li><li id="source-3"><a href="https://kitelane.com/blog/zapiet-pickup-delivery-alternatives" rel="noopener noreferrer">Zapiet Alternatives for Shopify Pickup &amp; Delivery</a><p class="small">2026-10-13 · kitelane.com</p><blockquote>In Zapiet’s own low-star reviews from 2024 to 2026, merchants complain most about support. Next come bugs at checkout, in the calendar and in order data. Price and plan limits come up less often.</blockquote></li></ol></section><section class="limitation"><h2>局限与证据边界</h2><p>本研判存在显著的数据与独立性局限，不可将现有材料直接视为已核市场结论：第一，三份来源均未包含独立财务报表、买方实付发票或后台留存数据，亦未经过我方一手交叉核验。第二，来源<a class="ref" href="#source-1" aria-label="来源1">[1]</a>仅依靠爬虫监测商店前台小组件，2026年6月至7月的域名数跃升主要源自爬虫覆盖范围与信号识别口径调整，并非真实装机暴涨；且542个停用域名中有41个仅因更换主机名而仍在运行，其余域名中倒闭关店与主动换用竞品的比例完全未知<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。第三，来源<a class="ref" href="#source-2" aria-label="来源2">[2]</a>中商户用Claude自建替代以及年度订阅退款争议属于个案评论，无法外推证明非技术背景的实体食品商户普遍具备用AI替代商业插件的能力<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。第四，来源<a class="ref" href="#source-3" aria-label="来源3">[3]</a>为竞品Kite开发商KiteLane发布的导购对比博客，文中将自家产品排在首位并按有利于自身的功能维度切分比较，存在直接利益冲突与样本选择偏置，其引用的2024至2026年差评亦不能代表Zapiet付费存量客户的整体留存表现<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。</p></section></article></main><footer><span>少量精选，留一点时间给自己的判断。</span></footer></div></body></html>

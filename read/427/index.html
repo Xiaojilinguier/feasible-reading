@@ -464,6 +464,81 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .opportunity-article .small{color:var(--muted)}
 @media(max-width:650px){.opportunity-article{padding:20px 18px;border-radius:16px;margin-top:18px}
   .opportunity-article h1{font-size:28px}.opportunity-article .intro{font-size:15px}}
+/* Modern executive badges, Profit Card, Action Timeline, Kill-Switch & /radar Dashboard */
+.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
+.pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
+.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
+.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
+.pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
+.pill-score{background:#18223a;color:#fff}
+.pill-profit{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pill-impact{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
+.score-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 24px;padding:14px 16px;background:#f8fafc;border:1px solid var(--line);border-radius:14px}
+.score-cell{text-align:center;font-size:12px;color:var(--muted)}.score-cell b{display:block;font-size:16px;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.score-cell.s2 b{color:#166534}.score-cell.s1 b{color:#92400e}.score-cell.s0 b{color:#991b1b}
+.profit-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border:1px solid #d7e2f8;border-radius:16px;padding:20px 22px;margin:12px 0 18px;box-shadow:0 4px 14px rgba(24,34,58,.04)}
+.pc-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pc-title{font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.pc-cell{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pc-cell.primary{border-color:#344fb0;background:#f0f4ff}
+.pc-cell span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.pc-cell strong{font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-cell.primary strong{color:#233b94}
+.pc-meta{font-size:13px;color:#334155;line-height:1.7;margin:6px 0}
+.pc-meta b{color:var(--ink)}
+.pc-inputs{width:100%;border-collapse:collapse;font-size:12px;margin:10px 0}
+.pc-inputs th,.pc-inputs td{text-align:left;padding:6px 8px;border-bottom:1px solid #e6ecf7}
+.pc-inputs th{color:var(--muted);font-weight:600}
+.pc-assumptions{margin:10px 0 0;padding-left:18px;font-size:12px;color:#475569}
+.pc-assumptions li{margin:4px 0}
+.step-timeline{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+.step-item{display:grid;grid-template-columns:34px 1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.step-num{width:30px;height:30px;border-radius:999px;background:#344fb0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0}
+.step-out{margin-top:8px;padding:8px 12px;background:#f4f7fb;border-radius:8px;font-size:13px;color:#334155}
+.kill-box{margin-top:16px;background:#fff5f5;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:0 12px 12px 0;padding:14px 18px;font-size:14px;color:#7f1d1d}
+.kill-box strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:#991b1b}
+.radar-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 24px}
+.kpi-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.kpi-box span{display:block;font-size:12px;color:var(--muted)}.kpi-box b{display:block;font-size:28px;color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
+.radar-filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:18px 0 24px;display:grid;gap:12px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter-label{font-size:12px;color:var(--muted);font-weight:600;margin-right:4px}
+.filter-chip{border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:550;transition:all .15s}
+.filter-chip:hover{border-color:#94a3b8;color:var(--ink)}
+.filter-chip.active{background:#344fb0;color:#fff;border-color:#344fb0}
+.radar-search{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;width:min(340px,100%);outline:none}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.radar-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .16s,transform .16s}
+.radar-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.radar-card h3{font-size:17px;line-height:1.45;margin:0;font-weight:650}.radar-card h3 a:hover{color:var(--green)}
+.radar-card .excerpt{font-size:13px;color:#475569;line-height:1.7;margin:0}
+.radar-card .next{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;font-size:12px;color:#344fb0}
+.lb-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:20px 0 28px;overflow-x:auto}
+.lb-table{width:100%;border-collapse:collapse;font-size:13px}
+.lb-table th,.lb-table td{text-align:left;padding:10px 10px;border-bottom:1px solid #eef2f7;vertical-align:middle}
+.lb-table th{color:var(--muted);font-weight:600;font-size:12px}
+.radar-card{cursor:pointer}
+.radar-card .why{font-size:12px;color:#1e40af;background:#eff6ff;padding:8px 11px;border-radius:10px;line-height:1.55;margin:0}
+.radar-card .card-foot{margin-top:auto;padding-top:10px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
+.sig-open-btn{border:0;background:#eef2ff;color:#344fb0;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.sig-open-btn:hover{background:#344fb0;color:#fff}
+.sig-modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.52);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+.sig-modal-bg.open{display:flex}
+.sig-modal{background:#fff;border-radius:20px;width:min(680px,100%);max-height:86vh;overflow-y:auto;padding:28px 30px;box-shadow:0 24px 60px rgba(15,23,42,.24);position:relative}
+.sig-close{position:absolute;top:18px;right:20px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;width:32px;height:32px;font-size:18px;line-height:1}
+.sig-close:hover{color:var(--ink);background:#e2e8f0}
+.sig-modal h2{font-size:21px;line-height:1.4;margin:10px 0 12px;padding-right:36px;color:var(--ink)}
+.sig-box{background:#f8faff;border:1px solid #dbe5fb;border-radius:14px;padding:15px 18px;margin:14px 0;font-size:14px;line-height:1.8;color:#1e293b}
+.sig-box b{display:block;font-size:12px;color:#344fb0;margin-bottom:5px;letter-spacing:.04em}
+.sig-orig{background:#f8fafc;border-left:3px solid #cbd5e1;border-radius:0 10px 10px 0;padding:12px 14px;font-size:12px;color:#475569;margin:14px 0;line-height:1.65;word-break:break-word}
+.sig-modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.sig-ext-btn{display:inline-flex;align-items:center;gap:6px;background:#18223a;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
+.sig-ext-btn:hover{opacity:.88}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid{grid-template-columns:1fr}.sig-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
-<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-11-25/" class="">当日精选</a><a href="/feasible-reading/day/2026-11-25/#insights" class="active" aria-current=page>认知资讯</a><a href="/feasible-reading/leads/2026-11-25/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-11-25/" class="">数据源</a></nav></header>
+<header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/day/2026-11-25/" class="">当日精选</a><a href="/feasible-reading/day/2026-11-25/#insights" class="active" aria-current=page>认知资讯</a><a href="/feasible-reading/radar/" class="">信号雷达</a><a href="/feasible-reading/leads/2026-11-25/" class="">待核实研究稿</a><a href="/feasible-reading/archive/" class="">往期</a><a href="/feasible-reading/sources/2026-11-25/" class="">数据源</a></nav></header>
 <main><article class="article"><a class="back" href="/feasible-reading/day/2026-11-25/">← 返回 2026-11-25 精选</a><div style="margin-top:24px"><div class="kicker"><span class="kind">主研究</span><span>原刊 2026-11-25 · 核查于 2026-11-23 · 数据期间见正文</span></div></div><h1>欧盟复合材料保障调查：更宽的是产品与原产地范围</h1><p class="intro">欧盟既有双反措施只覆盖特定玻璃纤维增强材料、环氧树脂及特定原产地<a class="ref" href="#source-2" aria-label="来源2">[2]</a>；此次保障调查采用供应链方法，覆盖所有国家的更广复合材料投入品及制造化学品<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。就本次材料可比较的维度，核心区别确在覆盖范围更宽；但原文未给出选择保障调查的法律理由、损害量化或实施状态，不能据此认定保障措施必然落地。</p><p class="small">统计期间与来源日期：来源2页面发布日期为2026-11-23；调查启动日原文未注明；截至2026-11-24本次核查，材料未显示保障措施已实施。</p><section><h2>研究问题与当前判断</h2><p>欧盟保障调查与既有双反措施，核心差别是否在覆盖产品和原产地更广？</p><p>覆盖范围更宽成立，但仅限本次材料比较维度；法律理由与损害未决。</p></section><section><h2>范围差异的因果链</h2><p>双反按特定产品和原产地适用，保障调查按供应链覆盖所有国家的更广投入品，并把树脂、EPI、IPDA、MAN等上游化学品纳入同一范围<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。这解释覆盖边界为何不同，不等同于损害认定。</p></section><section><h2>竞争解释与限制</h2><p>原文称进口激增受全球产能过剩和其他主要市场贸易限制推动<a class="ref" href="#source-2" aria-label="来源2">[2]</a>，这可作为调查背景，但没有说明欧盟为何选择保障调查而非仅沿用双反，也未给出损害量化。</p></section><details><summary>核对数据与口径 · 8项</summary><div class="fact-table"><table><thead><tr><th>事实 / 数值</th><th>期间与口径</th><th>证据边界</th></tr></thead><tbody><tr><td>欧盟启动对特定复合材料投入品的保障调查：文字说明 <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>未注明 · 欧盟委员会保障调查（实际启动）</td><td>页面段落未注明启动日期；不能据此确认具体启动日或已实施保障措施。</td></tr><tr><td>保障调查采用供应链方法并覆盖玻璃纤维增强复合材料及其制造化学品：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>未注明 · 欧盟保障调查范围（实际启动的调查）</td><td>不能推出调查已认定损害或已决定实施保障措施。</td></tr><tr><td>调查覆盖的投入品示例包括玻璃纤维增强材料、复合材料树脂，以及用于树脂生产的EPI、IPDA、MAN等其他重要化学投入品：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>未注明 · 欧盟保障调查覆盖的产品示例</td><td>所列项目不是完整产品清单，不能据此认定所有复合材料投入品均被覆盖。</td></tr><tr><td>调查覆盖材料用于制造面向风能、电力基础设施、航空航天和国防等欧盟战略行业的高性能、轻质、耐用部件：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>未注明 · 欧盟战略产业下游用途</td><td>不能推出这些战略行业已因进口受到损害。</td></tr><tr><td>欧盟相关材料进口激增由不断加剧的全球产能过剩驱动：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>未注明 · 欧盟进口趋势成因（实际描述）</td><td>不能量化产能过剩程度，也不能仅凭此证明进口与损害的因果关系。</td></tr><tr><td>进口激增还受其他主要市场更多使用贸易限制措施推动：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>未注明 · 欧盟进口趋势成因（其他主要市场贸易限制）</td><td>未说明具体国家、措施类型或影响规模。</td></tr><tr><td>欧盟已对来自包括中国在内的多国玻璃纤维增强材料和环氧树脂实施反倾销和反补贴措施：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>未注明 · 欧盟既有反倾销/反补贴措施（实际存在）</td><td>不能推出既有措施覆盖所有复合材料投入品或所有原产地。</td></tr><tr><td>既有双反措施仅覆盖特定产品和原产地，而保障调查覆盖来自所有国家的更广泛复合材料投入品：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>未注明 · 既有双反措施与保障调查的覆盖范围差异</td><td>原文仅说明范围差异，未给出欧盟选择保障调查而非仅沿用双反措施的法律或政策评估，也不能推出保障措施必然实施。</td></tr></tbody></table></div></details><section class="limitation"><h2>最强反证与竞争解释</h2><p>既有双反确实覆盖玻璃纤维增强材料和环氧树脂<a class="ref" href="#source-2" aria-label="来源2">[2]</a>；若这些措施已覆盖主要贸易流，保障调查的增量范围可能有限。但材料未给贸易流量或覆盖份额数据，无法检验该条件，故只作条件性反证。</p></section><details><summary>继续跟踪哪些变化</summary><section><h2>什么会改变这个判断</h2><ul><li><b>调查覆盖范围（覆盖产品、原产地）与实施状态（是否进入措施阶段）</b>：若后续材料显示保障调查仅覆盖与既有双反相同的产品和原产地，则“范围更宽”的判断需收窄；当前材料已明确覆盖所有国家并新增EPI、IPDA、MAN等化学品，后续可关注这些范围是否在措施阶段延续，并单独更新实施状态或影响评估。 <small>待采集，尚无证据</small></li></ul></section></details><p class="small">首次建立基准：按产品与原产地对比既有双反和保障调查，确认后者范围更宽；将法律理由、损害证据和实施状态列为未决项。 · 最近核查 2026-11-23</p><details><summary>展开事实导语</summary><p>欧盟已对来自包括中国等多国的玻璃纤维增强材料和环氧树脂实施反倾销和反补贴措施<a class="ref" href="#source-2" aria-label="来源2">[2]</a>；此次保障调查采用供应链方法，覆盖所有国家的更广复合材料投入品，并列入EPI、IPDA、MAN等树脂生产化学品示例<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。另有材料称调查已启动<a class="ref" href="#source-1" aria-label="来源1">[1]</a>，但未注明启动日，不能确认保障措施已实施<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。</p></details><section class="limitation"><h2>一个具体限制</h2><p>本次材料未披露选择保障调查而非仅沿用双反的法律或政策理由、损害量化证据、既有双反覆盖的完整产品与国家清单及税率、调查启动日及保障措施是否实施；当前分析不能分配各因素的贡献。</p></section><div class="sourcebox"><h2>来源与事实依据</h2><p class="small">摘录匹配只表示文字与页面一致；经营数据仍须按来源性质理解。判断与推断见上文。</p><div class="source" id="source-1"><a href="https://www.wto.org/english/news_e/news26_e/safe_eec_23nov26_561_e.htm" target="_blank" rel="noopener noreferrer">[1] 欧盟启动对特定复合材料投入品的保障调查：引用材料</a><p class="small">wto.org · 来源未标日期 · 摘录与页面匹配</p><p>原文披露：欧盟启动对特定复合材料投入品的保障调查。具体口径与限制见事实表。</p><details><summary>查看原文摘录</summary><blockquote>safeguard measures EU launches safeguard investigation into certain composite input materials In the notification, the EU indicated, among other things, as follows: &quot;4. Provide a point of contact for</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div><div class="source" id="source-2"><a href="https://objectifpme.be/en/bruxelles/general/commission-launches-safeguard-investigation-into-composite-imports" target="_blank" rel="noopener noreferrer">[2] 保障调查采用供应链方法并覆盖玻璃纤维增强复合材料及其制造化学品：引用材料</a><p class="small">objectifpme.be · 2026-11-23 · 摘录与页面匹配</p><p>原文披露：保障调查采用供应链方法并覆盖玻璃纤维增强复合材料及其制造化学品；调查覆盖的投入品示例包括玻璃纤维增强材料、复合材料树脂，以及用于树脂生产的EPI、IPDA、MAN等其他重要化学投入品；调查覆盖材料用于制造面向风能、电力基础设施、航空航天和国防等欧盟战略行业的高性能、轻质、耐用部件。具体口径与限制见事实表。</p><details><summary>查看原文摘录</summary><blockquote>[页面原始发布日期元数据] 2026-11-23T17:12:29.112Z The investigation takes a supply-chain approach, covering glass-fibre reinforced composites and the chemicals used to make them. It includes glass fibre reinforc</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div></div><div class="article-actions"><a class="back" href="/feasible-reading/day/2026-11-25/">← 返回 2026-11-25 精选</a></div></article></main><footer><span>少量精选，留一点时间给自己的判断。</span></footer></div></body></html>
