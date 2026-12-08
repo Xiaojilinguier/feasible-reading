@@ -632,7 +632,63 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .btn-cancel:hover{background:#f8fafc}
 .btn-danger{border:1px solid #dc2626;background:#dc2626;color:#fff;border-radius:999px;padding:8px 18px;font-size:13px;font-weight:650}
 .btn-danger:hover{background:#b91c1c;border-color:#b91c1c}
-@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
+/* PR C: Dual-track minimalist layout, 3-way filter toggle, 2-way exclude modal & 3-button feedback bar */
+.track-quiet-note{margin:4px 0 22px;font-size:13px;color:var(--muted);line-height:1.65}
+.track-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:16px 0 10px}
+.track-toggle{display:inline-flex;align-items:center;gap:3px;padding:3px;border-radius:999px;background:#eef2f9;border:1px solid var(--line)}
+.track-tab{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:5px 13px;font-size:12.5px;font-weight:600;transition:all .15s;white-space:nowrap}
+.track-tab:hover{color:var(--ink)}
+.track-tab.active{background:#18223a;color:#fff}
+.track-subhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:26px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.track-subhead h2,.track-subhead h3{margin:0;font-size:16px;font-weight:680;letter-spacing:-.01em;color:var(--ink);text-transform:none}
+.track-subhead span{font-size:12px;color:var(--muted)}
+.horizon-banner{background:#f1f5fb;border:1px solid #d7e2f4;color:#334155;border-radius:12px;padding:10px 15px;font-size:13px;font-weight:560;margin:14px 0 12px;line-height:1.55}
+.track-downgrade-tag{display:inline-flex;align-items:center;font-size:12px;color:#526078;background:#f5f6fa;border:1px dashed #c4cede;border-radius:999px;padding:3px 10px;font-weight:520}
+.exec-box.horizon{background:#f5f7fb;border-color:#dce3f0}
+.exec-box.horizon span{color:#475569}
+.exec-box .exec-sub{display:block;margin-top:6px;font-size:11.5px;color:var(--muted);line-height:1.5}
+.score-details{margin:14px 0 20px;border:1px solid var(--line);border-radius:12px;background:#f8fafc;padding:9px 14px}
+.score-details summary{font-size:12.5px;font-weight:620;color:var(--muted);list-style:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer}
+.score-details summary::-webkit-details-marker{display:none}
+.score-details summary::after{content:'展开分项 ↓';font-size:11.5px;font-weight:500;color:var(--muted)}
+.score-details[open] summary::after{content:'收起 ↑'}
+.score-details .score-strip{margin:12px 0 4px;padding:10px 0 2px;border:0;border-top:1px solid var(--line);border-radius:0;background:transparent}
+.excl-modes{display:grid;gap:8px;margin:12px 0 18px}
+.excl-mode-opt{display:flex;align-items:flex-start;gap:10px;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;transition:border-color .15s,background .15s}
+.excl-mode-opt:hover{border-color:#b8c7ed;background:#f9fbff}
+.excl-mode-opt:has(input:checked){border-color:#344fb0;background:#f3f6ff}
+.excl-mode-opt input{margin-top:3px;accent-color:#344fb0;flex-shrink:0}
+.excl-mode-opt strong{display:block;font-size:13.5px;font-weight:640;color:var(--ink);line-height:1.45}
+.excl-mode-opt small{display:block;font-size:12px;color:var(--muted);margin-top:2px;line-height:1.45}
+.fb-bar{margin-top:24px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:#f8f9fc}
+.fb-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px;font-size:13px;color:var(--muted)}
+.fb-head strong{color:var(--ink);font-size:13.5px;font-weight:650}
+.fb-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.fb-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font-size:13px;font-weight:600;transition:all .15s}
+.fb-btn:hover{border-color:#94a3b8;background:#f5f6fa}
+.fb-btn[data-fb-verdict="interested"].active{background:#e7f6ee;border-color:#86efac;color:#166534}
+.fb-btn[data-fb-verdict="good_reference"].active{background:#eaf0ff;border-color:#a5bbf2;color:#344fb0}
+.fb-btn[data-fb-verdict="unsuitable"].active{background:#fef2f2;border-color:#fca5a5;color:#991b1b}
+.fb-drawer{display:none;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);gap:12px}
+.fb-drawer.open{display:grid}
+.fb-reasons{display:none;gap:12px}
+.fb-reasons.open{display:grid}
+.fb-reason-group{display:grid;gap:7px}
+.fb-group-lbl{font-size:12px;font-weight:660;color:var(--ink);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.fb-group-lbl small{font-weight:450;color:var(--muted);font-size:11.5px}
+.fb-chips{display:flex;flex-wrap:wrap;gap:6px}
+.fb-chip{border:1px solid var(--line);background:#fff;color:#475569;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:540;transition:all .14s}
+.fb-chip:hover{border-color:#94a3b8;color:var(--ink)}
+.fb-chip.active{background:#18223a;border-color:#18223a;color:#fff}
+.fb-note{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;font-size:13.5px;color:var(--ink);min-height:60px;resize:vertical}
+.fb-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fb-foot .check{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--muted);cursor:pointer;margin:0}
+.fb-submit{border:0;border-radius:999px;background:#18223a;color:#fff;padding:8px 18px;font-size:13px;font-weight:620;transition:opacity .15s}
+.fb-submit:hover{opacity:.88}
+.fb-state-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;padding:8px 12px;border-radius:10px;background:#eaf0ff;color:#273c8a;font-size:12.5px}
+.fb-withdraw{border:1px solid #c7d5f7;background:#fff;color:#344fb0;border-radius:999px;padding:2px 10px;font-size:11.5px;font-weight:580}
+.fb-withdraw:hover{background:#344fb0;color:#fff;border-color:#344fb0}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance,.fb-row{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
 <header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/" class="">本周精选</a><a href="/feasible-reading/day/2026-10-23/" class="active" aria-current=page>每日日报</a><a href="/feasible-reading/radar/" class="">趋势与高潜池</a><a href="/feasible-reading/saved/" class="" data-nav-saved="1">收藏作战室</a><a href="/feasible-reading/excluded/" class="" data-nav-excluded="1">已排除</a></nav></header>
 <main><article class="article"><a class="back" href="/feasible-reading/day/2026-10-23/">← 返回 2026-10-23 精选</a><div style="margin-top:24px"><div class="kicker"><span class="kind">变化</span><span>10月16日发布，评论期至11月15日</span><span>刊期 2026-10-23</span></div></div><h1>中国拟把 23 项 AI 技术列入出口管制目录</h1><p class="intro">10月16日，中国商务部、科技部就出口管制技术目录修订征求意见：新增 40 项技术，23 项属 AI，涵盖大模型、Agent、算力集群与芯片设计。用敏感国家数据训练的大模型核心技术拟禁止出口，2 万亿参数或全球前十的模型技术可能受限；公开开源成果除外。</p><section class=""><h2>具体发生了什么</h2><p>征求意见至11月15日；同日一项临时登记要求生效，出口相关技术前须在商务部平台登记，已开始未完成的出口也在范围内<a class="ref" href="#source-3" aria-label="来源3">[3]</a>。用于国防与关键信息基础设施的 Agent、以及部分 AI 与存储芯片设计也在清单中<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>。</p></section><section class=""><h2>为什么值得看</h2><p>政策重点是保留开关而非立即封禁：API、网站、App 访问不受限，权重、源码与本地部署才受管。对做模型移植和出海部署的人，问题从“能不能下载”变成“跑在哪、谁持有权重”。</p></section><section class=""><h2>我们的判断</h2><p>推断：真正影响在合规路径设计，而不是开源模型立刻断供；自动许可加登记的组合，让监管先掌握流向再决定是否收紧。</p></section><section class="limitation"><h2>一个具体限制</h2><p>仍是征求意见稿，禁止与限制的最终划分、门槛都可能变化，文本未点名任何公司或模型。</p></section><div class="sourcebox"><h2>来源与事实依据</h2><p class="small">摘录匹配只表示文字与页面一致；经营数据仍须按来源性质理解。判断与推断见上文。</p><div class="source" id="source-1"><a href="https://apnews.com/article/china-export-restrictions-ai-chips-solar-us-5ac381c0c6d6628bbea2e0da7d855a5b" target="_blank" rel="noopener noreferrer">[1] 中国着手限制包括AI和太阳能技术在内的技术出口</a><p class="small">美联社 · 2026-10-16 · 摘录未能自动核对</p><p>40 项技术中 23 项为 AI；核心技术与敏感环境 Agent 拟禁止</p><details><summary>查看原文摘录</summary><p class="small">原题：China moves to curb tech exports including for AI and solar</p><blockquote>Twenty-three AI technologies, from advanced large models to agents, are included</blockquote></details></div><div class="source" id="source-2"><a href="https://the-decoder.com/china-plans-to-tighten-export-controls-on-open-weight-models-and-23-key-ai-technologies" target="_blank" rel="noopener noreferrer">[2] 中国计划收紧对开放权重模型及23项关键AI技术的出口管制</a><p class="small">The Decoder · 2026-10-17 · 摘录与页面匹配</p><p>限制门槛为 10^26 FLOPs、2 万亿参数或全球前十；开源走自动许可</p><details><summary>查看原文摘录</summary><p class="small">原题：China plans to tighten export controls on open-weight models and 23 key AI technologies</p><blockquote>These controls kick in once a model hits 10^26 FLOPs of training compute, has at least 2 trillion parameters, or ranks in the global top 10.</blockquote></details></div><div class="source" id="source-3"><a href="https://thenextweb.com/news/china-ai-export-controls-draft" target="_blank" rel="noopener noreferrer">[3] 中国拟对先进AI模型和芯片设计实施出口管制</a><p class="small">The Next Web · 2026-10-16 · 摘录与页面匹配</p><p>临时登记要求 10月16日生效；API 与开源豁免</p><details><summary>查看原文摘录</summary><p class="small">原题：China proposes export controls on its advanced AI models and chip designs</p><blockquote>A temporary export registration rule took effect on 16 October.</blockquote></details></div></div><div class="article-actions"><a class="back" href="/feasible-reading/day/2026-10-23/">← 返回 2026-10-23 精选</a><button type="button" class="save js-save" data-aid="106" aria-label="收藏：中国拟把 23 项 AI 技术列入出口管制目录">＋ 收藏</button></div></article></main><footer><span>少量精选，留一点时间给自己的判断。</span><span><a href="/feasible-reading/sources/">数据源状态</a></span></footer></div><script>(function(){var KEY='feasible_saved_v1';var EKEY='feasible_excluded_v1';function readK(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a.map(String):[];}catch(e){return [];}}function writeK(k,arr){try{localStorage.setItem(k,JSON.stringify(arr));}catch(e){}}function setBadge(sel,n,extraCls){var nav=document.querySelector(sel);if(!nav)return;var b=nav.querySelector('.nav-badge');if(n){if(!b){b=document.createElement('span');b.className='nav-badge'+(extraCls?' '+extraCls:'');nav.appendChild(b);}b.textContent=String(n);}else if(b){b.remove();}}function sync(){var ids=readK(KEY);var set={};ids.forEach(function(x){set[x]=true;});document.querySelectorAll('.js-save').forEach(function(b){var on=!!set[String(b.dataset.aid)];b.classList.toggle('on',on);b.textContent=on?'已收藏 ✓':'＋ 收藏';});setBadge('[data-nav-saved]',ids.length,'');setBadge('[data-nav-excluded]',readK(EKEY).length,'excl');}window.__feasibleSyncSaved=sync;document.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('.js-save'):null;if(!b)return;e.preventDefault();e.stopPropagation();var id=String(b.dataset.aid);var ids=readK(KEY);var i=ids.indexOf(id);if(i>=0)ids.splice(i,1);else ids.unshift(id);writeK(KEY,ids);sync();});sync();})();</script></body></html>
