@@ -468,9 +468,9 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
 .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
 .pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
-.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-ready{background:#e7f2eb;color:#1f5137;border-color:#c0dbc9}
 .pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
-.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-tier-watch{background:#edf2f7;color:#3b4d63;border-color:#cbd5e1}
 .pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
 .pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
 .pill-score{background:#18223a;color:#fff}
@@ -688,7 +688,68 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .fb-state-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;padding:8px 12px;border-radius:10px;background:#eaf0ff;color:#273c8a;font-size:12.5px}
 .fb-withdraw{border:1px solid #c7d5f7;background:#fff;color:#344fb0;border-radius:999px;padding:2px 10px;font-size:11.5px;font-weight:580}
 .fb-withdraw:hover{background:#344fb0;color:#fff;border-color:#344fb0}
-@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance,.fb-row{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
+/* Phase 3: Dual fixed-cost lenses, Weekend Launchpad, Investor Memo & YC 5-axis critic */
+.pc-lenses{margin:2px 0 14px;padding:12px 14px;background:#f5f6fa;border:1px solid var(--line);border-radius:12px}
+.pc-lenses-head{font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--muted);margin-bottom:9px}
+.pc-lens-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pc-lens{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:grid;gap:6px}
+.pc-lens.primary{background:#f0f4ff;border-color:#c7d5f7}
+.pc-lens-title{font-size:12px;font-weight:680;color:var(--ink);line-height:1.4}
+.pc-lens.primary .pc-lens-title{color:#233b94}
+.pc-lens-nums{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pc-lens-nums b{color:var(--ink);font-weight:680;margin-left:2px}
+.pc-lens-be{font-size:11.5px;color:var(--muted);border-top:1px solid #eef2f7;padding-top:5px;font-variant-numeric:tabular-nums}
+.pc-lens-be b{color:var(--ink);font-weight:650}
+.pc-lens-note{margin:8px 0 0;font-size:11.5px;line-height:1.55;color:var(--muted)}
+.decision-brief{margin:18px 0 6px;padding:18px 20px;border-radius:16px;border:1px solid var(--line);background:#fff}
+.launchpad-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border-color:#d7e2f8;border-left:3px solid #344fb0}
+.investor-memo-card{background:#f5f7fb;border-color:#d3ddee;border-left:3px solid #4b6294}
+.db-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:13px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.db-head strong{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.db-eyebrow{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#344fb0}
+.investor-memo-card .db-eyebrow{color:#4b6294}
+.db-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+.db-item{background:#fff;border:1px solid var(--line);border-radius:11px;padding:11px 14px;margin:0}
+.db-item.is-wide{grid-column:1/-1}
+.db-item.is-accent{background:#f0f4ff;border-color:#c7d5f7}
+.db-item.is-kill{background:#fff7f7;border-color:#fecaca;border-left:3px solid #dc2626}
+.db-item.is-amber{background:#fffbeb;border-color:#fcd34d;border-left:4px solid #d97706}
+.db-item dt{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#344fb0;margin:0 0 5px}
+.investor-memo-card .db-item dt{color:#475569}
+.db-item.is-kill dt{color:#991b1b}
+.db-item.is-amber dt{color:#92400e}
+.db-item dd{margin:0;font-size:13.5px;line-height:1.7;color:#1e293b;overflow-wrap:anywhere}
+.db-list{margin:0;padding-left:18px;display:grid;gap:4px}
+.db-list li{font-size:13.5px;line-height:1.65;color:#1e293b}
+.critic-panel{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.critic-panel.standalone{margin-top:10px;border-top:1px solid var(--line)}
+.critic-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:8px}
+.critic-head b{color:var(--ink);font-weight:650}
+.critic-status.pass{color:#166534;font-weight:620}
+.critic-status.warn{color:#92400e;font-weight:620}
+.critic-status.reject{color:#991b1b;font-weight:700}
+.critic-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.critic-raw{display:block;font-size:10.5px;color:#92400e;font-weight:500;margin-top:1px}
+.critic-caps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.critic-cap-chip{display:inline-flex;align-items:center;font-size:11px;padding:2px 8px;border-radius:999px;background:#fef3c7;color:#92400e;border:1px solid #fde68a;font-weight:600}
+.critic-batch{margin:8px 0 2px;padding:7px 11px;border-radius:9px;background:#eef2ff;color:#273c8a;font-size:12px;line-height:1.55}
+.critic-axis-notes{margin:8px 0 2px;padding:0;list-style:none;display:grid;gap:6px}
+.critic-axis-notes li{background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:7px 10px;font-size:12px;line-height:1.55;color:#334155;overflow-wrap:anywhere}
+.critic-axis-notes li b{color:var(--ink)}
+.critic-flaw{color:#92400e}
+.critic-note{margin:8px 0 2px;font-size:12.5px;line-height:1.6;color:#475569}
+.tier-empty-caption{margin:4px 0 12px;font-size:12.5px;color:var(--muted);line-height:1.55}
+.partner-banner{background:#fffbeb;border:1px solid #fde68a;color:#78350f;border-radius:12px;padding:10px 15px;font-size:13px;font-weight:560;margin:14px 0 12px;line-height:1.55}
+.pc-incumbent-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:#f4f7fb;border:1px solid #d5e0f0;border-radius:10px;padding:9px 13px;margin:0 0 12px;font-size:12.5px;color:#1e293b}
+.pc-inc-lbl{font-size:11.5px;font-weight:700;color:#3b4d63}
+.pc-inc-val{font-weight:680;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-inc-tag{font-size:11px;padding:2px 8px;border-radius:999px;background:#e2e8f0;color:#334155;font-weight:600}
+.pc-inc-tag.is-self{background:#fef3c7;color:#92400e;border:1px solid #fde68a}
+.pc-anchor-row{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 12px}
+.pill-anchor-warn{background:#fffbeb;color:#92400e;border-color:#fcd34d;font-size:11.5px;padding:3px 10px}
+.pill-anchor-note{background:#f1f5f9;color:#475569;border-color:#cbd5e1;font-size:11.5px;padding:3px 10px}
+.pill-anchor-direct{background:#ecfdf5;color:#065f46;border-color:#a7f3d0;font-size:11.5px;padding:3px 10px}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.critic-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.pc-grid,.pc-lens-grid,.db-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance,.fb-row{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
 <header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/" class="">本周精选</a><a href="/feasible-reading/day/2026-11-23/" class="active" aria-current=page>每日日报</a><a href="/feasible-reading/radar/" class="">趋势与高潜池</a><a href="/feasible-reading/saved/" class="" data-nav-saved="1">收藏作战室</a><a href="/feasible-reading/excluded/" class="" data-nav-excluded="1">已排除</a></nav></header>
 <main><article class="article"><a class="back" href="/feasible-reading/day/2026-11-23/">← 返回 2026-11-23 精选</a><div style="margin-top:24px"><div class="kicker"><span class="kind">主研究</span><span>原刊 2026-11-23 · 核查于 2026-11-21 · 数据期间见正文</span></div></div><h1>目录 scope 已经覆盖整棵子树，为什么 2.9.8 的五个 mission 还是要扩围：若其规划发生在 2.9.2 之后，目录探测已启用</h1><p class="intro">目录形 scope 覆盖整棵子树，但探测仅在规划检出与 scope 放宽时发生，已有 mission 的 scope 不会被持续重探或自动重写，fileInScope 仍为纯 glob 匹配。release/2.9.8 合并波次中五个 mission 仍需扩围，规划日期原文未给出；越界要等 worker 完成、preflight 报错后才凭文件名重建 scope，issue 中的 footprint 与 scopeAdvice 仍是提案。</p><p class="small">统计期间与来源日期：2.9.2 的变更记录标为 2026-11-18，该来源页未标注发布日期；issue 记录日期为 2026-11-21，对应 release/2.9.8 合并波次；本稿核查日为 2026-11-22。</p><section><h2>研究问题与当前判断</h2><p>目录 scope 已覆盖子树，为什么后续合并波次的任务还要事后扩围？</p><p>2.9.2 解决的是目录条目的匹配方式；2.9.8 的扩围记录中，部分遗漏文件符合计划阶段“文件存在、确实需要、无人列出”的信息缺口，且越界要到完成后才被发现。这一解释只覆盖部分文件，M166 的遗漏项含 host/doctor-links.js (new)，并非规划时已存在的文件，不能套用于全部五个 mission。五个 mission 的规划日期原文未给出，只有在规划发生在 2.9.2 之后时，才能把扩围与已启用的目录探测并列讨论。</p></section><section><h2>匹配层修好了，时间层和知识层没修</h2><p>2.9.2 把规划检出时探测到的目录存成覆盖子树的条目，这解决的是“写了目录却匹配不到其下文件”。但探测只在规划检出与 tower_mission 的 scope 放宽时发生，已存在 mission 的 scope 不会被持续重探或自动重写，fileInScope 仍是纯 glob 匹配<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。这意味着规划后新增的目录不会自动触发对已存在 mission 的重新探测或重写 scope；若已通过 widen 把目录纳入 scope，围栏仍会随之变化。原文另描述 tower 在 preflight 之后执行 widen。第二层是知识：计划时校验能判断已列路径是否存在，却无法判断某个已存在、确实要改的文件为何没被列出<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。两层都不在 2.9.2 的改动范围内，所以目录 scope 生效并不等于扩围消失。</p></section><section><h2>越界在完成之后才被记录，补 scope 只剩文件名</h2><p>issue 描述的顺序是 worker 先改 fence 外文件，完成后 preflight 报越界，再 widen；widen 在 worker 离开之后执行，只凭文件名重建 scope，CompleteInput 本身不含文件列表，diff 只能由 tower 侧事后算<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。这使约束点落在后端：真正需要知道“要改哪些文件”的时刻在写入前，而可用信息出现在写入后。原文同时给了竞争解释——widen 因重叠被拒时要放弃并重规划，存在此类失败案例<a class="ref" href="#source-2" aria-label="来源2">[2]</a>——说明扩围路径本身也有代价，但原文未证明这些失败与计划遗漏互斥，不能简单归因于目录 scope 未覆盖。issue 提案中的 completion 时声明 footprint 与 outsideScope 返回 scopeAdvice 尚未实现，且同一提案保留 tower_preflight 的 out-of-scope blocker<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。</p></section><details><summary>核对数据与口径 · 8项</summary><div class="fact-table"><table><thead><tr><th>事实 / 数值</th><th>期间与口径</th><th>证据边界</th></tr></thead><tbody><tr><td>2.9.2 目录形 scope 覆盖整棵子树的变更说明：文字说明 <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>2.9.2（2026-11-18） · dsh-tower 2.9.2 / tower_plan scope 行为 / 实际变更说明</td><td>只说明 2.9.2 的变更；不能证明 release/2.9.8 中每个 mission 的 scope 都包含目录条目或没有遗漏文件。</td></tr><tr><td>2.9.2 规划与 scope 放宽时对裸条目的目录探测与存储规则：文字说明 <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>2.9.2（2026-11-18） · dsh-tower 2.9.2 / tower_plan 与 tower_mission scope 放宽 / 实际机制说明</td><td>探测发生在规划检出；不能推出运行中新增目录或文件会自动纳入已存 scope。</td></tr><tr><td>2.9.2 对原样条目、已存在 mission scope 与 fileInScope 的边界：文字说明 <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>2.9.2（2026-11-18） · dsh-tower 2.9.2 / scope 匹配与已存在 mission / 实际规则说明</td><td>不能推出 2.9.2 会对已存在 mission 追溯扩围，也不能推出 fileInScope 会替 worker 发现未列出的文件。</td></tr><tr><td>release/2.9.8 五个已合并 mission 的 scope 扩围情况：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>2026-11-21（issue 记录时点；release/2.9.8 合并波次） · dsh-tower / release/2.9.8 / 五个已合并 mission / 实际</td><td>原文以合计判断和表格按五个 mission 列出计划 scope、最终 scope 及计划遗漏的文件/文件组；不能把“五个 mission 都需要扩围”等同于“目录 scope 无效”，也不能外推为所有 mission 或所有版本都如此。</td></tr><tr><td>worker 先改 fence 外文件、完成后再由 preflight 报越界并 widen 的流程：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>2026-11-21（issue 记录时点；release/2.9.8 合并波次） · dsh-tower / release/2.9.8 波次 / worker 完成与 tower_preflight 流程 / 实际</td><td>这是 issue 描述的当前顺序；不能推出 worker 可以不受门禁约束，也不能推出所有越界文件都必要。</td></tr><tr><td>widen 发生在 worker 离开之后且只凭文件名重建 scope：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>2026-11-21（issue 记录时点；release/2.9.8 合并波次） · dsh-tower / release/2.9.8 波次 / widen 与 reviewer 可见 scope / 实际</td><td>不能推出 widen 总是失败或总是成功；原文另说重叠时 widen 被拒会导致放弃重规划。</td></tr><tr><td>计划时校验抓不到“文件存在、确实需要、无人列出”的失败模式：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>2026-11-21（issue 记录时点；release/2.9.8 合并波次） · dsh-tower / release/2.9.8 波次 / validateScopeEntries 与 worker 知识 / 实际</td><td>原文表格按 mission 列出计划遗漏的文件/文件组，但未给出所有路径的完整清单；不能把“五次”外推为所有版本所有任务，也不能推出校验能发现存在但未列出的文件。</td></tr><tr><td>CompleteInput 不含文件列表，diff 只能事后从 tower 侧计算：文字说明 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></td><td>2026-11-21（issue 记录时点；release/2.9.8 合并波次） · dsh-tower / CompleteInput 与 tower_inspect view:diff / 实际</td><td>不能推出所有 worker 都未声明文件；这是 issue 对当前 CompleteInput 的描述，提案才要增加 files。</td></tr></tbody></table></div></details><section class="limitation"><h2>最强反证与竞争解释</h2><p>原文自身给出两处需要限定的地方：widen 因重叠被拒会导致放弃重规划，存在此类失败案例，但原文没有说明这些失败与计划遗漏互斥，不能据此把扩围原因归为补 scope 路径受限；issue 提案中的 outsideScope 非空仍可完成并返回 scopeAdvice 属于 Proposal，同一提案明确 tower_preflight 的 out-of-scope blocker 继续生效，因此不能据此推出当前门禁不是硬拦截<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。若后续版本另设 scope 校验并前移到写入之前，则“顺序导致事后才发现”这一解释会被削弱<a class="ref" href="#source-2" aria-label="来源2">[2]</a>。</p></section><details><summary>继续跟踪哪些变化</summary><section><h2>什么会改变这个判断</h2><ul><li><b>CompleteInput 是否增加改动文件列表，以及是否另设 scope 校验并前移到写入之前</b>：如果后续版本另设 scope 校验并前移到写入之前拦截越界，则“事后才发现”这一层解释被削弱 <a class="ref" href="#source-2" aria-label="来源2">[2]</a></li><li><b>已存在 mission 的 scope 是否会被重新探测或追溯补全</b>：若出现对已存在 mission 自动重新探测目录并扩围的规则，则时间层解释被推翻 <a class="ref" href="#source-1" aria-label="来源1">[1]</a></li><li><b>widen 被拒（重叠）后的处理路径与失败次数</b>：如果后续材料证明 widen 失败与计划遗漏互斥，则补 scope 路径受限这一竞争解释减弱 <small>待采集，尚无证据</small></li></ul></section></details><p class="small">首次建立基准：把 2.9.2 的目录 scope 变更与 release/2.9.8 五个 mission 的扩围记录放进同一条因果链，区分匹配层、时间层与知识层三种失败，并标出“越界在完成后才记录”的顺序问题；此前无上一版判断可对照。 · 最近核查 2026-11-21</p><details><summary>展开事实导语</summary><p>2.9.2 的变更说明写明：tower_plan 的目录形 scope 现在覆盖整棵子树；改动前 scope 条目按纯文件 glob 匹配，规划 docs/guide 不会覆盖 docs/guide/quickstart.md，任务只能越出围栏去改门禁要求的文件。同一变更里，规划以及 tower_mission 的 scope 放宽会在规划检出里对每个裸条目探测一次，命中目录时存成目录形条目，带显式尾分隔符的条目即使目录尚不存在也按目录处理；glob、文件、未知路径与无法 stat 的条目保持原样。关键边界同时写在同一处：已存在 mission 上的 scope 永远不会被重写，fileInScope 仍是纯 glob 匹配器<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。

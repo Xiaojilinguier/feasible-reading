@@ -468,9 +468,9 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
 .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
 .pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
-.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-ready{background:#e7f2eb;color:#1f5137;border-color:#c0dbc9}
 .pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
-.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-tier-watch{background:#edf2f7;color:#3b4d63;border-color:#cbd5e1}
 .pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
 .pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
 .pill-score{background:#18223a;color:#fff}
@@ -688,7 +688,68 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .fb-state-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;padding:8px 12px;border-radius:10px;background:#eaf0ff;color:#273c8a;font-size:12.5px}
 .fb-withdraw{border:1px solid #c7d5f7;background:#fff;color:#344fb0;border-radius:999px;padding:2px 10px;font-size:11.5px;font-weight:580}
 .fb-withdraw:hover{background:#344fb0;color:#fff;border-color:#344fb0}
-@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance,.fb-row{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
+/* Phase 3: Dual fixed-cost lenses, Weekend Launchpad, Investor Memo & YC 5-axis critic */
+.pc-lenses{margin:2px 0 14px;padding:12px 14px;background:#f5f6fa;border:1px solid var(--line);border-radius:12px}
+.pc-lenses-head{font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--muted);margin-bottom:9px}
+.pc-lens-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pc-lens{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:grid;gap:6px}
+.pc-lens.primary{background:#f0f4ff;border-color:#c7d5f7}
+.pc-lens-title{font-size:12px;font-weight:680;color:var(--ink);line-height:1.4}
+.pc-lens.primary .pc-lens-title{color:#233b94}
+.pc-lens-nums{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pc-lens-nums b{color:var(--ink);font-weight:680;margin-left:2px}
+.pc-lens-be{font-size:11.5px;color:var(--muted);border-top:1px solid #eef2f7;padding-top:5px;font-variant-numeric:tabular-nums}
+.pc-lens-be b{color:var(--ink);font-weight:650}
+.pc-lens-note{margin:8px 0 0;font-size:11.5px;line-height:1.55;color:var(--muted)}
+.decision-brief{margin:18px 0 6px;padding:18px 20px;border-radius:16px;border:1px solid var(--line);background:#fff}
+.launchpad-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border-color:#d7e2f8;border-left:3px solid #344fb0}
+.investor-memo-card{background:#f5f7fb;border-color:#d3ddee;border-left:3px solid #4b6294}
+.db-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:13px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.db-head strong{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.db-eyebrow{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#344fb0}
+.investor-memo-card .db-eyebrow{color:#4b6294}
+.db-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+.db-item{background:#fff;border:1px solid var(--line);border-radius:11px;padding:11px 14px;margin:0}
+.db-item.is-wide{grid-column:1/-1}
+.db-item.is-accent{background:#f0f4ff;border-color:#c7d5f7}
+.db-item.is-kill{background:#fff7f7;border-color:#fecaca;border-left:3px solid #dc2626}
+.db-item.is-amber{background:#fffbeb;border-color:#fcd34d;border-left:4px solid #d97706}
+.db-item dt{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#344fb0;margin:0 0 5px}
+.investor-memo-card .db-item dt{color:#475569}
+.db-item.is-kill dt{color:#991b1b}
+.db-item.is-amber dt{color:#92400e}
+.db-item dd{margin:0;font-size:13.5px;line-height:1.7;color:#1e293b;overflow-wrap:anywhere}
+.db-list{margin:0;padding-left:18px;display:grid;gap:4px}
+.db-list li{font-size:13.5px;line-height:1.65;color:#1e293b}
+.critic-panel{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.critic-panel.standalone{margin-top:10px;border-top:1px solid var(--line)}
+.critic-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:8px}
+.critic-head b{color:var(--ink);font-weight:650}
+.critic-status.pass{color:#166534;font-weight:620}
+.critic-status.warn{color:#92400e;font-weight:620}
+.critic-status.reject{color:#991b1b;font-weight:700}
+.critic-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.critic-raw{display:block;font-size:10.5px;color:#92400e;font-weight:500;margin-top:1px}
+.critic-caps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.critic-cap-chip{display:inline-flex;align-items:center;font-size:11px;padding:2px 8px;border-radius:999px;background:#fef3c7;color:#92400e;border:1px solid #fde68a;font-weight:600}
+.critic-batch{margin:8px 0 2px;padding:7px 11px;border-radius:9px;background:#eef2ff;color:#273c8a;font-size:12px;line-height:1.55}
+.critic-axis-notes{margin:8px 0 2px;padding:0;list-style:none;display:grid;gap:6px}
+.critic-axis-notes li{background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:7px 10px;font-size:12px;line-height:1.55;color:#334155;overflow-wrap:anywhere}
+.critic-axis-notes li b{color:var(--ink)}
+.critic-flaw{color:#92400e}
+.critic-note{margin:8px 0 2px;font-size:12.5px;line-height:1.6;color:#475569}
+.tier-empty-caption{margin:4px 0 12px;font-size:12.5px;color:var(--muted);line-height:1.55}
+.partner-banner{background:#fffbeb;border:1px solid #fde68a;color:#78350f;border-radius:12px;padding:10px 15px;font-size:13px;font-weight:560;margin:14px 0 12px;line-height:1.55}
+.pc-incumbent-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:#f4f7fb;border:1px solid #d5e0f0;border-radius:10px;padding:9px 13px;margin:0 0 12px;font-size:12.5px;color:#1e293b}
+.pc-inc-lbl{font-size:11.5px;font-weight:700;color:#3b4d63}
+.pc-inc-val{font-weight:680;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-inc-tag{font-size:11px;padding:2px 8px;border-radius:999px;background:#e2e8f0;color:#334155;font-weight:600}
+.pc-inc-tag.is-self{background:#fef3c7;color:#92400e;border:1px solid #fde68a}
+.pc-anchor-row{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 12px}
+.pill-anchor-warn{background:#fffbeb;color:#92400e;border-color:#fcd34d;font-size:11.5px;padding:3px 10px}
+.pill-anchor-note{background:#f1f5f9;color:#475569;border-color:#cbd5e1;font-size:11.5px;padding:3px 10px}
+.pill-anchor-direct{background:#ecfdf5;color:#065f46;border-color:#a7f3d0;font-size:11.5px;padding:3px 10px}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.critic-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.pc-grid,.pc-lens-grid,.db-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance,.fb-row{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
 <header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/" class="">本周精选</a><a href="/feasible-reading/day/2026-10-22/" class="active" aria-current=page>每日日报</a><a href="/feasible-reading/radar/" class="">趋势与高潜池</a><a href="/feasible-reading/saved/" class="" data-nav-saved="1">收藏作战室</a><a href="/feasible-reading/excluded/" class="" data-nav-excluded="1">已排除</a></nav></header>
 <main><article class="article"><a class="back" href="/feasible-reading/day/2026-10-22/">← 返回 2026-10-22 精选</a><div style="margin-top:24px"><div class="kicker"><span class="kind">讨论</span><span>2026年10月21日消息</span><span>刊期 2026-10-22</span></div></div><h1>ChatGPT广告开始按对话意图匹配内容</h1><p class="intro">OpenAI称，ChatGPT广告新增覆盖26个国家，累计超过10万名广告主使用平台。其工程说明称，广告系统借助大语言模型理解对话意图，并将广告与回答分开。值得关注的是，平台正尝试把对话意图用于广告相关性判断；现有材料没有说明广告带来的转化效果。</p><section class=""><h2>具体发生了什么</h2><p>OpenAI称，ChatGPT广告扩展至26个新国家，累计超过10万名广告主使用该平台。<a class="ref" href="#source-1" aria-label="来源1">[1]</a> OpenAI的工程说明介绍，广告系统用大语言模型理解对话意图，并让广告与回答保持分开。<a class="ref" href="#source-2" aria-label="来源2">[2]</a></p></section><section class=""><h2>为什么值得看</h2><p>判断：对话平台开始把用户在交流中表达的意图纳入广告相关性设计。广告与回答分开，是这套设计中维护回答可信度的边界；材料尚未说明这种安排如何影响用户信任。</p></section><section class=""><h2>我们的判断</h2><p>可观察的变化是广告系统开始理解对话意图，同时与答案生成分开。对话意图如何影响广告匹配和用户体验，仍需更多信息判断。</p></section><section class="limitation"><h2>一个具体限制</h2><p>现有材料没有披露广告曝光、点击或转化效果，广告主数量不能证明投放成效。</p></section><div class="sourcebox"><h2>来源与事实依据</h2><p class="small">摘录匹配只表示文字与页面一致；经营数据仍须按来源性质理解。判断与推断见上文。</p><div class="source" id="source-1"><a href="https://openai.com/index/chatgpt-ads-expands-26-new-countries" target="_blank" rel="noopener noreferrer">[1] ChatGPT广告扩展至26个新国家，累计超过10万名广告主使用平台</a><p class="small">OpenAI · 2026-10-21 · 摘录与页面匹配</p><p>OpenAI称广告新增覆盖26个国家，累计超过10万名广告主使用平台。</p><details><summary>查看原文摘录</summary><blockquote>over 100,000 advertisers have used the platform</blockquote></details></div><div class="source" id="source-2"><a href="https://openai.com/index/building-chatgpt-ad-stack" target="_blank" rel="noopener noreferrer">[2] OpenAI介绍兼顾信任与相关性的ChatGPT广告系统</a><p class="small">OpenAI · 2026-10-21 · 摘录与页面匹配</p><p>OpenAI介绍其广告系统理解对话意图，并将广告与回答分开。</p><details><summary>查看原文摘录</summary><blockquote>understand conversational intent, keep ads separate from answers</blockquote></details></div></div><div class="article-actions"><a class="back" href="/feasible-reading/day/2026-10-22/">← 返回 2026-10-22 精选</a><button type="button" class="save js-save" data-aid="61" aria-label="收藏：ChatGPT广告开始按对话意图匹配内容">＋ 收藏</button></div></article></main><footer><span>少量精选，留一点时间给自己的判断。</span><span><a href="/feasible-reading/sources/">数据源状态</a></span></footer></div><script>(function(){var KEY='feasible_saved_v1';var EKEY='feasible_excluded_v1';function readK(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a.map(String):[];}catch(e){return [];}}function writeK(k,arr){try{localStorage.setItem(k,JSON.stringify(arr));}catch(e){}}function setBadge(sel,n,extraCls){var nav=document.querySelector(sel);if(!nav)return;var b=nav.querySelector('.nav-badge');if(n){if(!b){b=document.createElement('span');b.className='nav-badge'+(extraCls?' '+extraCls:'');nav.appendChild(b);}b.textContent=String(n);}else if(b){b.remove();}}function sync(){var ids=readK(KEY);var set={};ids.forEach(function(x){set[x]=true;});document.querySelectorAll('.js-save').forEach(function(b){var on=!!set[String(b.dataset.aid)];b.classList.toggle('on',on);b.textContent=on?'已收藏 ✓':'＋ 收藏';});setBadge('[data-nav-saved]',ids.length,'');setBadge('[data-nav-excluded]',readK(EKEY).length,'excl');}window.__feasibleSyncSaved=sync;document.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('.js-save'):null;if(!b)return;e.preventDefault();e.stopPropagation();var id=String(b.dataset.aid);var ids=readK(KEY);var i=ids.indexOf(id);if(i>=0)ids.splice(i,1);else ids.unshift(id);writeK(KEY,ids);sync();});sync();})();</script></body></html>

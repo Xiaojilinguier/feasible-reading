@@ -468,9 +468,9 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
 .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
 .pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
-.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-ready{background:#e7f2eb;color:#1f5137;border-color:#c0dbc9}
 .pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
-.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-tier-watch{background:#edf2f7;color:#3b4d63;border-color:#cbd5e1}
 .pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
 .pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
 .pill-score{background:#18223a;color:#fff}
@@ -688,7 +688,68 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .fb-state-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;padding:8px 12px;border-radius:10px;background:#eaf0ff;color:#273c8a;font-size:12.5px}
 .fb-withdraw{border:1px solid #c7d5f7;background:#fff;color:#344fb0;border-radius:999px;padding:2px 10px;font-size:11.5px;font-weight:580}
 .fb-withdraw:hover{background:#344fb0;color:#fff;border-color:#344fb0}
-@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance,.fb-row{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
+/* Phase 3: Dual fixed-cost lenses, Weekend Launchpad, Investor Memo & YC 5-axis critic */
+.pc-lenses{margin:2px 0 14px;padding:12px 14px;background:#f5f6fa;border:1px solid var(--line);border-radius:12px}
+.pc-lenses-head{font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--muted);margin-bottom:9px}
+.pc-lens-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pc-lens{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:grid;gap:6px}
+.pc-lens.primary{background:#f0f4ff;border-color:#c7d5f7}
+.pc-lens-title{font-size:12px;font-weight:680;color:var(--ink);line-height:1.4}
+.pc-lens.primary .pc-lens-title{color:#233b94}
+.pc-lens-nums{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pc-lens-nums b{color:var(--ink);font-weight:680;margin-left:2px}
+.pc-lens-be{font-size:11.5px;color:var(--muted);border-top:1px solid #eef2f7;padding-top:5px;font-variant-numeric:tabular-nums}
+.pc-lens-be b{color:var(--ink);font-weight:650}
+.pc-lens-note{margin:8px 0 0;font-size:11.5px;line-height:1.55;color:var(--muted)}
+.decision-brief{margin:18px 0 6px;padding:18px 20px;border-radius:16px;border:1px solid var(--line);background:#fff}
+.launchpad-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border-color:#d7e2f8;border-left:3px solid #344fb0}
+.investor-memo-card{background:#f5f7fb;border-color:#d3ddee;border-left:3px solid #4b6294}
+.db-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:13px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.db-head strong{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.db-eyebrow{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#344fb0}
+.investor-memo-card .db-eyebrow{color:#4b6294}
+.db-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+.db-item{background:#fff;border:1px solid var(--line);border-radius:11px;padding:11px 14px;margin:0}
+.db-item.is-wide{grid-column:1/-1}
+.db-item.is-accent{background:#f0f4ff;border-color:#c7d5f7}
+.db-item.is-kill{background:#fff7f7;border-color:#fecaca;border-left:3px solid #dc2626}
+.db-item.is-amber{background:#fffbeb;border-color:#fcd34d;border-left:4px solid #d97706}
+.db-item dt{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#344fb0;margin:0 0 5px}
+.investor-memo-card .db-item dt{color:#475569}
+.db-item.is-kill dt{color:#991b1b}
+.db-item.is-amber dt{color:#92400e}
+.db-item dd{margin:0;font-size:13.5px;line-height:1.7;color:#1e293b;overflow-wrap:anywhere}
+.db-list{margin:0;padding-left:18px;display:grid;gap:4px}
+.db-list li{font-size:13.5px;line-height:1.65;color:#1e293b}
+.critic-panel{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.critic-panel.standalone{margin-top:10px;border-top:1px solid var(--line)}
+.critic-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:8px}
+.critic-head b{color:var(--ink);font-weight:650}
+.critic-status.pass{color:#166534;font-weight:620}
+.critic-status.warn{color:#92400e;font-weight:620}
+.critic-status.reject{color:#991b1b;font-weight:700}
+.critic-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.critic-raw{display:block;font-size:10.5px;color:#92400e;font-weight:500;margin-top:1px}
+.critic-caps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.critic-cap-chip{display:inline-flex;align-items:center;font-size:11px;padding:2px 8px;border-radius:999px;background:#fef3c7;color:#92400e;border:1px solid #fde68a;font-weight:600}
+.critic-batch{margin:8px 0 2px;padding:7px 11px;border-radius:9px;background:#eef2ff;color:#273c8a;font-size:12px;line-height:1.55}
+.critic-axis-notes{margin:8px 0 2px;padding:0;list-style:none;display:grid;gap:6px}
+.critic-axis-notes li{background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:7px 10px;font-size:12px;line-height:1.55;color:#334155;overflow-wrap:anywhere}
+.critic-axis-notes li b{color:var(--ink)}
+.critic-flaw{color:#92400e}
+.critic-note{margin:8px 0 2px;font-size:12.5px;line-height:1.6;color:#475569}
+.tier-empty-caption{margin:4px 0 12px;font-size:12.5px;color:var(--muted);line-height:1.55}
+.partner-banner{background:#fffbeb;border:1px solid #fde68a;color:#78350f;border-radius:12px;padding:10px 15px;font-size:13px;font-weight:560;margin:14px 0 12px;line-height:1.55}
+.pc-incumbent-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:#f4f7fb;border:1px solid #d5e0f0;border-radius:10px;padding:9px 13px;margin:0 0 12px;font-size:12.5px;color:#1e293b}
+.pc-inc-lbl{font-size:11.5px;font-weight:700;color:#3b4d63}
+.pc-inc-val{font-weight:680;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-inc-tag{font-size:11px;padding:2px 8px;border-radius:999px;background:#e2e8f0;color:#334155;font-weight:600}
+.pc-inc-tag.is-self{background:#fef3c7;color:#92400e;border:1px solid #fde68a}
+.pc-anchor-row{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 12px}
+.pill-anchor-warn{background:#fffbeb;color:#92400e;border-color:#fcd34d;font-size:11.5px;padding:3px 10px}
+.pill-anchor-note{background:#f1f5f9;color:#475569;border-color:#cbd5e1;font-size:11.5px;padding:3px 10px}
+.pill-anchor-direct{background:#ecfdf5;color:#065f46;border-color:#a7f3d0;font-size:11.5px;padding:3px 10px}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.critic-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.pc-grid,.pc-lens-grid,.db-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance,.fb-row{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
 <header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/" class="">本周精选</a><a href="/feasible-reading/day/2026-10-26/" class="active" aria-current=page>每日日报</a><a href="/feasible-reading/radar/" class="">趋势与高潜池</a><a href="/feasible-reading/saved/" class="" data-nav-saved="1">收藏作战室</a><a href="/feasible-reading/excluded/" class="" data-nav-excluded="1">已排除</a></nav></header>
 <main><article class="commercial-detail"><a class="back" href="/feasible-reading/day/2026-10-26/">← 返回 2026-10-26 精选</a><header class="commercial-hero"><p class="small">历史商业稿 · 2026-10-26</p><h1>把Word改稿的格式维护做成订阅接口</h1><p class="intro">Vespper把.docx投影成HTML交给AI代理改写，再用微调小模型把HTML改动回写原OOXML，避开代理反复调试Word底层结构。创始人列举法律科技、简历优化、政府政策备忘录和生命科学监管表格等用法，并给出按编辑量订阅的公开价目，但客户清单和性能对比均为卖方自述，没有独立付款、续费或结果数据。</p></header><div class="commercial-layout"><nav class="commercial-index" aria-label="商业稿目录"><ul><li><a href="#commercial-background">背景</a></li><li><a href="#commercial-offer">内容</a></li><li><a href="#commercial-economics">利润</a></li><li><a href="#commercial-fit">团队适配与外部竞争</a></li><li><a href="#commercial-execution">执行</a></li><li><a href="#commercial-evidence">来源与证据</a></li></ul></nav><div class="commercial-body"><section id="commercial-background"><h2>背景</h2><section class=""><h3>具体发生了什么</h3><p>Vespper在Hacker News发布DOCX MCP，称代理通过读取、搜索、编辑三个工具处理Word文档，格式改动由微调模型还原<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。联合创始人称此前为药企做监管文档生成，单份临床研究报告由代理填写耗时约五十分钟且漏字段、样式破损，遂转向该接口<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。官网称已提供Word加载项、ONLYOFFICE插件等示例，并有免费额度和公开订阅档<a class="ref" href="#source-2" aria-label="来源2">[2]</a><a class="ref" href="#source-4" aria-label="来源4">[4]</a>。一名评论者表示已用python-docx自建代理填写客户模板，询问能否并用<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。</p></section><section class=""><h3>为什么值得看</h3><p>买点不在模型本身，而在把OOXML里换行、编号、样式继承等格式琐事从代理上下文挪走。对做垂直文档代理的团队，这是可单独采购的一层。我的推断是：格式长尾越深、文档越受监管，越可能为少返工付费；但通用办公套件自带AI与开源MCP会压缩溢价。</p></section></section><section id="commercial-offer"><h2>内容</h2><section class=""><h3>钱怎样流动</h3><p>Vespper拟向开发法律、生命科学等文档代理的软件团队出售订阅及企业部署服务；套餐按月含编辑额度，托管接口、模型推理和格式维护由其承担。这里描述的是公开报价与目标客户，未核实客户实际付款或续费。<a class="ref" href="#source-4" aria-label="来源4">[4]</a></p></section></section><section id="commercial-economics"><h2>利润</h2><section><h3>来源披露的金额</h3><p>Starter月订阅标价：100美元，每月；定价页未注明生效期；标价，非实付。<a class="ref" href="#source-4" aria-label="来源4">[4]</a></p><details><summary>查看财务事实原文</summary><blockquote>Starter$100 / month</blockquote></details></section></section><section id="commercial-fit"><h2>团队适配与外部竞争</h2><section class=""><h3>我们的判断</h3><p>值得研究的是它把“文档格式复杂度”做成独立可计价供给，而不是给平台再套咨询层。若读者开发垂直文档代理，可先评估自建格式层与采购现成接口的总工作量差；不建议把卖方列举的客户当成已成交证据。</p></section><section class="limitation"><h3>一个具体限制</h3><p>最实际的风险是格式长尾维护：图片支持和注释覆盖曾不完整，每新增模板特性都要回归测试，而微软原生AI及多个开源接口同时压价。</p></section></section><section id="commercial-execution"><h2>执行</h2><section><h3>新窗口与进入假设</h3><p class="small">事实依据与进入推断分开阅读；有限验证不代表已经盈利。</p><div class="plan"><div><b>为什么现在</b><span>代理进入法律和受监管文档工作，而通用模型及低层库在OOXML上耗费上下文，出现把格式层单独外包的窗口<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-3" aria-label="来源3">[3]</a>。</span></div><div><b>可以验证的进入点</b><span>假设针对某一类高价值文档模板做专用编辑接口，按完成文档份数或编辑量收费，验证客户是否愿为格式准确率付溢价。</span></div><div><b>首批客户从哪里找</b><span>可通过文档代理开发者社区和开源仓库示例接触正在搭文档流水线的软件团队；本人尚无这类客户的信任关系。</span></div><div><b>一次具体验证</b><span>用公开示例文档搭一个最小编辑流程，观察同一模板在连续十次格式改动中是否仍需人工修版。</span></div><div><b>经营怎样扩大</b><span>接口可被多个垂直代理复用，收入随客户文档量增长；瓶颈是格式长尾维护和微软原生AI竞争。</span></div><div><b>最可能失败的原因</b><span>客户可能选择自建或免费开源接口，按量收入被维护成本吞掉。</span></div></div></section><section><h3>如果你想尝试</h3><p class="small">值得验证 · 以下为结合档案提出的方案与规划估算，不是已成交数据。</p><div class="plan"><div><b>付款客户</b><span>法律科技、生命科学、政府文档代理的软件团队</span></div><div><b>首单交付</b><span>把.docx投影为HTML、由微调模型回写OOXML的编辑接口，按编辑量订阅</span></div></div></section></section><section id="commercial-evidence"><h2>来源与证据</h2><div class="commercial-sources"><p class="small">摘录匹配只表示文字与页面一致；经营数据仍须按来源性质理解。判断与推断见上文。</p><div class="source" id="source-1"><a href="https://news.ycombinator.com/item?id=49881505" target="_blank" rel="noopener noreferrer">[1] Vespper推出文档处理MCP工具</a><p class="small">Hacker News · 2026-09-28 · 摘录与页面匹配</p><p>产品机制与发布信息</p><p class="small">证据边界：卖方自述；客户使用未独立核实，无付款、续费与结果数据；性能对比为自家基准</p><details><summary>查看原文摘录</summary><p class="small">原题：Launch HN: Vespper (YC F24) – SOTA Docx MCP</p><blockquote>Editing a Word document feels just like editing an HTML file on the file system, something agents are already great at.</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div><div class="source" id="source-2"><a href="https://www.vespper.com/" target="_blank" rel="noopener noreferrer">[2] 产品官网的原文说明</a><p class="small">Vespper · 来源未标日期 · 摘录与页面匹配</p><p>三个工具的产品形态及企业自托管选项</p><p class="small">证据边界：产品功能广告与自家基准；不构成独立买家使用或付款证据</p><details><summary>查看原文摘录</summary><p class="small">原题：Vespper DOCX MCP官网</p><blockquote>Vespper gives AI agents three tools to read, search and edit Microsoft Word documents.</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div><div class="source" id="source-3"><a href="https://www.vespper.com/blog/launching-vespper-docx-mcp" target="_blank" rel="noopener noreferrer">[3] Vespper推出DOCX文档MCP服务</a><p class="small">Vespper · 2026-09-28 · 摘录与页面匹配</p><p>HTML投影与回写机制、自建数据集评测方法</p><p class="small">证据边界：厂商技术自述；对话的工程师抱怨与“需数周至数月调harness”为未具名转述，不构成普遍需求或付费证据</p><details><summary>查看原文摘录</summary><p class="small">原题：Launching Vespper DOCX MCP</p><blockquote>They used to spend hours of navigating the AWS/GCP console, clicking buttons, managing infra by hand.</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div><div class="source" id="source-4"><a href="https://www.vespper.com/pricing" target="_blank" rel="noopener noreferrer">[4] Vespper产品定价页面</a><p class="small">Vespper · 来源未标日期 · 摘录与页面匹配</p><p>公开订阅价目与免费额度</p><p class="small">证据边界：标价不等于实收或成交；无客户实际支付、续费与用量数据</p><details><summary>查看原文摘录</summary><p class="small">原题：Vespper定价页</p><blockquote>Starter$100 / month</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div></div></section><div class="article-actions"><a class="back" href="/feasible-reading/day/2026-10-26/">← 返回 2026-10-26 精选</a><button type="button" class="save js-save" data-aid="286" aria-label="收藏：把Word改稿的格式维护做成订阅接口">＋ 收藏</button></div></div></div></article></main><footer><span>少量精选，留一点时间给自己的判断。</span><span><a href="/feasible-reading/sources/">数据源状态</a></span></footer></div><script>(function(){var KEY='feasible_saved_v1';var EKEY='feasible_excluded_v1';function readK(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a.map(String):[];}catch(e){return [];}}function writeK(k,arr){try{localStorage.setItem(k,JSON.stringify(arr));}catch(e){}}function setBadge(sel,n,extraCls){var nav=document.querySelector(sel);if(!nav)return;var b=nav.querySelector('.nav-badge');if(n){if(!b){b=document.createElement('span');b.className='nav-badge'+(extraCls?' '+extraCls:'');nav.appendChild(b);}b.textContent=String(n);}else if(b){b.remove();}}function sync(){var ids=readK(KEY);var set={};ids.forEach(function(x){set[x]=true;});document.querySelectorAll('.js-save').forEach(function(b){var on=!!set[String(b.dataset.aid)];b.classList.toggle('on',on);b.textContent=on?'已收藏 ✓':'＋ 收藏';});setBadge('[data-nav-saved]',ids.length,'');setBadge('[data-nav-excluded]',readK(EKEY).length,'excl');}window.__feasibleSyncSaved=sync;document.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('.js-save'):null;if(!b)return;e.preventDefault();e.stopPropagation();var id=String(b.dataset.aid);var ids=readK(KEY);var i=ids.indexOf(id);if(i>=0)ids.splice(i,1);else ids.unshift(id);writeK(KEY,ids);sync();});sync();})();</script></body></html>

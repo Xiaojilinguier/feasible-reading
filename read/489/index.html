@@ -468,9 +468,9 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
 .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;border:1px solid transparent}
 .pill-arch{background:#eef2ff;color:#344fb0;border-color:#d8e1ff}
-.pill-tier-ready{background:#e7f6ee;color:#166534;border-color:#bbf0d0}
+.pill-tier-ready{background:#e7f2eb;color:#1f5137;border-color:#c0dbc9}
 .pill-tier-learn{background:#fef3c7;color:#92400e;border-color:#fde68a}
-.pill-tier-watch{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.pill-tier-watch{background:#edf2f7;color:#3b4d63;border-color:#cbd5e1}
 .pill-warn-gray{background:#fee2e2;color:#991b1b;border-color:#fecaca}
 .pill-warn-lic{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
 .pill-score{background:#18223a;color:#fff}
@@ -688,7 +688,68 @@ body:has(.edition-hero,.commercial-detail,.lead-hero) .top nav a.active{backgrou
 .fb-state-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;padding:8px 12px;border-radius:10px;background:#eaf0ff;color:#273c8a;font-size:12.5px}
 .fb-withdraw{border:1px solid #c7d5f7;background:#fff;color:#344fb0;border-radius:999px;padding:2px 10px;font-size:11.5px;font-weight:580}
 .fb-withdraw:hover{background:#344fb0;color:#fff;border-color:#344fb0}
-@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.pc-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance,.fb-row{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
+/* Phase 3: Dual fixed-cost lenses, Weekend Launchpad, Investor Memo & YC 5-axis critic */
+.pc-lenses{margin:2px 0 14px;padding:12px 14px;background:#f5f6fa;border:1px solid var(--line);border-radius:12px}
+.pc-lenses-head{font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--muted);margin-bottom:9px}
+.pc-lens-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pc-lens{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:grid;gap:6px}
+.pc-lens.primary{background:#f0f4ff;border-color:#c7d5f7}
+.pc-lens-title{font-size:12px;font-weight:680;color:var(--ink);line-height:1.4}
+.pc-lens.primary .pc-lens-title{color:#233b94}
+.pc-lens-nums{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pc-lens-nums b{color:var(--ink);font-weight:680;margin-left:2px}
+.pc-lens-be{font-size:11.5px;color:var(--muted);border-top:1px solid #eef2f7;padding-top:5px;font-variant-numeric:tabular-nums}
+.pc-lens-be b{color:var(--ink);font-weight:650}
+.pc-lens-note{margin:8px 0 0;font-size:11.5px;line-height:1.55;color:var(--muted)}
+.decision-brief{margin:18px 0 6px;padding:18px 20px;border-radius:16px;border:1px solid var(--line);background:#fff}
+.launchpad-card{background:linear-gradient(180deg,#ffffff 0%,#f8faff 100%);border-color:#d7e2f8;border-left:3px solid #344fb0}
+.investor-memo-card{background:#f5f7fb;border-color:#d3ddee;border-left:3px solid #4b6294}
+.db-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:13px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.db-head strong{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.db-eyebrow{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#344fb0}
+.investor-memo-card .db-eyebrow{color:#4b6294}
+.db-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+.db-item{background:#fff;border:1px solid var(--line);border-radius:11px;padding:11px 14px;margin:0}
+.db-item.is-wide{grid-column:1/-1}
+.db-item.is-accent{background:#f0f4ff;border-color:#c7d5f7}
+.db-item.is-kill{background:#fff7f7;border-color:#fecaca;border-left:3px solid #dc2626}
+.db-item.is-amber{background:#fffbeb;border-color:#fcd34d;border-left:4px solid #d97706}
+.db-item dt{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#344fb0;margin:0 0 5px}
+.investor-memo-card .db-item dt{color:#475569}
+.db-item.is-kill dt{color:#991b1b}
+.db-item.is-amber dt{color:#92400e}
+.db-item dd{margin:0;font-size:13.5px;line-height:1.7;color:#1e293b;overflow-wrap:anywhere}
+.db-list{margin:0;padding-left:18px;display:grid;gap:4px}
+.db-list li{font-size:13.5px;line-height:1.65;color:#1e293b}
+.critic-panel{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.critic-panel.standalone{margin-top:10px;border-top:1px solid var(--line)}
+.critic-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:8px}
+.critic-head b{color:var(--ink);font-weight:650}
+.critic-status.pass{color:#166534;font-weight:620}
+.critic-status.warn{color:#92400e;font-weight:620}
+.critic-status.reject{color:#991b1b;font-weight:700}
+.critic-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.critic-raw{display:block;font-size:10.5px;color:#92400e;font-weight:500;margin-top:1px}
+.critic-caps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.critic-cap-chip{display:inline-flex;align-items:center;font-size:11px;padding:2px 8px;border-radius:999px;background:#fef3c7;color:#92400e;border:1px solid #fde68a;font-weight:600}
+.critic-batch{margin:8px 0 2px;padding:7px 11px;border-radius:9px;background:#eef2ff;color:#273c8a;font-size:12px;line-height:1.55}
+.critic-axis-notes{margin:8px 0 2px;padding:0;list-style:none;display:grid;gap:6px}
+.critic-axis-notes li{background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:7px 10px;font-size:12px;line-height:1.55;color:#334155;overflow-wrap:anywhere}
+.critic-axis-notes li b{color:var(--ink)}
+.critic-flaw{color:#92400e}
+.critic-note{margin:8px 0 2px;font-size:12.5px;line-height:1.6;color:#475569}
+.tier-empty-caption{margin:4px 0 12px;font-size:12.5px;color:var(--muted);line-height:1.55}
+.partner-banner{background:#fffbeb;border:1px solid #fde68a;color:#78350f;border-radius:12px;padding:10px 15px;font-size:13px;font-weight:560;margin:14px 0 12px;line-height:1.55}
+.pc-incumbent-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:#f4f7fb;border:1px solid #d5e0f0;border-radius:10px;padding:9px 13px;margin:0 0 12px;font-size:12.5px;color:#1e293b}
+.pc-inc-lbl{font-size:11.5px;font-weight:700;color:#3b4d63}
+.pc-inc-val{font-weight:680;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-inc-tag{font-size:11px;padding:2px 8px;border-radius:999px;background:#e2e8f0;color:#334155;font-weight:600}
+.pc-inc-tag.is-self{background:#fef3c7;color:#92400e;border:1px solid #fde68a}
+.pc-anchor-row{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 12px}
+.pill-anchor-warn{background:#fffbeb;color:#92400e;border-color:#fcd34d;font-size:11.5px;padding:3px 10px}
+.pill-anchor-note{background:#f1f5f9;color:#475569;border-color:#cbd5e1;font-size:11.5px;padding:3px 10px}
+.pill-anchor-direct{background:#ecfdf5;color:#065f46;border-color:#a7f3d0;font-size:11.5px;padding:3px 10px}
+@media(max-width:720px){.score-strip{grid-template-columns:repeat(3,1fr)}.critic-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.pc-grid,.pc-lens-grid,.db-grid,.radar-kpi,.radar-grid,.trend-grid,.exec-glance,.fb-row{grid-template-columns:1fr}.pick-card{grid-template-columns:1fr;gap:12px}.rank-badge{width:40px;height:40px;font-size:15px}.sig-modal,.confirm-modal{padding:22px 20px}}
 </style></head><body><div class="wrap">
 <header class="top"><a class="brand" href="/feasible-reading/" aria-label="Feasible首页"><svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M16 3v13l9-9M3 16h13v13" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>Feasible</a><nav aria-label="主导航"><a href="/feasible-reading/" class="">本周精选</a><a href="/feasible-reading/day/2026-12-08/" class="active" aria-current=page>每日日报</a><a href="/feasible-reading/radar/" class="">趋势与高潜池</a><a href="/feasible-reading/saved/" class="" data-nav-saved="1">收藏作战室</a><a href="/feasible-reading/excluded/" class="" data-nav-excluded="1">已排除</a></nav></header>
 <main><article class="article"><a class="back" href="/feasible-reading/day/2026-12-08/">← 返回 2026-12-08 精选</a><div style="margin-top:24px"><div class="kicker"><span class="kind">经营观察</span><span>原刊 2026-12-08 · 核查于 2026-12-07 · 数据期间见正文</span></div></div><h1>C909安全运行120万小时，商飞借金租与生态合作推进放量</h1><p class="intro">2026年12月7日，C909披露10年商业运营累计安全运行120万小时，C919高原型完成首飞；商飞在珠海航展首日签约超200架飞机订单，涵盖国航等航司及浦银金租、中银金租<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>。商飞正借金租与生态协同推进商业化，但部分签约为意向书且缺交付与成本数据<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>。</p><p class="small">统计期间与来源日期：数据期间：截至2026-12-07（C909走过10年商业运营历程；来源发布日期2026-12-07；编辑日期2026-12-08）。来源日期见文末。</p><section><h2>研究问题与当前判断</h2><p>C909积累10年1200000小时运行后，商飞如何借金租渠道与区域生态合作推进国产客机商业化放量？</p><p>C909截至2026-12-07累计安全运行1200000小时为国产客机积累了10年运营背书<a class="ref" href="#source-1" aria-label="来源1">[1]</a>；商飞正通过引入浦银金租与中银金租扩充融资租赁渠道、联合航司拓展高原与区域航线并推进衍生机型及维修生态协同<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>，但从签约意向转向盈利性规模运营仍受交付节奏与成本未知制约。</p></section><section><h2>运行背书与金租渠道扩围</h2><p>C909商业运营10年累计安全运行1200000小时，为市场接受度提供了运行基础<a class="ref" href="#source-1" aria-label="来源1">[1]</a>。在此基础上，浦银金租与中银金租加入购机阵营，分别发挥资金支持、机队配置及银行战略协同优势，拓宽C919与C909的商业化运营渠道并丰富金融服务模式<a class="ref" href="#source-2" aria-label="来源2">[2]</a>，有助于分摊航司初期购机资本开支。</p></section><section><h2>场景衍生与区域生态协同</h2><p>需求侧同步向差异化场景延伸：C919高原型首飞并获国航、川航订单以加密高原网络，东海集团购机拟扩充大湾区航空及东海航空机队，C909则推出货机、公务机、灭火机、医疗机等衍生产品<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>。同时川航与商飞围绕规模化运营、维修保障、人才培养与产业链协同签署合作框架<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>，推动产业生态落地。</p></section><details><summary>核对数据与口径 · 1项</summary><div class="fact-table"><table><thead><tr><th>事实 / 数值</th><th>期间与口径</th><th>证据边界</th></tr></thead><tbody><tr><td>C909商业运营10年累计安全运行小时数：1200000小时 <a class="ref" href="#source-1" aria-label="来源1">[1]</a></td><td>截至2026-12-07（C909走过10年商业运营历程；来源发布日期2026-12-07；编辑日期2026-12-08） · 中国商飞 / C909（原文未区分基本型与衍生机型）/ 商业运营累计安全运行口径</td><td>“达到120万小时”为C909过往10年商业运营累计安全运行的阶段性里程碑表述，原文未明确该口径是否包含衍生机型或仅指基本型（其中C909灭火机仅在本次航展首次亮相并飞行表演）；完整原文未披露货机、公务机、灭火机、医疗机等衍生机型各自的订单量、交付数或运营盈利水平。</td></tr></tbody></table></div></details><section class="limitation"><h2>最强反证与竞争解释</h2><p>第一，需求增量成色有待甄别：华夏航空此次签署的C909机型确认意向书源于行使2020年既有购机协议中的可选订单，并非纯粹新增需求，且本次签约包含多份意向书与合作框架协议，距离最终交付与确认收入仍有距离<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>。第二，条件性经营制约：若后续关键部件或发动机供应链出现短缺、产能爬坡不及预期，或单机交付成本与航司运营成本未能有效摊薄，即便账面订单与金融租赁渠道扩大，也未必能自动转化为可持续盈利的规模化商业运营。</p></section><details><summary>继续跟踪哪些变化</summary><section><h2>什么会改变这个判断</h2><ul><li><b>金租机构与航司签约项目的正式购机合同转定、交付节奏及下游承租航司落地情况</b>：如果浦银金租、中银金租所签订单明确下游承租航司并实现按期交付，且华夏航空机型确认意向书及川航合作框架转化为稳定机队交付，则加强规模化商业运营推进判断；若长期停留在意向书或框架协议阶段，则削弱该判断<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>。</li><li><b>C909衍生机型及C919高原型取证、商业投运与航司运行经济性（日利用率、单机成本与维修保障响应）</b>：如果C919高原型取得适航证并投入高原商业航线、C909货机与灭火机等衍生机型形成批量交付与可核查运行数据，则加强生态扩围判断；若关键部件供应受限或单机运营成本高企导致航司复购放缓，则推翻规模化盈利预期。 <small>待采集，尚无证据</small></li></ul></section></details><p class="small">首次建立基准：确立C909商业运营10年累计安全运行1200000小时的运行基数，并梳理2026年珠海航展中金融租赁渠道扩围、高原与特种衍生场景拓展及区域生态合作框架的传导链条与待验证缺口<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>。 · 最近核查 2026-12-07</p><details><summary>展开事实导语</summary><p>2026年12月7日珠海航展开幕当天，商飞披露C909商业运营10年累计安全运行1200000小时，C909灭火机首次亮相并飞行表演，C919高原型首架机完成首飞；商飞签约超200架飞机订单，包括国航、川航各20架C919高原型，东海集团20架C919，浦银金租100架C919买卖协议，中银金租首次订购60架（50架C919及10架C909），华夏航空行使2020年选购权签署30架C909确认意向书，川航与华夏航空并分别签署合作框架协议<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>。</p></details><section class="limitation"><h2>一个具体限制</h2><p>华夏航空30架C909签约为行使2020年既有购机协议选购权的确认意向书，并非纯粹新增需求，且川航、华夏航空另有合作框架协议；材料未披露单机价格、交付排期、金租下游承租航司及航司运行成本数据<a class="ref" href="#source-1" aria-label="来源1">[1]</a><a class="ref" href="#source-2" aria-label="来源2">[2]</a>。</p></section><div class="sourcebox"><h2>来源与事实依据</h2><p class="small">摘录匹配只表示文字与页面一致；经营数据仍须按来源性质理解。判断与推断见上文。</p><div class="source" id="source-1"><a href="https://www.thepaper.cn/newsDetail_forward_34644538" target="_blank" rel="noopener noreferrer">[1] 2026年珠海航展开幕当天中国商飞签署飞机订单规模（超200架）：引用材料</a><p class="small">thepaper.cn · 2026-12-07 · 摘录与页面匹配</p><p>原文披露：C909商业运营10年累计安全运行小时数。具体口径与限制见事实表。</p><details><summary>查看原文摘录</summary><blockquote>沈波在当天的发布会上介绍，在各方的关心支持下，C909已走过10年商业运营历程，从内地飞往边疆，从国内飞向海外，安全运行达到120万小时。</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div><div class="source" id="source-2"><a href="https://www.comac.cc/xwzx/gsxw/202612/07/t20261207_7406544.shtml" target="_blank" rel="noopener noreferrer">[2] 中银金租首次订购国产商用飞机订单数量（含50架C919和10架C909）：引用材料</a><p class="small">comac.cc · 来源未标日期 · 摘录与页面匹配</p><p>原文披露的中银金租首次订购国产商用飞机订单数量（含50架C919和10架C909），口径与限制见事实表。</p><details><summary>查看原文摘录</summary><blockquote>浦银金租将发挥在资金支持与机队配置方面的专业优势，进一步拓宽C919飞机商业化运营渠道，丰富国产商用飞机金融服务模式。 中银金租与中国商飞签署60架飞机订单，包括50架C919飞机和10架C909飞机。此次签约是中银金租首次订购国产商用飞机，也是中银金租服务民航强国建设，落实中国银行与中国商飞战略合作的重要举措。</blockquote><p class="small">核对方式：本轮研究保存的实际原文</p></details></div></div><div class="article-actions"><a class="back" href="/feasible-reading/day/2026-12-08/">← 返回 2026-12-08 精选</a><button type="button" class="save js-save" data-aid="489" aria-label="收藏：C909安全运行120万小时，商飞借金租与生态合作推进放量">＋ 收藏</button></div></article></main><footer><span>少量精选，留一点时间给自己的判断。</span><span><a href="/feasible-reading/sources/">数据源状态</a></span></footer></div><script>(function(){var KEY='feasible_saved_v1';var EKEY='feasible_excluded_v1';function readK(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a.map(String):[];}catch(e){return [];}}function writeK(k,arr){try{localStorage.setItem(k,JSON.stringify(arr));}catch(e){}}function setBadge(sel,n,extraCls){var nav=document.querySelector(sel);if(!nav)return;var b=nav.querySelector('.nav-badge');if(n){if(!b){b=document.createElement('span');b.className='nav-badge'+(extraCls?' '+extraCls:'');nav.appendChild(b);}b.textContent=String(n);}else if(b){b.remove();}}function sync(){var ids=readK(KEY);var set={};ids.forEach(function(x){set[x]=true;});document.querySelectorAll('.js-save').forEach(function(b){var on=!!set[String(b.dataset.aid)];b.classList.toggle('on',on);b.textContent=on?'已收藏 ✓':'＋ 收藏';});setBadge('[data-nav-saved]',ids.length,'');setBadge('[data-nav-excluded]',readK(EKEY).length,'excl');}window.__feasibleSyncSaved=sync;document.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('.js-save'):null;if(!b)return;e.preventDefault();e.stopPropagation();var id=String(b.dataset.aid);var ids=readK(KEY);var i=ids.indexOf(id);if(i>=0)ids.splice(i,1);else ids.unshift(id);writeK(KEY,ids);sync();});sync();})();</script></body></html>
